@@ -127,7 +127,7 @@ ${categoryList}
 ${sourceRows}
 </tbody>
 </table></div>
-<p>Weapons and stores are GTA6Help data under CC BY 4.0. Full credits in <a href="https://github.com/${REPO}/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, licence terms in <a href="https://github.com/${REPO}/blob/main/LICENSE">LICENSE</a>.</p>
+<p>Weapons and stores are GTA6Help data under CC BY 4.0. Full credits and the exact licence scope in <a href="https://github.com/${REPO}/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, the full CC BY 4.0 legal code in <a href="https://github.com/${REPO}/blob/main/LICENSE">LICENSE</a>. Rows from GTAVIMap and map.gtadb.org keep their own terms.</p>
 
 <h2>How to cite / link back</h2>
 <p>Link to <a href="${SITE}/map/data/">${SITE}/map/data/</a> and credit the source of the rows you use. Other pages: <a href="${SITE}/map/">interactive map</a>, <a href="${SITE}/vehicles/">vehicles</a>, <a href="${SITE}/weapons/">weapons</a>, <a href="${SITE}/cheats/gta-6-cheats/">cheats</a>, <a href="${SITE}/clothing/">clothing</a>.</p>

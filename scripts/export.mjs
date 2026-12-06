@@ -72,8 +72,7 @@ const {
 } = map;
 
 // GTA6Help's own map data (stores, car meets) is published here under
-// CC BY 4.0. The website's source table words it as "free to reuse with
-// credit"; this dataset states the licence explicitly.
+// CC BY 4.0, the same licence /map/data/ on the website states.
 const OWN_LICENCE = {
   licence: "CC BY 4.0",
   licenceUrl: "https://creativecommons.org/licenses/by/4.0/",

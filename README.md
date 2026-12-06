@@ -116,6 +116,8 @@ print(summary["total"], [(s["id"], s["count"]) for s in summary["perSource"]])
 
 ## Licences
 
+[LICENSE](LICENSE) is the full legal code of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It covers the data compiled by GTA6Help, not the rows from other sources: those keep their own terms. [ATTRIBUTION.md](ATTRIBUTION.md#licence-scope) lists exactly which files and fields are ours.
+
 Each place row says where it comes from in its `source` field. Credit that source when you reuse the row.
 
 | Source | What | Rows | Licence or terms |
@@ -128,7 +130,7 @@ Grand Theft Auto, Leonida, and every name and place in the game belong to Rockst
 
 ## How to cite / link back
 
-If you use this data, please link to **https://gta6help.com/map/data/** and credit the source of the rows you use. For example:
+If you use this data, please link to **https://gta6help.com/map/data/** and credit the source of the rows you use. GitHub shows a "Cite this repository" button from [CITATION.cff](CITATION.cff). For example:
 
 > Map data: GTA6Help (https://gta6help.com/map/data/), with GTAVIMap by jeanropke and GTA VI Landmarks Data (CC BY 4.0, https://map.gtadb.org).
 

@@ -2,6 +2,21 @@
 
 This dataset combines three sources. Every place row names its source in the `source` field, and every JSON header lists the sources it contains with a ready-made `attribution` string.
 
+## Licence scope
+
+[LICENSE](LICENSE) holds the full legal code of the Creative Commons Attribution 4.0 International licence (CC BY 4.0). Copyright 2026 GTA6Help (https://gta6help.com). It applies only to the data compiled by GTA6Help:
+
+- `data/stores.json` and `data/stores.csv`
+- `data/weapons.json` and `data/weapons.csv`
+- every place row with source `gta6help` in `data/map/`
+- the GTA6Help additions to all other rows in `data/map/`: the categories and groups, the keys, the `near` field, `mapUrl` and `pageUrl`, and notes written by GTA6Help
+- `data/map/summary.json`
+- the documentation (README.md, ATTRIBUTION.md, CITATION.cff, docs/) and the scripts
+
+Place rows from other sources are **not** relicensed by GTA6Help. They stay under the terms of their own source, listed below: rows with source `gtavimap` under the terms of GTAVIMap, rows with source `gtadb` under CC BY 4.0 from map.gtadb.org. The `source` field of each row says which one applies.
+
+Neither licence grants any right in the game itself; see [Game content](#game-content).
+
 ## GTAVIMap by jeanropke
 
 - Site: https://jeanropke.github.io/GTAVIMap/
@@ -25,8 +40,8 @@ This dataset combines three sources. Every place row names its source in the `so
 
 - Site: https://gta6help.com, data documentation https://gta6help.com/map/data/
 - Rows: 84 clothing and shoe stores and 7 car meets on the map (`source` = `gta6help`), plus `stores` and `weapons`
-- Licence: CC BY 4.0, see [LICENSE](LICENSE)
-- Credit line: `GTA6Help (https://gta6help.com/map/data/)`
+- Licence: CC BY 4.0, full legal code in [LICENSE](LICENSE)
+- Credit line: `Map data: GTA6Help (https://gta6help.com/map/data/), CC BY 4.0`
 
 How the GTA6Help data was made:
 
