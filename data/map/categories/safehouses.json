@@ -1,0 +1,189 @@
+{
+ "title": "GTA 6 map: Safehouses",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-11-30",
+ "count": 5,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gtadb",
+   "name": "GTA VI Landmarks Data, map.gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "GTA VI Landmarks Data (CC BY 4.0), https://map.gtadb.org",
+   "covers": "Buildings, the real places they are based on, airports and marinas, police, hospitals and prisons, safehouses and sights."
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  }
+ ],
+ "category": {
+  "slug": "safehouses",
+  "name": "Safehouses",
+  "group": "Landmarks"
+ },
+ "items": [
+  {
+   "key": "gtadb:L475",
+   "name": "Bayside Apartments",
+   "category": "safehouses",
+   "categoryName": "Safehouses",
+   "group": "Landmarks",
+   "x": -478,
+   "y": 1221,
+   "area": "Bayside, Vice City",
+   "near": null,
+   "note": null,
+   "realPlace": "419 NE 4th Ave, Miami, FL 33132, USA",
+   "realLat": 25.79511,
+   "realLng": -80.18763,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL475",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L304",
+   "name": "Starlet Motel",
+   "category": "safehouses",
+   "categoryName": "Safehouses",
+   "group": "Landmarks",
+   "x": -5366,
+   "y": 3476,
+   "area": "Historic Route 628, Kelly County",
+   "near": null,
+   "note": null,
+   "realPlace": "Economy Inn, 23750 US-301, Lawtey, FL 32058, USA",
+   "realLat": 30.05654,
+   "realLng": -82.06848,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL304",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L266",
+   "name": "Jason's House",
+   "category": "safehouses",
+   "categoryName": "Safehouses",
+   "group": "Landmarks",
+   "x": -2352,
+   "y": -5530,
+   "area": "Key Lento",
+   "near": null,
+   "note": null,
+   "realPlace": "12522 FL-24, Cedar Key, FL 32625, USA",
+   "realLat": 29.14431,
+   "realLng": -83.03376,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL266",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L131",
+   "name": "Pegassi Residences North Tower",
+   "category": "safehouses",
+   "categoryName": "Safehouses",
+   "group": "Landmarks",
+   "x": -4,
+   "y": -959,
+   "area": "Tequesta Retreat, Vice City",
+   "near": null,
+   "note": null,
+   "realPlace": "Aston Martin Residences, 300 Biscayne Blvd Way, Miami, FL 33131, USA",
+   "realLat": 25.77053,
+   "realLng": -80.18826,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL131",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L16",
+   "name": "Y Vice City",
+   "category": "safehouses",
+   "categoryName": "Safehouses",
+   "group": "Landmarks",
+   "x": 1958,
+   "y": 1591,
+   "area": "Washington Beach, Vice Beach",
+   "near": null,
+   "note": null,
+   "realPlace": "W South Beach, 2201 Collins Ave, Miami Beach, FL 33139, USA",
+   "realLat": 25.79738,
+   "realLng": -80.12719,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL16",
+   "pageUrl": null,
+   "source": "gtadb"
+  }
+ ]
+}

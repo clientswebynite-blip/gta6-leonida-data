@@ -1,0 +1,225 @@
+{
+ "title": "GTA 6 map: Car meets",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-11-30",
+ "count": 7,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gta6help",
+   "name": "GTA6Help clothing store guide",
+   "url": "https://gta6help.com/guides/gta-6-clothing-stores/",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Store and car meet positions: GTA6Help (https://gta6help.com/map/data/), stores worked out from PowerPyx's in-game map screenshots, car meets placed from Game Rant's and PowerPyx's descriptions",
+   "covers": "Clothing and shoe stores, accurate to about a city block. Car meets, placed by hand from written descriptions, so approximate."
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  }
+ ],
+ "category": {
+  "slug": "car-meets",
+  "name": "Car meets",
+  "group": "Activities"
+ },
+ "items": [
+  {
+   "key": "car-meet:capri",
+   "name": "Car meet: Capri",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": -6600,
+   "y": -150,
+   "area": "Capri",
+   "near": "Capri",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Acapri",
+   "pageUrl": null,
+   "source": "gta6help"
+  },
+  {
+   "key": "car-meet:gloriana-key",
+   "name": "Hit 'n' Run meet: Gloriana Key",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": 599,
+   "y": -1836,
+   "area": "Gloriana Key",
+   "near": "Gloriana Key",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Agloriana-key",
+   "pageUrl": null,
+   "source": "gta6help"
+  },
+  {
+   "key": "car-meet:la-perle-hit-n-run",
+   "name": "Hit 'n' Run meet: La Perle",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": -648,
+   "y": 1914,
+   "area": "La Perle, Vice City",
+   "near": "La Perle, Vice City",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Ala-perle-hit-n-run",
+   "pageUrl": null,
+   "source": "gta6help"
+  },
+  {
+   "key": "car-meet:la-perle-sneakers",
+   "name": "Car meet: Sneaker Trade",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": -995,
+   "y": 1560,
+   "area": "La Perle, Vice City",
+   "near": "La Perle, Vice City",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Ala-perle-sneakers",
+   "pageUrl": null,
+   "source": "gta6help"
+  },
+  {
+   "key": "car-meet:la-perle-garage",
+   "name": "Car meet: Janjak's Garage",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": -1268,
+   "y": 1150,
+   "area": "La Perle, Vice City",
+   "near": "La Perle, Vice City",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Ala-perle-garage",
+   "pageUrl": null,
+   "source": "gta6help"
+  },
+  {
+   "key": "car-meet:ocean-beach",
+   "name": "Hit 'n' Run meet: Ocean Beach",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": 1453,
+   "y": 1224,
+   "area": "Ocean Beach, Vice Beach",
+   "near": "Ocean Beach, Vice Beach",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Aocean-beach",
+   "pageUrl": null,
+   "source": "gta6help"
+  },
+  {
+   "key": "car-meet:salton",
+   "name": "Hit 'n' Run meet: Salton",
+   "category": "car-meets",
+   "categoryName": "Car meets",
+   "group": "Activities",
+   "x": -1500,
+   "y": 150,
+   "area": "Westbrook Dr, Salton, Vice City",
+   "near": "Salton, Vice City",
+   "note": "Approximate position",
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=car-meet%3Asalton",
+   "pageUrl": null,
+   "source": "gta6help"
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "title": "GTA 6 map: Sights",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-11-30",
+ "count": 13,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gtadb",
+   "name": "GTA VI Landmarks Data, map.gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "GTA VI Landmarks Data (CC BY 4.0), https://map.gtadb.org",
+   "covers": "Buildings, the real places they are based on, airports and marinas, police, hospitals and prisons, safehouses and sights."
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  }
+ ],
+ "category": {
+  "slug": "sights",
+  "name": "Sights",
+  "group": "Landmarks"
+ },
+ "items": [
+  {
+   "key": "gtadb:L3115",
+   "name": "Gimme All Your Oil",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -115,
+   "y": 2026,
+   "area": "Catalan Blvd, Vice Decor District, Vice City",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL3115",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l3115",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L1111",
+   "name": "Kudzu House",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -4081,
+   "y": 2034,
+   "area": "Emerald Springs",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL1111",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l1111",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L3808",
+   "name": "Abandoned Church",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -5509,
+   "y": 6867,
+   "area": "Grayson",
+   "near": null,
+   "note": null,
+   "realPlace": "106 Saylor Ln, Bat Cave, NC 28710, USA",
+   "realLat": 35.44981,
+   "realLng": -82.27943,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL3808",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l3808",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L3754",
+   "name": "The Monument of Leonidan Supremacy",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -5869,
+   "y": 5539,
+   "area": "Kelly County",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL3754",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l3754",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L3757",
+   "name": "Fatal Incursion Plaque",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -3400,
+   "y": -6839,
+   "area": "Key Lento",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL3757",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l3757",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L1376",
+   "name": "Abandoned Hovercraft",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -9114,
+   "y": 1791,
+   "area": "Leonida",
+   "near": null,
+   "note": null,
+   "realPlace": "991 Bunker Ave, Green Cove Springs, FL 32043, USA",
+   "realLat": 29.97695,
+   "realLng": -81.65834,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL1376",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l1376",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L4452",
+   "name": "Wreck of the Meerwunder",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -5283,
+   "y": 8118,
+   "area": "Lummox County",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL4452",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l4452",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L430",
+   "name": "Experimental Dome Houses",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -6544,
+   "y": -2392,
+   "area": "Mariana County",
+   "near": null,
+   "note": null,
+   "realPlace": "Cape Romano Dome House, R8W9+4G, Marco Island, FL 34145, USA",
+   "realLat": 25.84518,
+   "realLng": -81.6812,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL430",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l430",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L3789",
+   "name": "Wild Hog Point Radar Base",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -7515,
+   "y": 3241,
+   "area": "Port Gellhorn",
+   "near": null,
+   "note": null,
+   "realPlace": "Teufelsberg, Charlottenburg-Wilmersdorf, 14055 Berlin, Germany",
+   "realLat": 52.49722,
+   "realLng": 13.24111,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL3789",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l3789",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L285",
+   "name": "Landmark",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -6530,
+   "y": 3233,
+   "area": "Port Gellhorn",
+   "near": null,
+   "note": null,
+   "realPlace": "Central Panhandle Fair in Bay County, 2230 15th St, Panama City, FL 32405, USA",
+   "realLat": 30.17443,
+   "realLng": -85.63411,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL285",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l285",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L113",
+   "name": "Blanco Memorial",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": 792,
+   "y": 929,
+   "area": "Salton Memorial Island, Vice-Dale County",
+   "near": null,
+   "note": null,
+   "realPlace": "Flagler Memorial Monument, 1 Flagler Memorial Is, Miami Beach, FL 33139, USA",
+   "realLat": 25.78518,
+   "realLng": -80.15274,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL113",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l113",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L5134",
+   "name": "Pixel Fountain",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": -755,
+   "y": -877,
+   "area": "Tequesta",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL5134",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l5134",
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L4862",
+   "name": "Neptune Rises",
+   "category": "sights",
+   "categoryName": "Sights",
+   "group": "Landmarks",
+   "x": 1292,
+   "y": 2739,
+   "area": "Washington Beach, Vice Beach",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL4862",
+   "pageUrl": "https://gta6help.com/map/sights/#gtadb-l4862",
+   "source": "gtadb"
+  }
+ ]
+}

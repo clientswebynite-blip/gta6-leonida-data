@@ -1,0 +1,56 @@
+GTA 6 Leonida Data
+Copyright 2026 GTA6Help (https://gta6help.com)
+
+
+PART 1. Data compiled by GTA6Help: CC BY 4.0
+============================================
+
+The following parts of this repository are licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0):
+
+  - data/stores.json and data/stores.csv
+  - data/vehicles.json and data/vehicles.csv
+  - data/weapons.json and data/weapons.csv
+  - every place row with source "gta6help" in data/map/
+  - the GTA6Help additions to all other rows in data/map/: the categories
+    and groups, the keys, the "near" field, mapUrl and pageUrl
+  - data/map/summary.json
+  - the documentation (README.md, ATTRIBUTION.md, docs/) and the scripts
+
+You may share and adapt this material for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+Credit: GTA6Help, https://gta6help.com/map/data/
+
+Licence summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+PART 2. Upstream data: the terms of its own source
+==================================================
+
+Place rows from other sources are NOT relicensed by GTA6Help. They stay under
+the terms of their source. The "source" field of each row says which one
+applies.
+
+  source "gtavimap": GTAVIMap by jeanropke
+    https://jeanropke.github.io/GTAVIMap/
+    Terms: "You may reuse the data collected by GTAVIMap, subject to the
+    rights of the game's owners."
+    Credit: Location data: GTAVIMap by jeanropke
+    (https://jeanropke.github.io/GTAVIMap/)
+
+  source "gtadb": GTA VI Landmarks Data, map.gtadb.org
+    https://map.gtadb.org
+    Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+    Credit: GTA VI Landmarks Data (CC BY 4.0), https://map.gtadb.org
+
+
+PART 3. The game
+================
+
+Grand Theft Auto, Leonida and every name, brand and place in the game belong
+to Rockstar Games and Take-Two Interactive. Neither licence above grants any
+right in them. This is an unofficial fan project, not affiliated with or
+endorsed by Rockstar Games or Take-Two Interactive.

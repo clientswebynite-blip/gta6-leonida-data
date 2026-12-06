@@ -1,0 +1,175 @@
+slug,name,manufacturer,class,className,kind,slot,unique,variantOf,edition,confidence,url,classUrl
+scorpio-nipper-38,Scorpio Nipper .38,Scorpio,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/scorpio-nipper-38/,https://gta6help.com/weapons/pistols/
+girardi-es9,Girardi ES9,Girardi,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/girardi-es9/,https://gta6help.com/weapons/pistols/
+klose-k17,Klose K17,Klose,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/klose-k17/,https://gta6help.com/weapons/pistols/
+duke-1922,Duke 1922,Duke,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/duke-1922/,https://gta6help.com/weapons/pistols/
+girardi-es18,Girardi ES18,Girardi,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/girardi-es18/,https://gta6help.com/weapons/pistols/
+klose-k17-mcd,Klose K17 MCD,Klose,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/klose-k17-mcd/,https://gta6help.com/weapons/pistols/
+schlamm-drx,Schlamm DRX,Schlamm,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/schlamm-drx/,https://gta6help.com/weapons/pistols/
+fairview-kalinga-50,Fairview Kalinga .50,Fairview Firearms,pistols,Pistols,,Sidearm,false,,,reported,https://gta6help.com/weapons/fairview-kalinga-50/,https://gta6help.com/weapons/pistols/
+assassin-nipper-38,Assassin Nipper .38,Scorpio,pistols,Pistols,,Sidearm,true,scorpio-nipper-38,,reported,https://gta6help.com/weapons/gta-6-assassin-nipper-38/,https://gta6help.com/weapons/pistols/
+turnt-nipper-38,Turnt Nipper .38,Scorpio,pistols,Pistols,,Sidearm,true,scorpio-nipper-38,,reported,https://gta6help.com/weapons/turnt-nipper-38/,https://gta6help.com/weapons/pistols/
+zodiac-nipper-38,Zodiac Nipper .38,Scorpio,pistols,Pistols,,,true,,,reported,https://gta6help.com/weapons/zodiac-nipper-38/,https://gta6help.com/weapons/pistols/
+black-eagle-import-kalinga,Black Eagle Import Kalinga,Fairview Firearms,pistols,Pistols,,Sidearm,true,fairview-kalinga-50,,reported,https://gta6help.com/weapons/gta-6-black-eagle-warehouse-weapons/,https://gta6help.com/weapons/pistols/
+convict-kalinga-50,Convict Kalinga .50,Fairview Firearms,pistols,Pistols,,,true,,,reported,https://gta6help.com/weapons/convict-kalinga-50/,https://gta6help.com/weapons/pistols/
+duval-signature-es9,Duval Signature ES9,Girardi,pistols,Pistols,,Sidearm,true,girardi-es9,Ultimate Edition,reported,https://gta6help.com/weapons/girardi-es9-and-klose-k17/,https://gta6help.com/weapons/pistols/
+caminos-signature-k17,Caminos Signature K17,Klose,pistols,Pistols,,Sidearm,true,klose-k17,Ultimate Edition,reported,https://gta6help.com/weapons/girardi-es9-and-klose-k17/,https://gta6help.com/weapons/pistols/
+deadringer-1922,Deadringer 1922,Duke,pistols,Pistols,,Sidearm,true,duke-1922,,reported,https://gta6help.com/weapons/deadringer-1922/,https://gta6help.com/weapons/pistols/
+marthas-1922,Martha's 1922,Duke,pistols,Pistols,,Sidearm,true,duke-1922,,reported,https://gta6help.com/weapons/marthas-1922/,https://gta6help.com/weapons/pistols/
+money-bag-1922,Money Bag 1922,Duke,pistols,Pistols,,Sidearm,true,duke-1922,,reported,https://gta6help.com/weapons/money-bag-1922/,https://gta6help.com/weapons/pistols/
+the-silver-1922,The Silver 1922,Duke,pistols,Pistols,,Sidearm,true,duke-1922,,reported,https://gta6help.com/weapons/the-silver-1922/,https://gta6help.com/weapons/pistols/
+nite-raptor-k17,Nite Raptor K17,Klose,pistols,Pistols,,Sidearm,true,klose-k17,,reported,https://gta6help.com/weapons/nite-raptor-k17/,https://gta6help.com/weapons/pistols/
+ptt-youngins-k17,PTT Youngin$ K17,Klose,pistols,Pistols,,Sidearm,true,klose-k17,,reported,https://gta6help.com/weapons/ptt-youngins-k17/,https://gta6help.com/weapons/pistols/
+san4san-k17,San4San K17,Klose,pistols,Pistols,,Sidearm,true,klose-k17,,reported,https://gta6help.com/weapons/san4san-k17/,https://gta6help.com/weapons/pistols/
+stoner-k17-mcd,Stoner K17 MCD,Klose,pistols,Pistols,,Sidearm,true,klose-k17-mcd,,reported,https://gta6help.com/weapons/stoner-k17-mcd/,https://gta6help.com/weapons/pistols/
+rogue-alpha-drx,Rogue Alpha DRX,Schlamm,pistols,Pistols,,Sidearm,true,schlamm-drx,,reported,https://gta6help.com/weapons/rogue-alpha-drx/,https://gta6help.com/weapons/pistols/
+the-patriarch-drx,The Patriarch DRX,Schlamm,pistols,Pistols,,Sidearm,true,schlamm-drx,,reported,https://gta6help.com/weapons/the-patriarch-drx/,https://gta6help.com/weapons/pistols/
+sand-storm-es9,Sand Storm ES9,Girardi,pistols,Pistols,,Sidearm,true,girardi-es9,,reported,https://gta6help.com/weapons/sand-storm-es9/,https://gta6help.com/weapons/pistols/
+quarter-mile-es9,Quarter Mile ES9,Girardi,pistols,Pistols,,,true,,,reported,https://gta6help.com/weapons/quarter-mile-es9/,https://gta6help.com/weapons/pistols/
+guardian-es18,Guardian ES18,Girardi,pistols,Pistols,,,true,girardi-es18,,reported,https://gta6help.com/weapons/guardian-es18/,https://gta6help.com/weapons/pistols/
+wortham-wcr1,Wortham WCR1,Wortham,revolvers,Revolvers,,Sidearm,false,,,reported,https://gta6help.com/weapons/wortham-wcr1/,https://gta6help.com/weapons/revolvers/
+hawk-and-little-38,Hawk & Little .38,Hawk & Little,revolvers,Revolvers,,Sidearm,false,,,reported,https://gta6help.com/weapons/hawk-and-little-38/,https://gta6help.com/weapons/revolvers/
+duke-mustang-357,Duke Mustang .357,Duke,revolvers,Revolvers,,Sidearm,false,,,reported,https://gta6help.com/weapons/duke-mustang-357/,https://gta6help.com/weapons/revolvers/
+scorpio-akulus,Scorpio Akulus,Scorpio,revolvers,Revolvers,,Sidearm,false,,,reported,https://gta6help.com/weapons/scorpio-akulus/,https://gta6help.com/weapons/revolvers/
+hawk-and-little-morgan,Hawk & Little Morgan,Hawk & Little,revolvers,Revolvers,,Sidearm,false,,Ultimate Edition,confirmed,https://gta6help.com/weapons/hawk-and-little-morgan-revolvers/,https://gta6help.com/weapons/revolvers/
+jasons-hawk-and-little-morgan,Jason's Hawk & Little Morgan,Hawk & Little,revolvers,Revolvers,,,true,hawk-and-little-morgan,Ultimate Edition,reported,https://gta6help.com/weapons/hawk-and-little-morgan-revolvers/,https://gta6help.com/weapons/revolvers/
+lucias-hawk-and-little-morgan,Lucia's Hawk & Little Morgan,Hawk & Little,revolvers,Revolvers,,,true,hawk-and-little-morgan,Ultimate Edition,reported,https://gta6help.com/weapons/hawk-and-little-morgan-revolvers/,https://gta6help.com/weapons/revolvers/
+cargo-handl-38,Cargo H&L .38,Hawk & Little,revolvers,Revolvers,,Sidearm,true,hawk-and-little-38,,reported,https://gta6help.com/weapons/cargo-handl-38/,https://gta6help.com/weapons/revolvers/
+donnies-handl-38,Donnie's H&L .38,Hawk & Little,revolvers,Revolvers,,Sidearm,true,hawk-and-little-38,,reported,https://gta6help.com/weapons/donnies-handl-38/,https://gta6help.com/weapons/revolvers/
+lyles-handl-38,Lyle's H&L .38,Hawk & Little,revolvers,Revolvers,,Sidearm,true,hawk-and-little-38,,reported,https://gta6help.com/weapons/lyles-handl-38/,https://gta6help.com/weapons/revolvers/
+jack-sheepe-handl-38,Jack Sheepe H&L .38,Hawk & Little,revolvers,Revolvers,,Sidearm,true,hawk-and-little-38,,reported,https://gta6help.com/weapons/jack-sheepe-handl-38/,https://gta6help.com/weapons/revolvers/
+ride-free-handl-38,Ride Free H&L .38,Hawk & Little,revolvers,Revolvers,,,true,,,reported,https://gta6help.com/weapons/ride-free-handl-38/,https://gta6help.com/weapons/revolvers/
+couch-potato-mustang-357,Couch Potato Mustang .357,Duke,revolvers,Revolvers,,Sidearm,true,duke-mustang-357,,reported,https://gta6help.com/weapons/couch-potato-mustang-357/,https://gta6help.com/weapons/revolvers/
+honky-tonk-mustang-357,Honky Tonk Mustang .357,Duke,revolvers,Revolvers,,Sidearm,true,duke-mustang-357,,reported,https://gta6help.com/weapons/honky-tonk-mustang-357/,https://gta6help.com/weapons/revolvers/
+iron-and-oak-wcr-1,Iron & Oak WCR-1,Wortham,revolvers,Revolvers,,Sidearm,true,wortham-wcr1,,reported,https://gta6help.com/weapons/iron-and-oak-wcr-1/,https://gta6help.com/weapons/revolvers/
+swamp-bait-akulus,Swamp Bait Akulus,Scorpio,revolvers,Revolvers,,Sidearm,true,scorpio-akulus,,reported,https://gta6help.com/weapons/swamp-bait-akulus/,https://gta6help.com/weapons/revolvers/
+kingfishers-akulus,Kingfishers Akulus,Scorpio,revolvers,Revolvers,,,true,scorpio-akulus,,reported,https://gta6help.com/weapons/kingfishers-akulus/,https://gta6help.com/weapons/revolvers/
+wortham-w-10,Wortham W-10,Wortham,smgs,SMGs,,Sidearm,false,,,reported,https://gta6help.com/weapons/wortham-w-10/,https://gta6help.com/weapons/smgs/
+zhang-wu-type-9,Zhang Wu Type 9,Zhang Wu,smgs,SMGs,,Sidearm,false,,,reported,https://gta6help.com/weapons/zhang-wu-type-9/,https://gta6help.com/weapons/smgs/
+deever-tech-dsg,Deever Tech DSG,Deever Tech,smgs,SMGs,,Sidearm,false,,,reported,https://gta6help.com/weapons/deever-tech-dsg/,https://gta6help.com/weapons/smgs/
+bzi-vatra,BZI Vatra,Bohemia Zbran Industries,smgs,SMGs,,Longarm,false,,,reported,https://gta6help.com/weapons/bzi-vatra/,https://gta6help.com/weapons/smgs/
+schlamm-dw-9,Schlamm DW-9,Schlamm,smgs,SMGs,,Longarm,false,,,reported,https://gta6help.com/weapons/schlamm-dw-9/,https://gta6help.com/weapons/smgs/
+vom-feuer-vf5,Vom Feuer VF5,Vom Feuer,smgs,SMGs,,Longarm,false,,,reported,https://gta6help.com/weapons/vom-feuer-vf5/,https://gta6help.com/weapons/smgs/
+vom-feuer-vf5c,Vom Feuer VF5C,Vom Feuer,smgs,SMGs,,Longarm,false,,,reported,https://gta6help.com/weapons/vom-feuer-vf5c/,https://gta6help.com/weapons/smgs/
+adb-pd-90,ADB PD-90,Armurerie de Belgique,smgs,SMGs,,Longarm,false,,,reported,https://gta6help.com/weapons/adb-pd-90/,https://gta6help.com/weapons/smgs/
+chromium-w-10,Chromium W-10,Wortham,smgs,SMGs,,Sidearm,true,wortham-w-10,,reported,https://gta6help.com/weapons/chromium-w-10/,https://gta6help.com/weapons/smgs/
+little-friend-w-10,Little Friend W-10,Wortham,smgs,SMGs,,Sidearm,true,wortham-w-10,,reported,https://gta6help.com/weapons/little-friend-w-10/,https://gta6help.com/weapons/smgs/
+moneymaker-w-10,Moneymaker W-10,Wortham,smgs,SMGs,,Sidearm,true,wortham-w-10,,reported,https://gta6help.com/weapons/moneymaker-w-10/,https://gta6help.com/weapons/smgs/
+conspiracist-type-9,Conspiracist Type 9,Zhang Wu,smgs,SMGs,,Sidearm,true,zhang-wu-type-9,,reported,https://gta6help.com/weapons/conspiracist-type-9/,https://gta6help.com/weapons/smgs/
+marabunta-grande-type-9,Marabunta Grande Type 9,Zhang Wu,smgs,SMGs,,Sidearm,true,zhang-wu-type-9,,reported,https://gta6help.com/weapons/marabunta-grande-type-9/,https://gta6help.com/weapons/smgs/
+neon-sunset-type-9,Neon Sunset Type 9,Zhang Wu,smgs,SMGs,,Sidearm,true,zhang-wu-type-9,,reported,https://gta6help.com/weapons/neon-sunset-type-9/,https://gta6help.com/weapons/smgs/
+eris-fresh-dsg,Eris Fresh DSG,Deever Tech,smgs,SMGs,,,true,deever-tech-dsg,,reported,https://gta6help.com/weapons/eris-fresh-dsg/,https://gta6help.com/weapons/smgs/
+chronic-vatra,Chronic Vatra,Bohemia Zbran Industries,smgs,SMGs,,Longarm,true,bzi-vatra,,reported,https://gta6help.com/weapons/chronic-vatra/,https://gta6help.com/weapons/smgs/
+double-cross-vatra,Double Cross Vatra,Bohemia Zbran Industries,smgs,SMGs,,Longarm,true,bzi-vatra,,reported,https://gta6help.com/weapons/double-cross-vatra/,https://gta6help.com/weapons/smgs/
+spangled-vatra,Spangled Vatra,Bohemia Zbran Industries,smgs,SMGs,,Longarm,true,bzi-vatra,,reported,https://gta6help.com/weapons/spangled-vatra/,https://gta6help.com/weapons/smgs/
+kolt-and-associates-vatra,Kolt & Associates Vatra,Bohemia Zbran Industries,smgs,SMGs,,,true,,,reported,https://gta6help.com/weapons/kolt-and-associates-vatra/,https://gta6help.com/weapons/smgs/
+dazzler-dw-9,Dazzler DW-9,Schlamm,smgs,SMGs,,Longarm,true,schlamm-dw-9,,reported,https://gta6help.com/weapons/dazzler-dw-9/,https://gta6help.com/weapons/smgs/
+furry-dw-9,Furry DW-9,Schlamm,smgs,SMGs,,,true,,,reported,https://gta6help.com/weapons/furry-dw-9/,https://gta6help.com/weapons/smgs/
+crabshack-vf5,Crabshack VF5,Vom Feuer,smgs,SMGs,,Longarm,true,vom-feuer-vf5,,reported,https://gta6help.com/weapons/gta-6-crabshack-vf5/,https://gta6help.com/weapons/smgs/
+guardia-brothers-vf5,Guardia Brothers VF5,Vom Feuer,smgs,SMGs,,Longarm,true,vom-feuer-vf5,,reported,https://gta6help.com/weapons/guardia-brothers-vf5/,https://gta6help.com/weapons/smgs/
+scrapper-vf5c,Scrapper VF5C,Vom Feuer,smgs,SMGs,,Longarm,true,vom-feuer-vf5c,,reported,https://gta6help.com/weapons/scrapper-vf5c/,https://gta6help.com/weapons/smgs/
+fortune-and-son-moreland-850,Fortune & Son Moreland 850,Fortune & Son,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/fortune-and-son-moreland-850/,https://gta6help.com/weapons/shotguns/
+fortune-and-son-gorse-425,Fortune & Son Gorse 425,Fortune & Son,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/fortune-and-son-gorse-425/,https://gta6help.com/weapons/shotguns/
+shrewsbury-drifter,Shrewsbury Drifter,Shrewsbury,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/shrewsbury-drifter/,https://gta6help.com/weapons/shotguns/
+shrewsbury-hobo,Shrewsbury Hobo,Shrewsbury,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/shrewsbury-hobo/,https://gta6help.com/weapons/shotguns/
+mason-and-keen-longshot,Mason & Keen Longshot,Mason & Keen,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/mason-and-keen-longshot/,https://gta6help.com/weapons/shotguns/
+mason-and-keen-shortstraw,Mason & Keen Shortstraw,Mason & Keen,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/mason-and-keen-shortstraw/,https://gta6help.com/weapons/shotguns/
+girardi-az1200,Girardi AZ1200,Girardi,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/girardi-az1200/,https://gta6help.com/weapons/shotguns/
+girardi-verro,Girardi Verro,Girardi,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/girardi-verro/,https://gta6help.com/weapons/shotguns/
+girardi-super400,Girardi Super400,Girardi,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/girardi-super400/,https://gta6help.com/weapons/shotguns/
+kozlov-kvga-12,Kozlov KVGA-12,Kozlov,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/kozlov-kvga-12/,https://gta6help.com/weapons/shotguns/
+goodwin-comshot-12,Goodwin Comshot 12,Goodwin,shotguns,Shotguns,,Longarm,false,,,reported,https://gta6help.com/weapons/goodwin-comshot-12/,https://gta6help.com/weapons/shotguns/
+backdoor-hobo,Backdoor Hobo,Shrewsbury,shotguns,Shotguns,,Longarm,true,shrewsbury-hobo,,reported,https://gta6help.com/weapons/backdoor-hobo/,https://gta6help.com/weapons/shotguns/
+basher-gorse-425,Basher Gorse 425,Fortune & Son,shotguns,Shotguns,,Longarm,true,fortune-and-son-gorse-425,,reported,https://gta6help.com/weapons/basher-gorse-425/,https://gta6help.com/weapons/shotguns/
+bruiser-super400,Bruiser Super400,Girardi,shotguns,Shotguns,,Longarm,true,girardi-super400,,reported,https://gta6help.com/weapons/bruiser-super400/,https://gta6help.com/weapons/shotguns/
+darknite-drifter,Darknite Drifter,Shrewsbury,shotguns,Shotguns,,Longarm,true,shrewsbury-drifter,,reported,https://gta6help.com/weapons/darknite-drifter/,https://gta6help.com/weapons/shotguns/
+dirty-drifter,Dirty Drifter,Shrewsbury,shotguns,Shotguns,,Longarm,true,shrewsbury-drifter,,reported,https://gta6help.com/weapons/dirty-drifter/,https://gta6help.com/weapons/shotguns/
+final-chapter-kvga-12,Final Chapter KVGA-12,Kozlov,shotguns,Shotguns,,Longarm,true,kozlov-kvga-12,,reported,https://gta6help.com/weapons/final-chapter-kvga-12/,https://gta6help.com/weapons/shotguns/
+final-chapter-shortstraw,Final Chapter Shortstraw,Mason & Keen,shotguns,Shotguns,,Longarm,true,mason-and-keen-shortstraw,,reported,https://gta6help.com/weapons/final-chapter-shortstraw/,https://gta6help.com/weapons/shotguns/
+gutterball-moreland-850,Gutterball Moreland 850,Fortune & Son,shotguns,Shotguns,,Longarm,true,fortune-and-son-moreland-850,,reported,https://gta6help.com/weapons/gutterball-moreland-850/,https://gta6help.com/weapons/shotguns/
+hellspawn-comshot-12,Hellspawn Comshot 12,Goodwin,shotguns,Shotguns,,Longarm,true,goodwin-comshot-12,,reported,https://gta6help.com/weapons/hellspawn-comshot-12/,https://gta6help.com/weapons/shotguns/
+hostile-super400,Hostile Super400,Girardi,shotguns,Shotguns,,Longarm,true,girardi-super400,,reported,https://gta6help.com/weapons/hostile-super400/,https://gta6help.com/weapons/shotguns/
+nitepower-az1200,Nitepower AZ1200,Girardi,shotguns,Shotguns,,Longarm,true,girardi-az1200,,reported,https://gta6help.com/weapons/nitepower-az1200/,https://gta6help.com/weapons/shotguns/
+san4san-gorse-425,San4San Gorse 425,Fortune & Son,shotguns,Shotguns,,Longarm,true,fortune-and-son-gorse-425,,reported,https://gta6help.com/weapons/san4san-gorse-425/,https://gta6help.com/weapons/shotguns/
+smuggler-gorse-425,Smuggler Gorse 425,Fortune & Son,shotguns,Shotguns,,Longarm,true,fortune-and-son-gorse-425,,reported,https://gta6help.com/weapons/gta-6-smuggler-gorse-425/,https://gta6help.com/weapons/shotguns/
+throttler-verro,Throttler Verro,Girardi,shotguns,Shotguns,,Longarm,true,girardi-verro,,reported,https://gta6help.com/weapons/throttler-verro/,https://gta6help.com/weapons/shotguns/
+unpacked-comshot-12,Unpacked Comshot 12,Goodwin,shotguns,Shotguns,,Longarm,true,goodwin-comshot-12,,reported,https://gta6help.com/weapons/unpacked-comshot-12/,https://gta6help.com/weapons/shotguns/
+watcher-pro-moreland-850,Watcher Pro Moreland 850,Fortune & Son,shotguns,Shotguns,,Longarm,true,fortune-and-son-moreland-850,,reported,https://gta6help.com/weapons/watcher-pro-moreland-850/,https://gta6help.com/weapons/shotguns/
+woodhatch-longshot,Woodhatch Longshot,Mason & Keen,shotguns,Shotguns,,Longarm,true,mason-and-keen-longshot,,reported,https://gta6help.com/weapons/woodhatch-longshot/,https://gta6help.com/weapons/shotguns/
+cpd-moreland-850,CPD Moreland 850,Fortune & Son,shotguns,Shotguns,,,true,fortune-and-son-moreland-850,,reported,https://gta6help.com/weapons/cpd-moreland-850/,https://gta6help.com/weapons/shotguns/
+marabunta-grande-hobo,Marabunta Grande Hobo,Shrewsbury,shotguns,Shotguns,,,true,,,reported,https://gta6help.com/weapons/marabunta-grande-hobo/,https://gta6help.com/weapons/shotguns/
+duke-556,Duke 556,Duke,assault-rifles,Assault rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/duke-556/,https://gta6help.com/weapons/assault-rifles/
+hillinger-heathen,Hillinger Heathen,Hillinger,assault-rifles,Assault rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/hillinger-heathen/,https://gta6help.com/weapons/assault-rifles/
+vom-feuer-vf-g1,Vom Feuer VF-G1,Vom Feuer,assault-rifles,Assault rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/vom-feuer-vf-g1/,https://gta6help.com/weapons/assault-rifles/
+kozlov-kz-59,Kozlov KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/kozlov-kz-59/,https://gta6help.com/weapons/assault-rifles/
+kozlov-hind,Kozlov Hind,Kozlov,assault-rifles,Assault rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/kozlov-hind/,https://gta6help.com/weapons/assault-rifles/
+adb-fra,ADB FRA,Armurerie de Belgique,assault-rifles,Assault rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/adb-fra/,https://gta6help.com/weapons/assault-rifles/
+clunker-556,Clunker 556,Duke,assault-rifles,Assault rifles,,Longarm,true,duke-556,,reported,https://gta6help.com/weapons/clunker-556/,https://gta6help.com/weapons/assault-rifles/
+cockroach-xtreme-556,Cockroach Xtreme 556,Duke,assault-rifles,Assault rifles,,Longarm,true,duke-556,,reported,https://gta6help.com/weapons/cockroach-xtreme-556/,https://gta6help.com/weapons/assault-rifles/
+cold-war-556,Cold War 556,Duke,assault-rifles,Assault rifles,,Longarm,true,duke-556,,reported,https://gta6help.com/weapons/cold-war-556/,https://gta6help.com/weapons/assault-rifles/
+drug-mule-kz-59,Drug Mule KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-kz-59,,reported,https://gta6help.com/weapons/drug-mule-kz-59/,https://gta6help.com/weapons/assault-rifles/
+grx-556,GRX 556,Duke,assault-rifles,Assault rifles,,Longarm,true,duke-556,,reported,https://gta6help.com/weapons/grx-556/,https://gta6help.com/weapons/assault-rifles/
+kingpin-heathen,Kingpin Heathen,Hillinger,assault-rifles,Assault rifles,,Longarm,true,hillinger-heathen,,reported,https://gta6help.com/weapons/kingpin-heathen/,https://gta6help.com/weapons/assault-rifles/
+kolt-and-associates-556,Kolt & Associates 556,Duke,assault-rifles,Assault rifles,,Longarm,true,duke-556,,reported,https://gta6help.com/weapons/kolt-and-associates-556/,https://gta6help.com/weapons/assault-rifles/
+la-polilla-negra-kz-59,La Polilla Negra KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-kz-59,,reported,https://gta6help.com/weapons/gta-6-la-polilla-negra-kz-59/,https://gta6help.com/weapons/assault-rifles/
+la-polilla-negra-vf-g1,La Polilla Negra VF-G1,Vom Feuer,assault-rifles,Assault rifles,,Longarm,true,vom-feuer-vf-g1,,reported,https://gta6help.com/weapons/la-polilla-negra-vf-g1/,https://gta6help.com/weapons/assault-rifles/
+little-cuba-hind,Little Cuba Hind,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-hind,,reported,https://gta6help.com/weapons/little-cuba-hind/,https://gta6help.com/weapons/assault-rifles/
+marabunta-grande-kz-59,Marabunta Grande KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-kz-59,,reported,https://gta6help.com/weapons/marabunta-grande-kz-59/,https://gta6help.com/weapons/assault-rifles/
+nightmare-kz-59,Nightmare KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-kz-59,,reported,https://gta6help.com/weapons/nightmare-kz-59/,https://gta6help.com/weapons/assault-rifles/
+petes-kz-59,Pete's KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-kz-59,,reported,https://gta6help.com/weapons/petes-kz-59/,https://gta6help.com/weapons/assault-rifles/
+san4san-kz-59,San4San KZ-59,Kozlov,assault-rifles,Assault rifles,,Longarm,true,kozlov-kz-59,,reported,https://gta6help.com/weapons/san4san-kz-59/,https://gta6help.com/weapons/assault-rifles/
+star-spangled-556,Star Spangled 556,Duke,assault-rifles,Assault rifles,,Longarm,true,duke-556,,reported,https://gta6help.com/weapons/star-spangled-556/,https://gta6help.com/weapons/assault-rifles/
+guardia-brothers-fra,Guardia Brothers FRA,Armurerie de Belgique,assault-rifles,Assault rifles,,,true,,,reported,https://gta6help.com/weapons/gta-6-guardia-brothers-fra/,https://gta6help.com/weapons/assault-rifles/
+vice-city-heathen,Vice City Heathen,Hillinger,assault-rifles,Assault rifles,,,true,hillinger-heathen,,reported,https://gta6help.com/weapons/vice-city-heathen/,https://gta6help.com/weapons/assault-rifles/
+rauls-heist-556,Raul's Heist 556,Duke,assault-rifles,Assault rifles,,,true,,,reported,https://gta6help.com/weapons/rauls-heist-556/,https://gta6help.com/weapons/assault-rifles/
+rauls-cqb-556,Raul's CQB 556,Duke,assault-rifles,Assault rifles,,,true,,,reported,https://gta6help.com/weapons/rauls-cqb-556/,https://gta6help.com/weapons/assault-rifles/
+hawk-and-little-mediator,Hawk & Little Mediator,Hawk & Little,tactical-rifles,Tactical rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/hawk-and-little-mediator/,https://gta6help.com/weapons/tactical-rifles/
+wortham-w-14,Wortham W-14,Wortham,tactical-rifles,Tactical rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/wortham-w-14/,https://gta6help.com/weapons/tactical-rifles/
+hillinger-m306,Hillinger M306,Hillinger,tactical-rifles,Tactical rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/hillinger-m306/,https://gta6help.com/weapons/tactical-rifles/
+hillinger-m306-tmr,Hillinger M306 TMR,Hillinger,tactical-rifles,Tactical rifles,,Longarm,false,hillinger-m306,,reported,https://gta6help.com/weapons/hillinger-m306-tmr/,https://gta6help.com/weapons/tactical-rifles/
+black-eagle-import-m306-tmr,Black Eagle Import M306 TMR,Hillinger,tactical-rifles,Tactical rifles,,Longarm,true,hillinger-m306-tmr,,reported,https://gta6help.com/weapons/gta-6-black-eagle-warehouse-weapons/,https://gta6help.com/weapons/tactical-rifles/
+mossy-mediator,Mossy Mediator,Hawk & Little,tactical-rifles,Tactical rifles,,Longarm,true,hawk-and-little-mediator,,reported,https://gta6help.com/weapons/mossy-mediator/,https://gta6help.com/weapons/tactical-rifles/
+fortune-and-son-laird-350,Fortune & Son Laird 350,Fortune & Son,sniper-rifles,Sniper rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/fortune-and-son-laird-350/,https://gta6help.com/weapons/sniper-rifles/
+shrewsbury-sm-69,Shrewsbury SM-69,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/shrewsbury-sm-69/,https://gta6help.com/weapons/sniper-rifles/
+shrewsbury-sms-01,Shrewsbury SMS-01,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/shrewsbury-sms-01/,https://gta6help.com/weapons/sniper-rifles/
+fairview-ff-sr,Fairview FF-SR,Fairview Firearms,sniper-rifles,Sniper rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/fairview-ff-sr/,https://gta6help.com/weapons/sniper-rifles/
+fairview-ff-50,Fairview FF-50,Fairview Firearms,sniper-rifles,Sniper rifles,,Longarm,false,,,reported,https://gta6help.com/weapons/fairview-ff-50/,https://gta6help.com/weapons/sniper-rifles/
+island-poacher-ff-50,Island Poacher FF-50,Fairview Firearms,sniper-rifles,Sniper rifles,,Longarm,true,fairview-ff-50,,reported,https://gta6help.com/weapons/island-poacher-ff-50/,https://gta6help.com/weapons/sniper-rifles/
+hunters-laird-350,Hunter's Laird 350,Fortune & Son,sniper-rifles,Sniper rifles,,Longarm,true,fortune-and-son-laird-350,,reported,https://gta6help.com/weapons/gta-6-hunters-laird-350/,https://gta6help.com/weapons/sniper-rifles/
+cruel-huntsmans-sm-69,Cruel Huntsman's SM-69,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,true,shrewsbury-sm-69,,reported,https://gta6help.com/weapons/cruel-huntsmans-sm-69/,https://gta6help.com/weapons/sniper-rifles/
+fincredible-laird-350,Fincredible Laird 350,Fortune & Son,sniper-rifles,Sniper rifles,,Longarm,true,fortune-and-son-laird-350,,reported,https://gta6help.com/weapons/fincredible-laird-350/,https://gta6help.com/weapons/sniper-rifles/
+firebreak-sm-69,Firebreak SM-69,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,true,shrewsbury-sm-69,,reported,https://gta6help.com/weapons/firebreak-sm-69/,https://gta6help.com/weapons/sniper-rifles/
+kingfishers-laird-350,Kingfishers Laird 350,Fortune & Son,sniper-rifles,Sniper rifles,,Longarm,true,fortune-and-son-laird-350,,reported,https://gta6help.com/weapons/kingfishers-laird-350/,https://gta6help.com/weapons/sniper-rifles/
+killtelligence-sm-69,Killtelligence SM-69,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,true,shrewsbury-sm-69,,reported,https://gta6help.com/weapons/killtelligence-sm-69/,https://gta6help.com/weapons/sniper-rifles/
+twins-laird-350,Twin's Laird 350,Fortune & Son,sniper-rifles,Sniper rifles,,Longarm,true,fortune-and-son-laird-350,,reported,https://gta6help.com/weapons/twins-laird-350/,https://gta6help.com/weapons/sniper-rifles/
+mister-mangrove-laird-350,Mister Mangrove Laird 350,Fortune & Son,sniper-rifles,Sniper rifles,,Longarm,true,fortune-and-son-laird-350,,reported,https://gta6help.com/weapons/mister-mangrove-laird-350/,https://gta6help.com/weapons/sniper-rifles/
+gun-nut-sms-01,Gun Nut SMS-01,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,true,shrewsbury-sms-01,,reported,https://gta6help.com/weapons/gun-nut-sms-01/,https://gta6help.com/weapons/sniper-rifles/
+fib-sm-69,FIB SM-69,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,true,shrewsbury-sm-69,,reported,https://gta6help.com/weapons/fib-sm-69/,https://gta6help.com/weapons/sniper-rifles/
+iaa-sms-01,IAA SMS-01,Shrewsbury,sniper-rifles,Sniper rifles,,Longarm,true,shrewsbury-sms-01,,reported,https://gta6help.com/weapons/iaa-sms-01/,https://gta6help.com/weapons/sniper-rifles/
+internal-affairs-ff-sr,Internal Affairs FF-SR,Fairview Firearms,sniper-rifles,Sniper rifles,,Longarm,true,fairview-ff-sr,,reported,https://gta6help.com/weapons/internal-affairs-ff-sr/,https://gta6help.com/weapons/sniper-rifles/
+adb-m350,ADB M350,Armurerie de Belgique,machine-guns,Machine guns,,Longarm,false,,,reported,https://gta6help.com/weapons/adb-m350/,https://gta6help.com/weapons/machine-guns/
+goodwin-lmg-6,Goodwin LMG 6,Goodwin,machine-guns,Machine guns,,Longarm,false,,,reported,https://gta6help.com/weapons/goodwin-lmg-6/,https://gta6help.com/weapons/machine-guns/
+mercenary-lmg-6,Mercenary LMG 6,Goodwin,machine-guns,Machine guns,,Longarm,true,goodwin-lmg-6,,reported,https://gta6help.com/weapons/mercenary-lmg-6/,https://gta6help.com/weapons/machine-guns/
+franciscos-lmg-6,Francisco's LMG 6,Goodwin,machine-guns,Machine guns,,,true,,,reported,https://gta6help.com/weapons/franciscos-lmg-6/,https://gta6help.com/weapons/machine-guns/
+hillinger-boomer,Hillinger Boomer,Hillinger,launchers,Launchers,,Longarm,false,,,reported,https://gta6help.com/weapons/hillinger-boomer/,https://gta6help.com/weapons/launchers/
+deever-tech-glr40,Deever Tech GLR40,Deever Tech,launchers,Launchers,,Longarm,false,,,reported,https://gta6help.com/weapons/deever-tech-glr40/,https://gta6help.com/weapons/launchers/
+hauners-h-at,Hauners H-AT,Hauners Industries,launchers,Launchers,,Longarm,false,,,reported,https://gta6help.com/weapons/hauners-h-at/,https://gta6help.com/weapons/launchers/
+frag-grenade,Frag Grenade,,throwables,Throwables,,Equipment,false,,,reported,https://gta6help.com/weapons/frag-grenade/,https://gta6help.com/weapons/throwables/
+sticky-bomb,Sticky Bomb,,throwables,Throwables,,Equipment,false,,,reported,https://gta6help.com/weapons/sticky-bomb/,https://gta6help.com/weapons/throwables/
+molotov,Molotov,,throwables,Throwables,,,false,,,reported,https://gta6help.com/weapons/molotov/,https://gta6help.com/weapons/throwables/
+hunting-knife,Hunting Knife,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/hunting-knife/,https://gta6help.com/weapons/melee/
+bushcraft-knife,Bushcraft Knife,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/bushcraft-knife/,https://gta6help.com/weapons/melee/
+edc-knife,EDC Knife,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/edc-knife/,https://gta6help.com/weapons/melee/
+survival-knife,Survival Knife,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/survival-knife/,https://gta6help.com/weapons/melee/
+diving-knife,Diving Knife,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/diving-knife/,https://gta6help.com/weapons/melee/
+combat-knife,Combat Knife,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/combat-knife/,https://gta6help.com/weapons/melee/
+switchblade,Switchblade,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/switchblade/,https://gta6help.com/weapons/melee/
+brass-knuckles,Brass Knuckles,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/brass-knuckles/,https://gta6help.com/weapons/melee/
+baton,Baton,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/baton/,https://gta6help.com/weapons/melee/
+baseball-bat,Baseball Bat,,melee,Melee,,Melee,false,,,reported,https://gta6help.com/weapons/baseball-bat/,https://gta6help.com/weapons/melee/
+buntosaurus-bat,Buntosaurus Bat,,melee,Melee,,Melee,true,baseball-bat,,reported,https://gta6help.com/weapons/buntosaurus-bat/,https://gta6help.com/weapons/melee/
+soldiers-combat-knife,Soldier's Combat Knife,,melee,Melee,,Melee,true,combat-knife,,reported,https://gta6help.com/weapons/soldiers-combat-knife/,https://gta6help.com/weapons/melee/
+explorers-knife,Explorer's Knife,,melee,Melee,,Melee,true,diving-knife,,reported,https://gta6help.com/weapons/explorers-knife/,https://gta6help.com/weapons/melee/
+shark-knife,Shark Knife,,melee,Melee,,Melee,true,diving-knife,,reported,https://gta6help.com/weapons/shark-knife/,https://gta6help.com/weapons/melee/
+cursed-knife,Cursed Knife,,melee,Melee,,Melee,true,edc-knife,,reported,https://gta6help.com/weapons/cursed-knife/,https://gta6help.com/weapons/melee/
+tallaloko-knife,Tallaloko Knife,,melee,Melee,,Melee,true,,,reported,https://gta6help.com/weapons/tallaloko-knife/,https://gta6help.com/weapons/melee/

@@ -1,0 +1,261 @@
+{
+ "title": "GTA 6 map: Police, hospitals and prisons",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-11-30",
+ "count": 9,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gtadb",
+   "name": "GTA VI Landmarks Data, map.gtadb.org",
+   "url": "https://map.gtadb.org",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "GTA VI Landmarks Data (CC BY 4.0), https://map.gtadb.org",
+   "covers": "Buildings, the real places they are based on, airports and marinas, police, hospitals and prisons, safehouses and sights."
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  }
+ ],
+ "category": {
+  "slug": "public-services",
+  "name": "Police, hospitals and prisons",
+  "group": "Landmarks"
+ },
+ "items": [
+  {
+   "key": "gtadb:L832",
+   "name": "Ambrosia Police Department",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -2839,
+   "y": 4266,
+   "area": "Ambrosia",
+   "near": null,
+   "note": null,
+   "realPlace": "DeSoto County Sheriff's Office, 208 E Cypress St, Arcadia, FL 34266, USA",
+   "realLat": 27.21739,
+   "realLng": -81.85657,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL832",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L527",
+   "name": "Leonida State Prison",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -5045,
+   "y": 1822,
+   "area": "Kelly County",
+   "near": null,
+   "note": null,
+   "realPlace": "Augusta State Medical Prison, 3001 Gordon Hwy, Grovetown, GA 30813, USA",
+   "realLat": 33.43194,
+   "realLng": -82.18762,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL527",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L290",
+   "name": "Police station",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -6209,
+   "y": 3055,
+   "area": "Port Gellhorn",
+   "near": null,
+   "note": null,
+   "realPlace": "Parker Police Station, 1001 W Park St, Panama City, FL 32404, USA",
+   "realLat": 30.12941,
+   "realLng": -85.60478,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL290",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L1129",
+   "name": "Main Gate",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -2681,
+   "y": -2939,
+   "area": "Prison, Hamlet",
+   "near": null,
+   "note": null,
+   "realPlace": "New River Correctional Institution, 7819 NW 228th St, Raiford, FL 32026, USA",
+   "realLat": 30.06153,
+   "realLng": -82.17785,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL1129",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L2760",
+   "name": "Vice City Hospital",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -1053,
+   "y": 912,
+   "area": "Rockridge, Vice City",
+   "near": null,
+   "note": null,
+   "realPlace": "Jackson Behavioral Health Hospital, 1695 NW 9th Ave, Miami, FL 33136, USA",
+   "realLat": 25.79076,
+   "realLng": -80.20945,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL2760",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L1587",
+   "name": "Brooks Health Care",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -1717,
+   "y": -2289,
+   "area": "Southside, Vice City",
+   "near": null,
+   "note": null,
+   "realPlace": "16501 S Dixie Hwy, Miami, FL 33157, USA",
+   "realLat": 25.61703,
+   "realLng": -80.34542,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL1587",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L1954",
+   "name": "Vice City Police Department",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": -1253,
+   "y": -1412,
+   "area": "Tequesta, Vice City",
+   "near": null,
+   "note": null,
+   "realPlace": "1324 SW 1st Ave, Miami, FL 33130, USA",
+   "realLat": 25.76089,
+   "realLng": -80.19476,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL1954",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L96",
+   "name": "St. Vitus Medical Center",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": 1037,
+   "y": 2106,
+   "area": "Vice Beach",
+   "near": null,
+   "note": null,
+   "realPlace": "Polly & Baron DeHirsch Meyer Tower, 4300 Alton Rd, Miami, FL 33140, USA",
+   "realLat": 25.81109,
+   "realLng": -80.14346,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL96",
+   "pageUrl": null,
+   "source": "gtadb"
+  },
+  {
+   "key": "gtadb:L3118",
+   "name": "Waning Sands Police Department",
+   "category": "public-services",
+   "categoryName": "Police, hospitals and prisons",
+   "group": "Landmarks",
+   "x": 144,
+   "y": 4109,
+   "area": "Waning Sands",
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=gtadb%3AL3118",
+   "pageUrl": null,
+   "source": "gtadb"
+  }
+ ]
+}

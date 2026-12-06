@@ -1,0 +1,333 @@
+{
+ "title": "GTA 6 map: Criminal compounds",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-11-30",
+ "count": 13,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gtavimap",
+   "name": "GTAVIMap by jeanropke",
+   "url": "https://jeanropke.github.io/GTAVIMap/",
+   "licence": "GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\"",
+   "licenceUrl": null,
+   "attribution": "Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/)",
+   "covers": "Collectibles, collectible cards, stunts and races, activities, crime, food and drink, shops and services, cars and travel. Names, categories and positions only."
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  }
+ ],
+ "category": {
+  "slug": "criminal-compounds",
+  "name": "Criminal compounds",
+  "group": "Crime"
+ },
+ "items": [
+  {
+   "key": "game:criminal-compounds-eaa93622",
+   "name": "Leonida Carrier Warehouse",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -2349,
+   "y": 693,
+   "area": null,
+   "near": "Balsero, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-eaa93622",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-eaa93622",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-fb5540c3",
+   "name": "Gas Station Meth Front",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -3382,
+   "y": 2816,
+   "area": null,
+   "near": "Kelly County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-fb5540c3",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-fb5540c3",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-55e580cf",
+   "name": "Exotic Animals Front",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -2460,
+   "y": -5981,
+   "area": null,
+   "near": "Key Lento",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-55e580cf",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-55e580cf",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-da3b562a",
+   "name": "Cigar Import",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -1071,
+   "y": 1259,
+   "area": null,
+   "near": "La Perle, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-da3b562a",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-da3b562a",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-7d0b3011",
+   "name": "Carter Mining Boathouse",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -3890,
+   "y": 8591,
+   "area": null,
+   "near": "Lummox County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-7d0b3011",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-7d0b3011",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-fac3a17c",
+   "name": "Industrial Weed Grow",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -5337,
+   "y": -1176,
+   "area": null,
+   "near": "Mariana County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-fac3a17c",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-fac3a17c",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-8bb4548d",
+   "name": "Mill Station Radar Base",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -4949,
+   "y": -2548,
+   "area": null,
+   "near": "Mariana County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-8bb4548d",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-8bb4548d",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-7943b48b",
+   "name": "Ocean Beach Lab",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": 1811,
+   "y": 608,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-7943b48b",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-7943b48b",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-1ef30d7c",
+   "name": "Barbershop Weed Front",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -6336,
+   "y": 3281,
+   "area": null,
+   "near": "Port Gellhorn",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-1ef30d7c",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-1ef30d7c",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-07069291",
+   "name": "Vespucci Mansion",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": 489,
+   "y": 1213,
+   "area": null,
+   "near": "Rialto Islands",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-07069291",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-07069291",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-bc81556e",
+   "name": "Slator Towing Inc",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -1434,
+   "y": -1344,
+   "area": null,
+   "near": "Salton, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-bc81556e",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-bc81556e",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-678e25ca",
+   "name": "Chatfield Storage & Logistics",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": 119,
+   "y": 358,
+   "area": null,
+   "near": "Vice-Dale County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-678e25ca",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-678e25ca",
+   "source": "gtavimap"
+  },
+  {
+   "key": "game:criminal-compounds-582d473b",
+   "name": "Walker Farm",
+   "category": "criminal-compounds",
+   "categoryName": "Criminal compounds",
+   "group": "Crime",
+   "x": -4717,
+   "y": 4152,
+   "area": null,
+   "near": null,
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acriminal-compounds-582d473b",
+   "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-582d473b",
+   "source": "gtavimap"
+  }
+ ]
+}
