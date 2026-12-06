@@ -24,7 +24,7 @@ This dataset combines three sources. Every place row names its source in the `so
 ## GTA6Help
 
 - Site: https://gta6help.com, data documentation https://gta6help.com/map/data/
-- Rows: 84 clothing and shoe stores and 7 car meets on the map (`source` = `gta6help`), plus `stores`, `vehicles` and `weapons`
+- Rows: 84 clothing and shoe stores and 7 car meets on the map (`source` = `gta6help`), plus `stores` and `weapons`
 - Licence: CC BY 4.0, see [LICENSE](LICENSE)
 - Credit line: `GTA6Help (https://gta6help.com/map/data/)`
 
@@ -32,14 +32,14 @@ How the GTA6Help data was made:
 
 - **Store positions** were worked out by GTA6Help from the in-game map screenshots in PowerPyx's store guides, matched against the world map. Store names, kinds and counties follow the store lists of PowerPyx and GamerTweak. Accurate to about a city block.
 - **Car meet positions** were placed by hand by GTA6Help from the written descriptions of Game Rant and PowerPyx. Approximate.
-- **Vehicles** are facts only: names, model years, manufacturers and classes as they appear in the game, and whether a vehicle is new or returning. The list is checked against the vehicle list on GTA Wiki (https://gta.wiki/w/Vehicles_in_GTA_VI). No wiki text, real-life model notes, sightings, prices or stats are included.
 - **Weapons** are facts only: names, manufacturers, classes, inventory slots and confirmation status, compiled by GTA6Help from the outlets credited on https://gta6help.com/weapons/. No prices, stats, how-to-get text or notes are included. One weapon backed only by sources that do not allow republishing is left out.
 
 ## What is not in this dataset
 
 - No prose, article text or HTML from gta6help.com or anyone else.
 - No images.
-- No prices or stat bars for vehicles or weapons.
+- No prices or stat bars for weapons.
+- No vehicles list: the site's vehicle list is checked against GTA Wiki (CC BY-NC-SA), which does not match this repository's CC BY 4.0 licence.
 - No cheat codes: the list on gta6help.com is used there with permission from its source, which does not extend to this repository.
 - No clothing catalog data.
 - No data from GTABase, gtafits, Game8, MeowDB or NiaDB.

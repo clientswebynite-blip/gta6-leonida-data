@@ -1,8 +1,8 @@
 # GTA 6 Leonida Data
 
-Open data about Leonida, the state of Grand Theft Auto VI: every place on the [GTA6Help interactive map](https://gta6help.com/map/), the clothing and shoe stores, and fact lists of vehicles and weapons. Plain JSON and CSV, built for community tools, Discord bots, map mods, spreadsheets and research.
+Open data about Leonida, the state of Grand Theft Auto VI: every place on the [GTA6Help interactive map](https://gta6help.com/map/), the clothing and shoe stores, and a fact list of weapons. Plain JSON and CSV, built for community tools, Discord bots, map mods, spreadsheets and research.
 
-The same map data is documented and served live at [gta6help.com/map/data/](https://gta6help.com/map/data/). This repository is a versioned snapshot of it.
+Maintained by GTA6Help (https://gta6help.com/map/data/). The same map data is documented and served live at [gta6help.com/map/data/](https://gta6help.com/map/data/). This repository is a versioned snapshot of it.
 
 ## What is in it
 
@@ -14,10 +14,9 @@ The same map data is documented and served live at [gta6help.com/map/data/](http
 | 91 | of those from GTA6Help (84 clothing and shoe stores, 7 car meets) |
 | 2,018 | buildings with the latitude and longitude of the real place they are based on |
 | 84 | clothing and shoe stores, also as their own file |
-| 330 | vehicles (137 new in GTA 6, 193 returning) |
 | 174 | weapons |
 
-Map data last updated 2026-11-30. Vehicles 2026-12-01, weapons 2026-12-04.
+Map data last updated 2026-11-30. Weapons 2026-12-04.
 
 ## Files
 
@@ -29,7 +28,6 @@ All paths are relative to `data/`.
 | [`map/categories/<slug>.json`](data/map/categories/) | 97 files | One category per file, with a header that names its source and licence | [/map/data/](https://gta6help.com/map/data/) |
 | [`map/summary.json`](data/map/summary.json) | 1 | Total, count per category and count per source | [/map/data/](https://gta6help.com/map/data/) |
 | [`stores.json`](data/stores.json), [`stores.csv`](data/stores.csv) | 84 | Clothing and shoe stores: name, kind, district, county, x, y | [/map/](https://gta6help.com/map/), [/clothing/](https://gta6help.com/clothing/) |
-| [`vehicles.json`](data/vehicles.json), [`vehicles.csv`](data/vehicles.csv) | 330 | Vehicle names, model years, manufacturers, classes, new or returning | [/vehicles/](https://gta6help.com/vehicles/) |
 | [`weapons.json`](data/weapons.json), [`weapons.csv`](data/weapons.csv) | 174 | Weapon names, manufacturers, classes, inventory slots | [/weapons/](https://gta6help.com/weapons/) |
 
 There is no cheats file. The cheat list on [/cheats/gta-6-cheats/](https://gta6help.com/cheats/gta-6-cheats/) is used there with permission from its source, and that permission does not cover republishing it here.
@@ -52,13 +50,12 @@ There is no cheats file. The cheat list on [/cheats/gta-6-cheats/](https://gta6h
 | `pageUrl` | The row for this place on its category page on gta6help.com, or empty |
 | `source` | `gtavimap`, `gtadb` or `gta6help`. See the licence table |
 
-### Fields of vehicles, weapons and stores
+### Fields of weapons and stores
 
-- **vehicles:** `slug`, `name`, `year`, `manufacturer`, `class`, `className`, `status` (`new` or `returning`), `variantOf`, `unnamed` (shown in the game without a name; the name is descriptive), `confidence`, `url`, `classUrl`.
 - **weapons:** `slug`, `name`, `manufacturer`, `class`, `className`, `kind`, `slot`, `unique`, `variantOf`, `edition`, `confidence` (`confirmed` by Rockstar, or `reported` by at least two independent outlets), `url`, `classUrl`.
 - **stores:** `key`, `name`, `label`, `kind`, `kindName`, `area`, `county`, `x`, `y`, `ultimateEdition`, `mapUrl`, `map`.
 
-Vehicles and weapons carry no prices and no stats. Those are left out on purpose, see [ATTRIBUTION.md](ATTRIBUTION.md).
+Weapons carry no prices and no stats. Those are left out on purpose, see [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## Coordinates
 
@@ -115,9 +112,6 @@ print(real[["name", "realPlace", "realLat", "realLng"]].head())
 # Summary and one category with requests
 summary = requests.get(f"{BASE}/map/summary.json", timeout=30).json()
 print(summary["total"], [(s["id"], s["count"]) for s in summary["perSource"]])
-
-vehicles = pd.DataFrame(requests.get(f"{BASE}/vehicles.json", timeout=30).json()["items"])
-print(vehicles.groupby("className").size())
 ```
 
 ## Licences
@@ -128,7 +122,7 @@ Each place row says where it comes from in its `source` field. Credit that sourc
 | --- | --- | ---: | --- |
 | [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) by jeanropke (`gtavimap`) | Names, categories, positions and short notes (safe codes) of collectibles, activities, crime, food and drink, shops and services, cars and travel | 5,112 | "You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners." |
 | [GTA VI Landmarks Data](https://map.gtadb.org), map.gtadb.org (`gtadb`) | Buildings, districts, the real places they are based on, airports, marinas, public services, safehouses, sights | 5,044 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [GTA6Help](https://gta6help.com/map/data/) (`gta6help`) | Clothing and shoe store positions, car meet positions, the `near` field, categories and keys, and the vehicle, weapon and store files | 91 places, 84 stores, 330 vehicles, 174 weapons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE](LICENSE) |
+| [GTA6Help](https://gta6help.com/map/data/) (`gta6help`) | Clothing and shoe store positions, car meet positions, the `near` field, categories and keys, and the weapon and store files | 91 places, 84 stores, 174 weapons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE](LICENSE) |
 
 Grand Theft Auto, Leonida, and every name and place in the game belong to Rockstar Games and Take-Two Interactive. This is an unofficial fan project, not endorsed by them. Full credits: [ATTRIBUTION.md](ATTRIBUTION.md).
 

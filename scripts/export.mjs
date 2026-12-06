@@ -188,45 +188,6 @@ write(
 write("stores.csv", toCsv(stores, STORE_COLUMNS));
 
 /* ------------------------------------------------------------------ */
-/* Vehicles: facts only                                                */
-/* ------------------------------------------------------------------ */
-
-// No prices or stat bars: GTA6Help publishes none of its own, and the stat
-// bars on the website come from GTA Town, whose data terms do not allow
-// re-hosting the data as a dataset. No real-life model, sightings or notes.
-const { VEHICLES, VEHICLES_UPDATED } = await load("content/vehicles.ts");
-const { VEHICLE_CLASSES } = await load("lib/vehicles.ts");
-const vehicleClass = new Map(VEHICLE_CLASSES.map((c) => [c.slug, c]));
-
-const VEHICLE_COLUMNS = ["slug", "name", "year", "manufacturer", "class", "className", "status", "variantOf", "unnamed", "confidence", "url", "classUrl"];
-const vehicles = VEHICLE_CLASSES.flatMap((c) => VEHICLES.filter((v) => v.class === c.slug)).map((v) => ({
-  slug: v.slug,
-  name: v.name,
-  year: v.year ?? null,
-  manufacturer: v.manufacturer ?? null,
-  class: v.class,
-  className: vehicleClass.get(v.class)?.name ?? v.class,
-  status: v.status,
-  variantOf: v.variantOf ?? null,
-  unnamed: Boolean(v.unnamed),
-  confidence: v.confidence,
-  url: `${SITE_URL}/vehicles/${v.slug}/`,
-  classUrl: `${SITE_URL}/vehicles/${v.class}/`,
-}));
-
-write(
-  "vehicles.json",
-  json({
-    ...ownHeader("GTA 6 vehicles", vehicles.length, {
-      updated: VEHICLES_UPDATED,
-      note: "Facts only: names, model years, manufacturers and classes as they appear in the game. No prices or stats. status is new (first appearance in GTA 6) or returning.",
-    }),
-    items: vehicles,
-  }),
-);
-write("vehicles.csv", toCsv(vehicles, VEHICLE_COLUMNS));
-
-/* ------------------------------------------------------------------ */
 /* Weapons: facts only                                                 */
 /* ------------------------------------------------------------------ */
 
@@ -285,7 +246,6 @@ console.log(
       categories: categories.length,
       perSource,
       stores: stores.length,
-      vehicles: vehicles.length,
       weapons: weapons.length,
       weaponsLeftOut: dropped.map((w) => `${w.slug} (${w.sources.join(", ")})`),
     },

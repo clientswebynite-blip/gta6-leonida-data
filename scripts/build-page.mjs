@@ -13,6 +13,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const data = join(root, "data");
 const REPO = "clientswebynite-blip/gta6-leonida-data";
 const RAW = `https://raw.githubusercontent.com/${REPO}/main/data`;
+const PAGES_URL = "https://clientswebynite-blip.github.io/gta6-leonida-data/";
 const SITE = "https://gta6help.com";
 
 const read = (path) => JSON.parse(readFileSync(join(data, path), "utf8"));
@@ -22,7 +23,6 @@ const n = (value) => value.toLocaleString("en-US");
 
 const summary = read("map/summary.json");
 const stores = read("stores.json");
-const vehicles = read("vehicles.json");
 const weapons = read("weapons.json");
 const placeRows = csvRows("map/places.csv");
 const categoryFiles = readdirSync(join(data, "map/categories")).filter((f) => f.endsWith(".json"));
@@ -33,7 +33,6 @@ const files = [
   [link("map/places.csv"), n(placeRows), "Every place on the map", `<a href="${SITE}/map/">Map</a>`],
   [link("map/summary.json"), "1", "Totals per category and per source", `<a href="${SITE}/map/data/">Map data</a>`],
   [`${link("stores.json")} ${link("stores.csv")}`, n(stores.count), "Clothing and shoe stores", `<a href="${SITE}/clothing/">Clothing</a>`],
-  [`${link("vehicles.json")} ${link("vehicles.csv")}`, n(vehicles.count), "Vehicles, facts only", `<a href="${SITE}/vehicles/">Vehicles</a>`],
   [`${link("weapons.json")} ${link("weapons.csv")}`, n(weapons.count), "Weapons, facts only", `<a href="${SITE}/weapons/">Weapons</a>`],
 ];
 
@@ -61,9 +60,10 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="mJqGGNCY_8NfQZRU6leL-gg_mO8TugDu-gJ94wwJXjs" />
 <title>GTA 6 Leonida Data</title>
-<meta name="description" content="Open JSON and CSV data for GTA 6: ${n(summary.total)} places on the map of Leonida, clothing stores, vehicles and weapons.">
-<link rel="canonical" href="${SITE}/map/data/">
+<meta name="description" content="Open JSON and CSV data for GTA 6: ${n(summary.total)} places on the map of Leonida, clothing stores and weapons.">
+<link rel="canonical" href="${PAGES_URL}">
 <style>
 :root { --bg: #fbfbfc; --fg: #16171d; --muted: #5d6070; --line: #e2e4ea; --accent: #c2185b; --code: #f0f1f5; }
 @media (prefers-color-scheme: dark) { :root { --bg: #111218; --fg: #e9eaf0; --muted: #9a9db0; --line: #2a2c38; --accent: #ff6fa8; --code: #1c1e28; } }
@@ -96,12 +96,12 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
 <h1>GTA 6 Leonida Data</h1>
 <p class="lead">Open JSON and CSV data about Leonida, the state of Grand Theft Auto VI. Built for community tools, Discord bots and research.</p>
 <a class="cta" href="${SITE}/map/data/">Documentation on gta6help.com/map/data/</a>
+<a class="cta" href="${SITE}/map/">Interactive Leonida Map on gta6help.com/map/</a>
 
 <div class="stats">
 <div><b>${n(summary.total)}</b><span>places on the map</span></div>
 <div><b>${n(summary.categoryCount)}</b><span>map categories</span></div>
 <div><b>${n(stores.count)}</b><span>clothing and shoe stores</span></div>
-<div><b>${n(vehicles.count)}</b><span>vehicles</span></div>
 <div><b>${n(weapons.count)}</b><span>weapons</span></div>
 </div>
 
@@ -127,7 +127,7 @@ ${categoryList}
 ${sourceRows}
 </tbody>
 </table></div>
-<p>Vehicles, weapons and stores are GTA6Help data under CC BY 4.0. Full credits in <a href="https://github.com/${REPO}/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, licence terms in <a href="https://github.com/${REPO}/blob/main/LICENSE">LICENSE</a>.</p>
+<p>Weapons and stores are GTA6Help data under CC BY 4.0. Full credits in <a href="https://github.com/${REPO}/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, licence terms in <a href="https://github.com/${REPO}/blob/main/LICENSE">LICENSE</a>.</p>
 
 <h2>How to cite / link back</h2>
 <p>Link to <a href="${SITE}/map/data/">${SITE}/map/data/</a> and credit the source of the rows you use. Other pages: <a href="${SITE}/map/">interactive map</a>, <a href="${SITE}/vehicles/">vehicles</a>, <a href="${SITE}/weapons/">weapons</a>, <a href="${SITE}/cheats/gta-6-cheats/">cheats</a>, <a href="${SITE}/clothing/">clothing</a>.</p>

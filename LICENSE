@@ -9,7 +9,6 @@ The following parts of this repository are licensed under the Creative
 Commons Attribution 4.0 International licence (CC BY 4.0):
 
   - data/stores.json and data/stores.csv
-  - data/vehicles.json and data/vehicles.csv
   - data/weapons.json and data/weapons.csv
   - every place row with source "gta6help" in data/map/
   - the GTA6Help additions to all other rows in data/map/: the categories
