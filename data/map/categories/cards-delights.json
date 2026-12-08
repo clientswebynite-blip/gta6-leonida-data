@@ -1,0 +1,497 @@
+{
+ "title": "GTA 6 map: Delights dancers",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_name": "CC BY 4.0",
+ "license_scope": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) covers GTA6Help's own data in this file:  the fields GTA6Help adds to every row (key, category, categoryName, group, near, mapUrl, pageUrl), plus notes written by GTA6Help. Rows with source \"gtavimap\" are not relicensed by GTA6Help and keep the terms of GTAVIMap by jeanropke: GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\".",
+ "attribution": "Map data: GTA6Help (https://gta6help.com/map/data/), CC BY 4.0. Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/).",
+ "cite_as": "GTA6Help (2026). GTA 6 map data: places in Leonida, version 2026-12-07. https://gta6help.com/map/data/. Licensed under CC BY 4.0; upstream rows keep their own terms.",
+ "repository": "https://github.com/clientswebynite-blip/gta6-leonida-data",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-12-07",
+ "lastChecked": "2026-11-30",
+ "verificationLevels": [
+  {
+   "id": "game_files",
+   "description": "The position comes from the game files, through GTAVIMap (source gtavimap). Coordinates are in whole game metres."
+  },
+  {
+   "id": "external_dataset",
+   "description": "Taken over from the gtadb.org landmarks dataset (source gtadb), not checked by us. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
+  },
+  {
+   "id": "screenshot_derived",
+   "description": "Placed by GTA6Help by matching a published in-game map screenshot to our map tiles. Accurate to about a city block, not to the metre. A roaming animal is placed in the centre of its search area."
+  },
+  {
+   "id": "description_derived",
+   "description": "Placed by GTA6Help from a written description only, so somewhere in the neighbourhood."
+  },
+  {
+   "id": "verified_in_game",
+   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+  }
+ ],
+ "count": 18,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gtavimap",
+   "name": "GTAVIMap by jeanropke",
+   "url": "https://jeanropke.github.io/GTAVIMap/",
+   "licence": "GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\"",
+   "licenceUrl": null,
+   "attribution": "Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/)",
+   "covers": "Collectibles, collectible cards, stunts and races, activities, crime, food and drink, shops and services, cars and travel. Names, categories and positions only.",
+   "lastChecked": "2026-11-30"
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  },
+  {
+   "name": "verification",
+   "description": "Where the position comes from and how it was checked: game_files, external_dataset, screenshot_derived, description_derived or verified_in_game. See verificationLevels."
+  },
+  {
+   "name": "lastChecked",
+   "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  }
+ ],
+ "category": {
+  "slug": "cards-delights",
+  "name": "Delights dancers",
+  "group": "Collectible cards"
+ },
+ "items": [
+  {
+   "key": "game:cards-delights-dcb67cdd",
+   "name": "Amber - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -1858,
+   "y": 1566,
+   "area": null,
+   "near": "Balsero, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-dcb67cdd",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-dcb67cdd",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-ce423fbe",
+   "name": "Crystal - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -484,
+   "y": -162,
+   "area": null,
+   "near": "Downtown, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-ce423fbe",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-ce423fbe",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-313efb83",
+   "name": "Nicole - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -2692,
+   "y": -3175,
+   "area": null,
+   "near": "Hamlet",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-313efb83",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-313efb83",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-d64114b7",
+   "name": "Officer XXX - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -6380,
+   "y": 3586,
+   "area": null,
+   "near": "Interstate 404, Port Gellhorn",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-d64114b7",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-d64114b7",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-a21fb692",
+   "name": "Harley - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -6365,
+   "y": 3577,
+   "area": null,
+   "near": "Interstate 404, Port Gellhorn",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-a21fb692",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-a21fb692",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-5d33a704",
+   "name": "Thelma - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -2644,
+   "y": -6033,
+   "area": null,
+   "near": "Key Lento",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-5d33a704",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-5d33a704",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-0124442c",
+   "name": "Lucky - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -735,
+   "y": 1575,
+   "area": null,
+   "near": "La Perle",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-0124442c",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-0124442c",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-abaf16f2",
+   "name": "Daisy - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -613,
+   "y": 1918,
+   "area": null,
+   "near": "La Perle, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-abaf16f2",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-abaf16f2",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-10d22925",
+   "name": "Kandi - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -1209,
+   "y": -40,
+   "area": null,
+   "near": "Little Cuba, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-10d22925",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-10d22925",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-c1344f94",
+   "name": "Nevaeh - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -3903,
+   "y": 8337,
+   "area": null,
+   "near": "Lummox County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-c1344f94",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-c1344f94",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-639aa917",
+   "name": "Cleo - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -2883,
+   "y": 6550,
+   "area": null,
+   "near": "Lummox County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-639aa917",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-639aa917",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-a4a5bbc8",
+   "name": "Lance - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": 2179,
+   "y": -496,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-a4a5bbc8",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-a4a5bbc8",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-0a882a89",
+   "name": "Tracy - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -1242,
+   "y": -412,
+   "area": null,
+   "near": "Salton, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-0a882a89",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-0a882a89",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-fef4d37b",
+   "name": "Cyrus - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -1642,
+   "y": -577,
+   "area": null,
+   "near": "Salton, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-fef4d37b",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-fef4d37b",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-da762387",
+   "name": "Vicki - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -1841,
+   "y": -2043,
+   "area": null,
+   "near": "Southside, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-da762387",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-da762387",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-bd7769d6",
+   "name": "Perla - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -2336,
+   "y": 1472,
+   "area": null,
+   "near": "Vice-Dale County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-bd7769d6",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-bd7769d6",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-4ea1d8df",
+   "name": "Mario - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -2158,
+   "y": -1876,
+   "area": null,
+   "near": "Vice-Dale County",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-4ea1d8df",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-4ea1d8df",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:cards-delights-8d6f101f",
+   "name": "Chip - Standard",
+   "category": "cards-delights",
+   "categoryName": "Delights dancers",
+   "group": "Collectible cards",
+   "x": -4930,
+   "y": -2993,
+   "area": null,
+   "near": "Watson Bay",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Acards-delights-8d6f101f",
+   "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-8d6f101f",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  }
+ ]
+}

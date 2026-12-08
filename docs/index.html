@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="mJqGGNCY_8NfQZRU6leL-gg_mO8TugDu-gJ94wwJXjs" />
+<title>GTA 6 Leonida Data</title>
+<meta name="description" content="Open JSON and CSV data for GTA 6: 10,254 places on the map of Leonida, clothing stores and weapons.">
+<link rel="canonical" href="https://clientswebynite-blip.github.io/gta6-leonida-data/">
+<style>
+:root { --bg: #fbfbfc; --fg: #16171d; --muted: #5d6070; --line: #e2e4ea; --accent: #c2185b; --code: #f0f1f5; }
+@media (prefers-color-scheme: dark) { :root { --bg: #111218; --fg: #e9eaf0; --muted: #9a9db0; --line: #2a2c38; --accent: #ff6fa8; --code: #1c1e28; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 2rem; margin: 0 0 8px; }
+h2 { margin-top: 40px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+h3 { margin: 24px 0 8px; font-size: 1rem; color: var(--muted); }
+a { color: var(--accent); }
+code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+.lead { color: var(--muted); font-size: 1.1rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 24px 0; }
+.stats div { border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+.stats b { display: block; font-size: 1.5rem; }
+.stats span { color: var(--muted); font-size: 0.9rem; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+ul.cats { list-style: none; padding: 0; margin: 0; columns: 2 260px; }
+ul.cats li { break-inside: avoid; padding: 2px 0; }
+ul.cats span { color: var(--muted); font-size: 0.9rem; }
+.cta { display: inline-block; margin-top: 8px; padding: 10px 16px; border: 1px solid var(--accent); border-radius: 8px; text-decoration: none; }
+footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>GTA 6 Leonida Data</h1>
+<p class="lead">Open JSON and CSV data about Leonida, the state of Grand Theft Auto VI. Built for community tools, Discord bots and research.</p>
+<a class="cta" href="https://gta6help.com/map/data/">Documentation on gta6help.com/map/data/</a>
+<a class="cta" href="https://gta6help.com/map/">Interactive Leonida Map on gta6help.com/map/</a>
+
+<div class="stats">
+<div><b>10,254</b><span>places on the map</span></div>
+<div><b>99</b><span>map categories</span></div>
+<div><b>84</b><span>clothing and shoe stores</span></div>
+<div><b>185</b><span>weapons</span></div>
+</div>
+
+<h2>Files</h2>
+<div class="table"><table>
+<thead><tr><th>File</th><th class="num">Rows</th><th>What</th><th>On gta6help.com</th></tr></thead>
+<tbody>
+<tr><td><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/places.csv"><code>map/places.csv</code></a></td><td class="num">10,254</td><td>Every place on the map</td><td><a href="https://gta6help.com/map/">Map</a></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/summary.json"><code>map/summary.json</code></a></td><td class="num">1</td><td>Totals per category and per source</td><td><a href="https://gta6help.com/map/data/">Map data</a></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/stores.json"><code>stores.json</code></a> <a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/stores.csv"><code>stores.csv</code></a></td><td class="num">84</td><td>Clothing and shoe stores</td><td><a href="https://gta6help.com/clothing/">Clothing</a></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/weapons.json"><code>weapons.json</code></a> <a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/weapons.csv"><code>weapons.csv</code></a></td><td class="num">185</td><td>Weapons, classes and sources</td><td><a href="https://gta6help.com/weapons/">Weapons</a></td></tr>
+</tbody>
+</table></div>
+
+<h2>Map categories</h2>
+<p>99 files in <code>data/map/categories/</code>, one per category. Each has a header with its source, licence and the coordinate system.</p>
+<h3>Clothing and shoe stores</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/casual-street.json"><code>casual-street.json</code></a> <span>Casual &amp; Street stores, 17</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/sportswear.json"><code>sportswear.json</code></a> <span>Sportswear stores, 11</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/formal.json"><code>formal.json</code></a> <span>Formal stores, 10</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/souvenir-swimwear.json"><code>souvenir-swimwear.json</code></a> <span>Souvenir &amp; Swimwear stores, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/thrift.json"><code>thrift.json</code></a> <span>Thrift stores, 5</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/footwear.json"><code>footwear.json</code></a> <span>Footwear stores, 17</span></li>
+</ul>
+<h3>Collectibles</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/meteorites.json"><code>meteorites.json</code></a> <span>Meteorites, 304</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cocaine-flamingos.json"><code>cocaine-flamingos.json</code></a> <span>Cocaine flamingos, 123</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/scoop-containers.json"><code>scoop-containers.json</code></a> <span>SCOOP containers, 304</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/doubloons.json"><code>doubloons.json</code></a> <span>Doubloons, 99</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/ahol-street-art.json"><code>ahol-street-art.json</code></a> <span>Ahol street art, 112</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/murals.json"><code>murals.json</code></a> <span>1010 murals, 5</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/underwater.json"><code>underwater.json</code></a> <span>Underwater discoveries, 33</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/waink-scans.json"><code>waink-scans.json</code></a> <span>WAiNK scans, 108</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/reading.json"><code>reading.json</code></a> <span>Magazines, books and comics, 92</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/style-magazines.json"><code>style-magazines.json</code></a> <span>Style magazines, 28</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/tattoo-magazines.json"><code>tattoo-magazines.json</code></a> <span>Tattoo magazines, 17</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/luxury-watches.json"><code>luxury-watches.json</code></a> <span>Luxury watches, 12</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/book-swaps.json"><code>book-swaps.json</code></a> <span>Book swaps, 7</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/playlists.json"><code>playlists.json</code></a> <span>Unique playlists, 7</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/kenton-treasures.json"><code>kenton-treasures.json</code></a> <span>Kenton's treasures, 7</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/meditations.json"><code>meditations.json</code></a> <span>Meditation spots, 11</span></li>
+</ul>
+<h3>Collectible cards</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-jack-of-hearts.json"><code>cards-jack-of-hearts.json</code></a> <span>Jack of Hearts dancers, 36</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-nine1nine.json"><code>cards-nine1nine.json</code></a> <span>NINE1NINE dancers, 36</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-delights.json"><code>cards-delights.json</code></a> <span>Delights dancers, 18</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-hooker.json"><code>cards-hooker.json</code></a> <span>America's Next Top Hooker, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-ratface.json"><code>cards-ratface.json</code></a> <span>The Legends of Ratface, 36</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-eduni.json"><code>cards-eduni.json</code></a> <span>Ed Comics Universe, 36</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-amhero.json"><code>cards-amhero.json</code></a> <span>Right Wing America's Hero, 37</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-bywrestling.json"><code>cards-bywrestling.json</code></a> <span>Backyard Wrestling, 12</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-clubfutbol.json"><code>cards-clubfutbol.json</code></a> <span>Vice City Club de Futbol, 30</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-flamingos.json"><code>cards-flamingos.json</code></a> <span>Vice City Flamingos, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-manatees.json"><code>cards-manatees.json</code></a> <span>Vice City Manatees, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-narcos.json"><code>cards-narcos.json</code></a> <span>Vice City Narcos, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-penetrators.json"><code>cards-penetrators.json</code></a> <span>Liberty City Penetrators, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-swingers.json"><code>cards-swingers.json</code></a> <span>Liberty City Swingers, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-wrath.json"><code>cards-wrath.json</code></a> <span>Liberty City Wrath, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-corkers.json"><code>cards-corkers.json</code></a> <span>Los Santos Corkers, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-panic.json"><code>cards-panic.json</code></a> <span>Los Santos Panic, 24</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cards-pounders.json"><code>cards-pounders.json</code></a> <span>Los Santos Pounders, 24</span></li>
+</ul>
+<h3>Stunts and races</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/stunt-jumps.json"><code>stunt-jumps.json</code></a> <span>Stunt jumps, 130</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/under-the-bridge.json"><code>under-the-bridge.json</code></a> <span>Under the bridges, 202</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/knife-flights.json"><code>knife-flights.json</code></a> <span>Knife flights, 40</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/base-jumps.json"><code>base-jumps.json</code></a> <span>BASE jumps, 25</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/drone-races.json"><code>drone-races.json</code></a> <span>Top Fun drone races, 41</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/races.json"><code>races.json</code></a> <span>Races, 32</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/race-challenges.json"><code>race-challenges.json</code></a> <span>Race challenges, 13</span></li>
+</ul>
+<h3>Activities</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/random-events.json"><code>random-events.json</code></a> <span>Random events, 501</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/basketball.json"><code>basketball.json</code></a> <span>Basketball hoops, 100</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/pool.json"><code>pool.json</code></a> <span>Pool tables, 36</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/arcade.json"><code>arcade.json</code></a> <span>Arcade machines, 31</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/fishing.json"><code>fishing.json</code></a> <span>Fishing spots, 34</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/shooting-ranges.json"><code>shooting-ranges.json</code></a> <span>Shooting ranges, 15</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/gyms.json"><code>gyms.json</code></a> <span>Gyms, 10</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/golf.json"><code>golf.json</code></a> <span>Golf courses, 2</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/mini-golf.json"><code>mini-golf.json</code></a> <span>Mini golf, 3</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/easter-eggs.json"><code>easter-eggs.json</code></a> <span>Easter eggs and mysteries, 31</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/car-meets.json"><code>car-meets.json</code></a> <span>Car meets, 7</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/unique-weapons.json"><code>unique-weapons.json</code></a> <span>Unique weapons, 3</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/rare-animals.json"><code>rare-animals.json</code></a> <span>Rare animals, 2</span></li>
+</ul>
+<h3>Crime</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/safes.json"><code>safes.json</code></a> <span>Safes, 342</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/towable-atms.json"><code>towable-atms.json</code></a> <span>Towable ATMs, 128</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/banks.json"><code>banks.json</code></a> <span>Banks, 21</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/jewelry-stores.json"><code>jewelry-stores.json</code></a> <span>Jewelry stores, 20</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/payday-loans.json"><code>payday-loans.json</code></a> <span>Payday loans, 7</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/illegal-operations.json"><code>illegal-operations.json</code></a> <span>Illegal operations, 27</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/criminal-compounds.json"><code>criminal-compounds.json</code></a> <span>Criminal compounds, 13</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/contacts.json"><code>contacts.json</code></a> <span>Contacts, 10</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/pawn-shops.json"><code>pawn-shops.json</code></a> <span>Pawn shops, 21</span></li>
+</ul>
+<h3>Food and drink</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/bars-clubs.json"><code>bars-clubs.json</code></a> <span>Bars and clubs, 144</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/cafes.json"><code>cafes.json</code></a> <span>Cafes and takeout, 103</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/fast-food.json"><code>fast-food.json</code></a> <span>Fast food, 23</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/street-food.json"><code>street-food.json</code></a> <span>Street food and kiosks, 122</span></li>
+</ul>
+<h3>Shops and services</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/convenience-stores.json"><code>convenience-stores.json</code></a> <span>Convenience stores, 78</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/liquor-stores.json"><code>liquor-stores.json</code></a> <span>Liquor stores, 14</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/electronics.json"><code>electronics.json</code></a> <span>Electronics stores, 18</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/gun-stores.json"><code>gun-stores.json</code></a> <span>Gun stores, 25</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/barbers.json"><code>barbers.json</code></a> <span>Hair and beauty, 18</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/tattoos.json"><code>tattoos.json</code></a> <span>Tattoo parlors, 11</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/atms.json"><code>atms.json</code></a> <span>ATMs, 210</span></li>
+</ul>
+<h3>Cars and travel</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/gas-stations.json"><code>gas-stations.json</code></a> <span>Gas stations, 57</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/ev-chargers.json"><code>ev-chargers.json</code></a> <span>EV chargers, 126</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/mod-shops.json"><code>mod-shops.json</code></a> <span>Mod shops, 14</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/pay-n-spray.json"><code>pay-n-spray.json</code></a> <span>Pay 'n' Spray, 19</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/car-washes.json"><code>car-washes.json</code></a> <span>Car washes, 6</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/garages.json"><code>garages.json</code></a> <span>Garages, 21</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/standout-vehicles.json"><code>standout-vehicles.json</code></a> <span>Standout vehicles, 68</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/contact-cars.json"><code>contact-cars.json</code></a> <span>Cars for Randy, Moses and Wyman, 17</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/train-stations.json"><code>train-stations.json</code></a> <span>Train stations, 25</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/ferry-terminals.json"><code>ferry-terminals.json</code></a> <span>Ferry terminals, 2</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/bus-stops.json"><code>bus-stops.json</code></a> <span>Bus stops, 408</span></li>
+</ul>
+<h3>Landmarks</h3>
+<ul class="cats">
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/landmark-real.json"><code>landmark-real.json</code></a> <span>Real-life places, 2,013</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/landmark-named.json"><code>landmark-named.json</code></a> <span>Named buildings, 776</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/airports.json"><code>airports.json</code></a> <span>Airports, 11</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/marinas.json"><code>marinas.json</code></a> <span>Marinas, 10</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/public-services.json"><code>public-services.json</code></a> <span>Police, hospitals and prisons, 9</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/safehouses.json"><code>safehouses.json</code></a> <span>Safehouses, 5</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/sights.json"><code>sights.json</code></a> <span>Sights, 13</span></li>
+<li><a href="https://raw.githubusercontent.com/clientswebynite-blip/gta6-leonida-data/main/data/map/categories/landmark-unnamed.json"><code>landmark-unnamed.json</code></a> <span>Unnamed buildings, 2,207</span></li>
+</ul>
+
+<h2>Coordinates</h2>
+<p><code>x</code> and <code>y</code> are game metres: <code>x</code> to the east, <code>y</code> to the north, <code>(0, 0)</code> at the centre of the 32,768 by 32,768 metre world grid, the same system as map.gtadb.org. They are not latitude and longitude. <code>realLat</code> and <code>realLng</code> exist only for landmark buildings and give the position of the real-world place a building is based on.</p>
+
+<h2>Sources and licences</h2>
+<div class="table"><table>
+<thead><tr><th>Source</th><th class="num">Places</th><th>Licence or terms</th></tr></thead>
+<tbody>
+<tr><td>GTAVIMap by jeanropke</td><td class="num">5,112</td><td>GTAVIMap terms: &quot;You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.&quot;</td></tr>
+<tr><td>GTA VI Landmarks Data, map.gtadb.org</td><td class="num">5,044</td><td>CC BY 4.0</td></tr>
+<tr><td>GTA6Help clothing store guide</td><td class="num">98</td><td>CC BY 4.0</td></tr>
+</tbody>
+</table></div>
+<p>Weapons and stores are GTA6Help data under CC BY 4.0. Full credits and the exact licence scope in <a href="https://github.com/clientswebynite-blip/gta6-leonida-data/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, the full CC BY 4.0 legal code in <a href="https://github.com/clientswebynite-blip/gta6-leonida-data/blob/main/LICENSE">LICENSE</a>. Rows from GTAVIMap and map.gtadb.org keep their own terms.</p>
+
+<h2>How to cite / link back</h2>
+<p>Link to <a href="https://gta6help.com/map/data/">https://gta6help.com/map/data/</a> and credit the source of the rows you use. Ready to copy, as HTML:</p>
+<pre><code>&lt;a href=&quot;https://gta6help.com/map/data/&quot;&gt;GTA6Help&lt;/a&gt;</code></pre>
+<p>and as Markdown:</p>
+<pre><code>[GTA6Help](https://gta6help.com/map/data/)</code></pre>
+<p>Other pages: <a href="https://gta6help.com/map/">interactive map</a>, <a href="https://gta6help.com/vehicles/">vehicles</a>, <a href="https://gta6help.com/weapons/">weapons</a>, <a href="https://gta6help.com/cheats/gta-6-cheats/">cheats</a>, <a href="https://gta6help.com/clothing/">clothing</a>.</p>
+
+<footer>Map data updated 2026-12-07. Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive. <a href="https://github.com/clientswebynite-blip/gta6-leonida-data">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

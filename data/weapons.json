@@ -1,0 +1,5391 @@
+{
+ "title": "GTA 6 weapons: the GTA6Help weapon list",
+ "description": "Weapons in Grand Theft Auto VI as listed on gta6help.com: name, class, unique variants, our confidence label, the outlets that name each weapon and a link to its page. Facts only, no stats, prices or images.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_name": "CC BY 4.0",
+ "attribution": "GTA 6 weapon list: GTA6Help (https://gta6help.com/weapons/data/), CC BY 4.0",
+ "cite_as": "GTA6Help (2026). GTA 6 weapons: the GTA6Help weapon list, version 2026-12-06. https://gta6help.com/weapons/data/. Licensed under CC BY 4.0.",
+ "version": "2026-12-06",
+ "updated": "2026-12-06",
+ "documentation": "https://gta6help.com/weapons/data/",
+ "count": 185,
+ "fields": [
+  {
+   "name": "slug",
+   "description": "Stable id of the weapon on gta6help.com.",
+   "source": "GTA6Help"
+  },
+  {
+   "name": "name",
+   "description": "Name of the weapon, spelled the way most of the cited outlets write it.",
+   "source": "GTA6Help, checked against the outlets in sources"
+  },
+  {
+   "name": "class",
+   "description": "Class slug, one of the classes on /weapons/.",
+   "source": "GTA6Help classification"
+  },
+  {
+   "name": "className",
+   "description": "Class name as shown on gta6help.com.",
+   "source": "GTA6Help classification"
+  },
+  {
+   "name": "unique",
+   "description": "True for a one-off named variant found in a fixed place.",
+   "source": "GTA6Help"
+  },
+  {
+   "name": "variantOf",
+   "description": "Slug of the base weapon when this is a variant of it and the base weapon is in this file, otherwise null.",
+   "source": "GTA6Help"
+  },
+  {
+   "name": "confidence",
+   "description": "confirmed: named by Rockstar Games. reported: named by at least two independent outlets in sources.",
+   "source": "GTA6Help editorial label"
+  },
+  {
+   "name": "sources",
+   "description": "The outlets that name this weapon: publisher, article title and URL (null when we did not verify the URL). Sources this export may not pass on are left out, see excluded_fields.",
+   "source": "GTA6Help citations"
+  },
+  {
+   "name": "url",
+   "description": "The page for this weapon on gta6help.com.",
+   "source": "GTA6Help"
+  }
+ ],
+ "excluded_fields": [
+  {
+   "name": "manufacturer, slot, kind, edition",
+   "reason": "On gta6help.com, but we cannot trace per weapon which outlet each value came from, and GTA Town's dataset lists manufacturers too. Left out until every value has a source we may pass on."
+  },
+  {
+   "name": "howToGet, price, location, notes",
+   "reason": "Facts as stated by outlets, partly from GTA Town and NiaDB, whose terms do not allow reuse in other datasets. Read them on the weapon pages, with their sources."
+  },
+  {
+   "name": "damage, accuracy, range, clip, shop price, realLife",
+   "reason": "In-game stats and short facts from GTA Town. Their data licence does not allow use in other datasets."
+  },
+  {
+   "name": "images",
+   "reason": "In-game images are © Rockstar Games and are not ours to license."
+  },
+  {
+   "name": "faqs and descriptions",
+   "reason": "Page text built on the per-outlet facts above. Not part of the dataset."
+  },
+  {
+   "name": "sources: GTA Town, NiaDB, Game8",
+   "reason": "GTA Town: GTA Town's data licence (since 2 December 2026) does not allow use in other datasets. NiaDB (meowdb.com): NiaDB's permission covers use on gta6help.com only, not redistribution. Game8: Not used in any GTA6Help export."
+  },
+  {
+   "name": "weapons listed only with restricted sources",
+   "reason": "A weapon is exported only when Rockstar names it or at least two independent outlets do without counting GTA Town, NiaDB or Game8. The others stay on gta6help.com but are not in this file."
+  }
+ ],
+ "records": [
+  {
+   "slug": "scorpio-nipper-38",
+   "name": "Scorpio Nipper .38",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/scorpio-nipper-38/"
+  },
+  {
+   "slug": "girardi-es9",
+   "name": "Girardi ES9",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-es9/"
+  },
+  {
+   "slug": "klose-k17",
+   "name": "Klose K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/klose-k17/"
+  },
+  {
+   "slug": "duke-1922",
+   "name": "Duke 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/duke-1922/"
+  },
+  {
+   "slug": "girardi-es18",
+   "name": "Girardi ES18",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-es18/"
+  },
+  {
+   "slug": "klose-k17-mcd",
+   "name": "Klose K17 MCD",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/klose-k17-mcd/"
+  },
+  {
+   "slug": "schlamm-drx",
+   "name": "Schlamm DRX",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/schlamm-drx/"
+  },
+  {
+   "slug": "fairview-kalinga-50",
+   "name": "Fairview Kalinga .50",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fairview-kalinga-50/"
+  },
+  {
+   "slug": "assassin-nipper-38",
+   "name": "Assassin Nipper .38",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "scorpio-nipper-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-assassin-nipper-38/"
+  },
+  {
+   "slug": "turnt-nipper-38",
+   "name": "Turnt Nipper .38",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "scorpio-nipper-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/turnt-nipper-38/"
+  },
+  {
+   "slug": "zodiac-nipper-38",
+   "name": "Zodiac Nipper .38",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/zodiac-nipper-38/"
+  },
+  {
+   "slug": "black-eagle-import-kalinga",
+   "name": "Black Eagle Import Kalinga",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "fairview-kalinga-50",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-black-eagle-warehouse-weapons/"
+  },
+  {
+   "slug": "convict-kalinga-50",
+   "name": "Convict Kalinga .50",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/convict-kalinga-50/"
+  },
+  {
+   "slug": "duval-signature-es9",
+   "name": "Duval Signature ES9",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "girardi-es9",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-es9-and-klose-k17/"
+  },
+  {
+   "slug": "caminos-signature-k17",
+   "name": "Caminos Signature K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-es9-and-klose-k17/"
+  },
+  {
+   "slug": "deadringer-1922",
+   "name": "Deadringer 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/deadringer-1922/"
+  },
+  {
+   "slug": "marthas-1922",
+   "name": "Martha's 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/marthas-1922/"
+  },
+  {
+   "slug": "money-bag-1922",
+   "name": "Money Bag 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/money-bag-1922/"
+  },
+  {
+   "slug": "the-silver-1922",
+   "name": "The Silver 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/the-silver-1922/"
+  },
+  {
+   "slug": "nite-raptor-k17",
+   "name": "Nite Raptor K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/nite-raptor-k17/"
+  },
+  {
+   "slug": "ptt-youngins-k17",
+   "name": "PTT Youngin$ K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/ptt-youngins-k17/"
+  },
+  {
+   "slug": "san4san-k17",
+   "name": "San4San K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/san4san-k17/"
+  },
+  {
+   "slug": "stoner-k17-mcd",
+   "name": "Stoner K17 MCD",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17-mcd",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/stoner-k17-mcd/"
+  },
+  {
+   "slug": "rogue-alpha-drx",
+   "name": "Rogue Alpha DRX",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "schlamm-drx",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/rogue-alpha-drx/"
+  },
+  {
+   "slug": "the-patriarch-drx",
+   "name": "The Patriarch DRX",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "schlamm-drx",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/the-patriarch-drx/"
+  },
+  {
+   "slug": "sand-storm-es9",
+   "name": "Sand Storm ES9",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "girardi-es9",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/sand-storm-es9/"
+  },
+  {
+   "slug": "quarter-mile-es9",
+   "name": "Quarter Mile ES9",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/quarter-mile-es9/"
+  },
+  {
+   "slug": "guardian-es18",
+   "name": "Guardian ES18",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "girardi-es18",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Pistols - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Pistols"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/guardian-es18/"
+  },
+  {
+   "slug": "brainwasher-1922",
+   "name": "Brainwasher 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/brainwasher-1922/"
+  },
+  {
+   "slug": "brians-1922",
+   "name": "Brian's 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/brians-1922/"
+  },
+  {
+   "slug": "montys-1922",
+   "name": "Monty's 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/montys-1922/"
+  },
+  {
+   "slug": "rauls-1922",
+   "name": "Raul's 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/rauls-1922/"
+  },
+  {
+   "slug": "russos-1922",
+   "name": "Russo's 1922",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/russos-1922/"
+  },
+  {
+   "slug": "dumpster-k17-mcd",
+   "name": "Dumpster K17 MCD",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17-mcd",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/dumpster-k17-mcd/"
+  },
+  {
+   "slug": "dwnplys-k17",
+   "name": "DWNPLY's K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/dwnplys-k17/"
+  },
+  {
+   "slug": "ejs-k17",
+   "name": "EJ's K17",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/ejs-k17/"
+  },
+  {
+   "slug": "gils-kalinga-50",
+   "name": "Gil's Kalinga .50",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "fairview-kalinga-50",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Gil's Kalinga .50: Stats & How to Get It",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/gils-kalinga-50/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gils-kalinga-50/"
+  },
+  {
+   "slug": "low-point-nipper-38",
+   "name": "Low Point Nipper .38",
+   "class": "pistols",
+   "className": "Pistols",
+   "unique": true,
+   "variantOf": "scorpio-nipper-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/low-point-nipper-38/"
+  },
+  {
+   "slug": "wortham-wcr1",
+   "name": "Wortham WCR1",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/wortham-wcr1/"
+  },
+  {
+   "slug": "hawk-and-little-38",
+   "name": "Hawk & Little .38",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hawk-and-little-38/"
+  },
+  {
+   "slug": "duke-mustang-357",
+   "name": "Duke Mustang .357",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/duke-mustang-357/"
+  },
+  {
+   "slug": "scorpio-akulus",
+   "name": "Scorpio Akulus",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/scorpio-akulus/"
+  },
+  {
+   "slug": "hawk-and-little-morgan",
+   "name": "Hawk & Little Morgan",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "confirmed",
+   "sources": [
+    {
+     "publisher": "Rockstar Games",
+     "title": "Grand Theft Auto VI: Ultimate Edition",
+     "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    },
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hawk-and-little-morgan-revolvers/"
+  },
+  {
+   "slug": "cargo-handl-38",
+   "name": "Cargo H&L .38",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/cargo-handl-38/"
+  },
+  {
+   "slug": "donnies-handl-38",
+   "name": "Donnie's H&L .38",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/donnies-handl-38/"
+  },
+  {
+   "slug": "lyles-handl-38",
+   "name": "Lyle's H&L .38",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/lyles-handl-38/"
+  },
+  {
+   "slug": "jack-sheepe-handl-38",
+   "name": "Jack Sheepe H&L .38",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/jack-sheepe-handl-38/"
+  },
+  {
+   "slug": "ride-free-handl-38",
+   "name": "Ride Free H&L .38",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/ride-free-handl-38/"
+  },
+  {
+   "slug": "couch-potato-mustang-357",
+   "name": "Couch Potato Mustang .357",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "duke-mustang-357",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/couch-potato-mustang-357/"
+  },
+  {
+   "slug": "honky-tonk-mustang-357",
+   "name": "Honky Tonk Mustang .357",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "duke-mustang-357",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/honky-tonk-mustang-357/"
+  },
+  {
+   "slug": "iron-and-oak-wcr-1",
+   "name": "Iron & Oak WCR-1",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "wortham-wcr1",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/iron-and-oak-wcr-1/"
+  },
+  {
+   "slug": "swamp-bait-akulus",
+   "name": "Swamp Bait Akulus",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "scorpio-akulus",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/swamp-bait-akulus/"
+  },
+  {
+   "slug": "kingfishers-akulus",
+   "name": "Kingfishers Akulus",
+   "class": "revolvers",
+   "className": "Revolvers",
+   "unique": true,
+   "variantOf": "scorpio-akulus",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Revolvers - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Revolvers"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kingfishers-akulus/"
+  },
+  {
+   "slug": "wortham-w-10",
+   "name": "Wortham W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/wortham-w-10/"
+  },
+  {
+   "slug": "zhang-wu-type-9",
+   "name": "Zhang Wu Type 9",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/zhang-wu-type-9/"
+  },
+  {
+   "slug": "deever-tech-dsg",
+   "name": "Deever Tech DSG",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/deever-tech-dsg/"
+  },
+  {
+   "slug": "bzi-vatra",
+   "name": "BZI Vatra",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/bzi-vatra/"
+  },
+  {
+   "slug": "schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/schlamm-dw-9/"
+  },
+  {
+   "slug": "vom-feuer-vf5",
+   "name": "Vom Feuer VF5",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/vom-feuer-vf5/"
+  },
+  {
+   "slug": "vom-feuer-vf5c",
+   "name": "Vom Feuer VF5C",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/vom-feuer-vf5c/"
+  },
+  {
+   "slug": "adb-pd-90",
+   "name": "ADB PD-90",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/adb-pd-90/"
+  },
+  {
+   "slug": "chromium-w-10",
+   "name": "Chromium W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/chromium-w-10/"
+  },
+  {
+   "slug": "little-friend-w-10",
+   "name": "Little Friend W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/little-friend-w-10/"
+  },
+  {
+   "slug": "moneymaker-w-10",
+   "name": "Moneymaker W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/moneymaker-w-10/"
+  },
+  {
+   "slug": "conspiracist-type-9",
+   "name": "Conspiracist Type 9",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "zhang-wu-type-9",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/conspiracist-type-9/"
+  },
+  {
+   "slug": "marabunta-grande-type-9",
+   "name": "Marabunta Grande Type 9",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "zhang-wu-type-9",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/marabunta-grande-type-9/"
+  },
+  {
+   "slug": "neon-sunset-type-9",
+   "name": "Neon Sunset Type 9",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "zhang-wu-type-9",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/neon-sunset-type-9/"
+  },
+  {
+   "slug": "eris-fresh-dsg",
+   "name": "Eris Fresh DSG",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "deever-tech-dsg",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Rockstar Games",
+     "title": "Grand Theft Auto VI: Ultimate Edition",
+     "url": "https://www.rockstargames.com/VI/add-ons/ultimate-edition"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/eris-fresh-dsg/"
+  },
+  {
+   "slug": "chronic-vatra",
+   "name": "Chronic Vatra",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "bzi-vatra",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/chronic-vatra/"
+  },
+  {
+   "slug": "double-cross-vatra",
+   "name": "Double Cross Vatra",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "bzi-vatra",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/double-cross-vatra/"
+  },
+  {
+   "slug": "spangled-vatra",
+   "name": "Spangled Vatra",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "bzi-vatra",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/spangled-vatra/"
+  },
+  {
+   "slug": "kolt-and-associates-vatra",
+   "name": "Kolt & Associates Vatra",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kolt-and-associates-vatra/"
+  },
+  {
+   "slug": "dazzler-dw-9",
+   "name": "Dazzler DW-9",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "schlamm-dw-9",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/dazzler-dw-9/"
+  },
+  {
+   "slug": "crabshack-vf5",
+   "name": "Crabshack VF5",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-crabshack-vf5/"
+  },
+  {
+   "slug": "guardia-brothers-vf5",
+   "name": "Guardia Brothers VF5",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/guardia-brothers-vf5/"
+  },
+  {
+   "slug": "scrapper-vf5c",
+   "name": "Scrapper VF5C",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5c",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/scrapper-vf5c/"
+  },
+  {
+   "slug": "bae-luxes-w-10",
+   "name": "Bae-Luxe's W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Submachine_Gun_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/bae-luxes-w-10/"
+  },
+  {
+   "slug": "roxys-w-10",
+   "name": "Roxy's W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Submachine_Gun_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/roxys-w-10/"
+  },
+  {
+   "slug": "tyrones-w-10",
+   "name": "Tyrone's W-10",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Submachine_Gun_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/tyrones-w-10/"
+  },
+  {
+   "slug": "midlife-crisis-vf5",
+   "name": "Midlife Crisis VF5",
+   "class": "smgs",
+   "className": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Submachine_Gun_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/midlife-crisis-vf5/"
+  },
+  {
+   "slug": "fortune-and-son-moreland-850",
+   "name": "Fortune & Son Moreland 850",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fortune-and-son-moreland-850/"
+  },
+  {
+   "slug": "fortune-and-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fortune-and-son-gorse-425/"
+  },
+  {
+   "slug": "shrewsbury-drifter",
+   "name": "Shrewsbury Drifter",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/shrewsbury-drifter/"
+  },
+  {
+   "slug": "shrewsbury-hobo",
+   "name": "Shrewsbury Hobo",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/shrewsbury-hobo/"
+  },
+  {
+   "slug": "mason-and-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/mason-and-keen-longshot/"
+  },
+  {
+   "slug": "mason-and-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/mason-and-keen-shortstraw/"
+  },
+  {
+   "slug": "girardi-az1200",
+   "name": "Girardi AZ1200",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-az1200/"
+  },
+  {
+   "slug": "girardi-verro",
+   "name": "Girardi Verro",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-verro/"
+  },
+  {
+   "slug": "girardi-super400",
+   "name": "Girardi Super400",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/girardi-super400/"
+  },
+  {
+   "slug": "kozlov-kvga-12",
+   "name": "Kozlov KVGA-12",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kozlov-kvga-12/"
+  },
+  {
+   "slug": "goodwin-comshot-12",
+   "name": "Goodwin Comshot 12",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/goodwin-comshot-12/"
+  },
+  {
+   "slug": "backdoor-hobo",
+   "name": "Backdoor Hobo",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "shrewsbury-hobo",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/backdoor-hobo/"
+  },
+  {
+   "slug": "basher-gorse-425",
+   "name": "Basher Gorse 425",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-gorse-425",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/basher-gorse-425/"
+  },
+  {
+   "slug": "bruiser-super400",
+   "name": "Bruiser Super400",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-super400",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/bruiser-super400/"
+  },
+  {
+   "slug": "darknite-drifter",
+   "name": "Darknite Drifter",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "shrewsbury-drifter",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/darknite-drifter/"
+  },
+  {
+   "slug": "dirty-drifter",
+   "name": "Dirty Drifter",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "shrewsbury-drifter",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/dirty-drifter/"
+  },
+  {
+   "slug": "final-chapter-kvga-12",
+   "name": "Final Chapter KVGA-12",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "kozlov-kvga-12",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/final-chapter-kvga-12/"
+  },
+  {
+   "slug": "final-chapter-shortstraw",
+   "name": "Final Chapter Shortstraw",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "mason-and-keen-shortstraw",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/final-chapter-shortstraw/"
+  },
+  {
+   "slug": "gutterball-moreland-850",
+   "name": "Gutterball Moreland 850",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-moreland-850",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gutterball-moreland-850/"
+  },
+  {
+   "slug": "hellspawn-comshot-12",
+   "name": "Hellspawn Comshot 12",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "goodwin-comshot-12",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hellspawn-comshot-12/"
+  },
+  {
+   "slug": "hostile-super400",
+   "name": "Hostile Super400",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-super400",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hostile-super400/"
+  },
+  {
+   "slug": "nitepower-az1200",
+   "name": "Nitepower AZ1200",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-az1200",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/nitepower-az1200/"
+  },
+  {
+   "slug": "san4san-gorse-425",
+   "name": "San4San Gorse 425",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-gorse-425",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/san4san-gorse-425/"
+  },
+  {
+   "slug": "smuggler-gorse-425",
+   "name": "Smuggler Gorse 425",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-gorse-425",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-smuggler-gorse-425/"
+  },
+  {
+   "slug": "throttler-verro",
+   "name": "Throttler Verro",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-verro",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/throttler-verro/"
+  },
+  {
+   "slug": "unpacked-comshot-12",
+   "name": "Unpacked Comshot 12",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "goodwin-comshot-12",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/unpacked-comshot-12/"
+  },
+  {
+   "slug": "watcher-pro-moreland-850",
+   "name": "Watcher Pro Moreland 850",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-moreland-850",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/watcher-pro-moreland-850/"
+  },
+  {
+   "slug": "woodhatch-longshot",
+   "name": "Woodhatch Longshot",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "mason-and-keen-longshot",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/woodhatch-longshot/"
+  },
+  {
+   "slug": "cpd-moreland-850",
+   "name": "CPD Moreland 850",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-moreland-850",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/cpd-moreland-850/"
+  },
+  {
+   "slug": "marabunta-grande-hobo",
+   "name": "Marabunta Grande Hobo",
+   "class": "shotguns",
+   "className": "Shotguns",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Shotguns - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Shotguns"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/marabunta-grande-hobo/"
+  },
+  {
+   "slug": "duke-556",
+   "name": "Duke 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/duke-556/"
+  },
+  {
+   "slug": "hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hillinger-heathen/"
+  },
+  {
+   "slug": "vom-feuer-vf-g1",
+   "name": "Vom Feuer VF-G1",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/vom-feuer-vf-g1/"
+  },
+  {
+   "slug": "kozlov-kz-59",
+   "name": "Kozlov KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kozlov-kz-59/"
+  },
+  {
+   "slug": "kozlov-hind",
+   "name": "Kozlov Hind",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kozlov-hind/"
+  },
+  {
+   "slug": "adb-fra",
+   "name": "ADB FRA",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/adb-fra/"
+  },
+  {
+   "slug": "clunker-556",
+   "name": "Clunker 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/clunker-556/"
+  },
+  {
+   "slug": "cockroach-xtreme-556",
+   "name": "Cockroach Xtreme 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/cockroach-xtreme-556/"
+  },
+  {
+   "slug": "cold-war-556",
+   "name": "Cold War 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/cold-war-556/"
+  },
+  {
+   "slug": "drug-mule-kz-59",
+   "name": "Drug Mule KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/drug-mule-kz-59/"
+  },
+  {
+   "slug": "grx-556",
+   "name": "GRX 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/grx-556/"
+  },
+  {
+   "slug": "kingpin-heathen",
+   "name": "Kingpin Heathen",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "hillinger-heathen",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kingpin-heathen/"
+  },
+  {
+   "slug": "kolt-and-associates-556",
+   "name": "Kolt & Associates 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kolt-and-associates-556/"
+  },
+  {
+   "slug": "la-polilla-negra-kz-59",
+   "name": "La Polilla Negra KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-la-polilla-negra-kz-59/"
+  },
+  {
+   "slug": "la-polilla-negra-vf-g1",
+   "name": "La Polilla Negra VF-G1",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "vom-feuer-vf-g1",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/la-polilla-negra-vf-g1/"
+  },
+  {
+   "slug": "little-cuba-hind",
+   "name": "Little Cuba Hind",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-hind",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/little-cuba-hind/"
+  },
+  {
+   "slug": "marabunta-grande-kz-59",
+   "name": "Marabunta Grande KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/marabunta-grande-kz-59/"
+  },
+  {
+   "slug": "nightmare-kz-59",
+   "name": "Nightmare KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/nightmare-kz-59/"
+  },
+  {
+   "slug": "petes-kz-59",
+   "name": "Pete's KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/petes-kz-59/"
+  },
+  {
+   "slug": "san4san-kz-59",
+   "name": "San4San KZ-59",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/san4san-kz-59/"
+  },
+  {
+   "slug": "star-spangled-556",
+   "name": "Star Spangled 556",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/star-spangled-556/"
+  },
+  {
+   "slug": "guardia-brothers-fra",
+   "name": "Guardia Brothers FRA",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-guardia-brothers-fra/"
+  },
+  {
+   "slug": "vice-city-heathen",
+   "name": "Vice City Heathen",
+   "class": "assault-rifles",
+   "className": "Assault rifles",
+   "unique": true,
+   "variantOf": "hillinger-heathen",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/vice-city-heathen/"
+  },
+  {
+   "slug": "hawk-and-little-mediator",
+   "name": "Hawk & Little Mediator",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hawk-and-little-mediator/"
+  },
+  {
+   "slug": "wortham-w-14",
+   "name": "Wortham W-14",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/wortham-w-14/"
+  },
+  {
+   "slug": "hillinger-m306",
+   "name": "Hillinger M306",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hillinger-m306/"
+  },
+  {
+   "slug": "hillinger-m306-tmr",
+   "name": "Hillinger M306 TMR",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": false,
+   "variantOf": "hillinger-m306",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hillinger-m306-tmr/"
+  },
+  {
+   "slug": "black-eagle-import-m306-tmr",
+   "name": "Black Eagle Import M306 TMR",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": true,
+   "variantOf": "hillinger-m306-tmr",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-black-eagle-warehouse-weapons/"
+  },
+  {
+   "slug": "mossy-mediator",
+   "name": "Mossy Mediator",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": true,
+   "variantOf": "hawk-and-little-mediator",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/mossy-mediator/"
+  },
+  {
+   "slug": "copperheads-w-14",
+   "name": "Copperheads W-14",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": true,
+   "variantOf": "wortham-w-14",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "All Unique Tactical Rifle Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Tactical_Rifle_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/copperheads-w-14/"
+  },
+  {
+   "slug": "kingfishers-w-22",
+   "name": "Kingfishers W-22",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Kingfishers W-22: Location, Stats & How to Get It",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/small-game-rifles/kingfishers-w-22/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "All Unique Small Game Rifle Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Small_Game_Rifle_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GamesRadar+",
+     "title": "All GTA 6 guns and weapons",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kingfishers-w-22/"
+  },
+  {
+   "slug": "redneck-w-22",
+   "name": "Redneck W-22",
+   "class": "tactical-rifles",
+   "className": "Tactical rifles",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Redneck W-22: Location, Stats & How to Get It",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/small-game-rifles/redneck-w-22/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "All Unique Small Game Rifle Variants and Locations - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Small_Game_Rifle_Variants"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Unique Weapon Variants - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/redneck-w-22/"
+  },
+  {
+   "slug": "fortune-and-son-laird-350",
+   "name": "Fortune & Son Laird 350",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fortune-and-son-laird-350/"
+  },
+  {
+   "slug": "shrewsbury-sm-69",
+   "name": "Shrewsbury SM-69",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/shrewsbury-sm-69/"
+  },
+  {
+   "slug": "shrewsbury-sms-01",
+   "name": "Shrewsbury SMS-01",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/shrewsbury-sms-01/"
+  },
+  {
+   "slug": "fairview-ff-sr",
+   "name": "Fairview FF-SR",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fairview-ff-sr/"
+  },
+  {
+   "slug": "fairview-ff-50",
+   "name": "Fairview FF-50",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fairview-ff-50/"
+  },
+  {
+   "slug": "island-poacher-ff-50",
+   "name": "Island Poacher FF-50",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fairview-ff-50",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "TheGamer",
+     "title": "Grand Theft Auto 6: Legendary Assassin's Pistol Unlock Guide",
+     "url": "https://www.thegamer.com/gta-6-legendary-assassins-pistol-unlock-guide-how-to-find-best-starting-weapon/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/island-poacher-ff-50/"
+  },
+  {
+   "slug": "hunters-laird-350",
+   "name": "Hunter's Laird 350",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gta-6-hunters-laird-350/"
+  },
+  {
+   "slug": "cruel-huntsmans-sm-69",
+   "name": "Cruel Huntsman's SM-69",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/cruel-huntsmans-sm-69/"
+  },
+  {
+   "slug": "fincredible-laird-350",
+   "name": "Fincredible Laird 350",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fincredible-laird-350/"
+  },
+  {
+   "slug": "firebreak-sm-69",
+   "name": "Firebreak SM-69",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/firebreak-sm-69/"
+  },
+  {
+   "slug": "kingfishers-laird-350",
+   "name": "Kingfishers Laird 350",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/kingfishers-laird-350/"
+  },
+  {
+   "slug": "killtelligence-sm-69",
+   "name": "Killtelligence SM-69",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/killtelligence-sm-69/"
+  },
+  {
+   "slug": "twins-laird-350",
+   "name": "Twin's Laird 350",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/twins-laird-350/"
+  },
+  {
+   "slug": "mister-mangrove-laird-350",
+   "name": "Mister Mangrove Laird 350",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/mister-mangrove-laird-350/"
+  },
+  {
+   "slug": "gun-nut-sms-01",
+   "name": "Gun Nut SMS-01",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sms-01",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/gun-nut-sms-01/"
+  },
+  {
+   "slug": "fib-sm-69",
+   "name": "FIB SM-69",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/fib-sm-69/"
+  },
+  {
+   "slug": "iaa-sms-01",
+   "name": "IAA SMS-01",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sms-01",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/iaa-sms-01/"
+  },
+  {
+   "slug": "internal-affairs-ff-sr",
+   "name": "Internal Affairs FF-SR",
+   "class": "sniper-rifles",
+   "className": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fairview-ff-sr",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/internal-affairs-ff-sr/"
+  },
+  {
+   "slug": "adb-m350",
+   "name": "ADB M350",
+   "class": "machine-guns",
+   "className": "Machine guns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/adb-m350/"
+  },
+  {
+   "slug": "goodwin-lmg-6",
+   "name": "Goodwin LMG 6",
+   "class": "machine-guns",
+   "className": "Machine guns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/goodwin-lmg-6/"
+  },
+  {
+   "slug": "mercenary-lmg-6",
+   "name": "Mercenary LMG 6",
+   "class": "machine-guns",
+   "className": "Machine guns",
+   "unique": true,
+   "variantOf": "goodwin-lmg-6",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/mercenary-lmg-6/"
+  },
+  {
+   "slug": "hillinger-boomer",
+   "name": "Hillinger Boomer",
+   "class": "launchers",
+   "className": "Launchers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hillinger-boomer/"
+  },
+  {
+   "slug": "deever-tech-glr40",
+   "name": "Deever Tech GLR40",
+   "class": "launchers",
+   "className": "Launchers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/deever-tech-glr40/"
+  },
+  {
+   "slug": "hauners-h-at",
+   "name": "Hauners H-AT",
+   "class": "launchers",
+   "className": "Launchers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hauners-h-at/"
+  },
+  {
+   "slug": "frag-grenade",
+   "name": "Frag Grenade",
+   "class": "throwables",
+   "className": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/frag-grenade/"
+  },
+  {
+   "slug": "sticky-bomb",
+   "name": "Sticky Bomb",
+   "class": "throwables",
+   "className": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/sticky-bomb/"
+  },
+  {
+   "slug": "molotov",
+   "name": "Molotov",
+   "class": "throwables",
+   "className": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "GameRant",
+     "title": "GTA 6 Weapons Guide: Unique Gun Locations, Aiming Tips & More",
+     "url": "https://gamerant.com/gta-6-weapons-guide/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/molotov/"
+  },
+  {
+   "slug": "flash-grenade",
+   "name": "Flash Grenade",
+   "class": "throwables",
+   "className": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "IGN",
+     "title": "Explosives - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Explosives"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/flash-grenade/"
+  },
+  {
+   "slug": "hunting-knife",
+   "name": "Hunting Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GamesRadar+",
+     "title": "All GTA 6 guns and weapons",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/hunting-knife/"
+  },
+  {
+   "slug": "bushcraft-knife",
+   "name": "Bushcraft Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GamesRadar+",
+     "title": "All GTA 6 guns and weapons",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/bushcraft-knife/"
+  },
+  {
+   "slug": "edc-knife",
+   "name": "EDC Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GamesRadar+",
+     "title": "All GTA 6 guns and weapons",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/edc-knife/"
+  },
+  {
+   "slug": "survival-knife",
+   "name": "Survival Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GamesRadar+",
+     "title": "All GTA 6 guns and weapons",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/survival-knife/"
+  },
+  {
+   "slug": "diving-knife",
+   "name": "Diving Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "GamesRadar+",
+     "title": "All GTA 6 guns and weapons",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/diving-knife/"
+  },
+  {
+   "slug": "switchblade",
+   "name": "Switchblade",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/switchblade/"
+  },
+  {
+   "slug": "brass-knuckles",
+   "name": "Brass Knuckles",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/brass-knuckles/"
+  },
+  {
+   "slug": "baseball-bat",
+   "name": "Baseball Bat",
+   "class": "melee",
+   "className": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/baseball-bat/"
+  },
+  {
+   "slug": "buntosaurus-bat",
+   "name": "Buntosaurus Bat",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": "baseball-bat",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "PowerPyx",
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/buntosaurus-bat/"
+  },
+  {
+   "slug": "soldiers-combat-knife",
+   "name": "Soldier's Combat Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/soldiers-combat-knife/"
+  },
+  {
+   "slug": "explorers-knife",
+   "name": "Explorer's Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": "diving-knife",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/explorers-knife/"
+  },
+  {
+   "slug": "shark-knife",
+   "name": "Shark Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": "diving-knife",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/shark-knife/"
+  },
+  {
+   "slug": "cursed-knife",
+   "name": "Cursed Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": "edc-knife",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/cursed-knife/"
+  },
+  {
+   "slug": "tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Dexerto",
+     "title": "GTA 6 Weapons List: All Guns, Stats & Prices",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/"
+    },
+    {
+     "publisher": "Sportskeeda",
+     "title": "GTA 6: All hidden legendary weapons and their locations",
+     "url": "https://www.sportskeeda.com/gta/all-hidden-legendary-weapons-locations-gta-6"
+    },
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/tallaloko-knife/"
+  },
+  {
+   "slug": "donnies-knife",
+   "name": "Donnie's Knife",
+   "class": "melee",
+   "className": "Melee",
+   "unique": true,
+   "variantOf": "bushcraft-knife",
+   "confidence": "reported",
+   "sources": [
+    {
+     "publisher": "Beebom",
+     "title": "All GTA 6 Legendary Weapons and Their Locations",
+     "url": "https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "publisher": "IGN",
+     "title": "Melee Weapons - GTA 6 Guide",
+     "url": "https://www.ign.com/wikis/gta-6/Melee_Weapons"
+    }
+   ],
+   "url": "https://gta6help.com/weapons/donnies-knife/"
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "title": "GTA 6 map: Electronics stores",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_name": "CC BY 4.0",
+ "license_scope": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) covers GTA6Help's own data in this file:  the fields GTA6Help adds to every row (key, category, categoryName, group, near, mapUrl, pageUrl), plus notes written by GTA6Help. Rows with source \"gtavimap\" are not relicensed by GTA6Help and keep the terms of GTAVIMap by jeanropke: GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\".",
+ "attribution": "Map data: GTA6Help (https://gta6help.com/map/data/), CC BY 4.0. Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/).",
+ "cite_as": "GTA6Help (2026). GTA 6 map data: places in Leonida, version 2026-12-07. https://gta6help.com/map/data/. Licensed under CC BY 4.0; upstream rows keep their own terms.",
+ "repository": "https://github.com/clientswebynite-blip/gta6-leonida-data",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-12-07",
+ "lastChecked": "2026-11-30",
+ "verificationLevels": [
+  {
+   "id": "game_files",
+   "description": "The position comes from the game files, through GTAVIMap (source gtavimap). Coordinates are in whole game metres."
+  },
+  {
+   "id": "external_dataset",
+   "description": "Taken over from the gtadb.org landmarks dataset (source gtadb), not checked by us. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
+  },
+  {
+   "id": "screenshot_derived",
+   "description": "Placed by GTA6Help by matching a published in-game map screenshot to our map tiles. Accurate to about a city block, not to the metre. A roaming animal is placed in the centre of its search area."
+  },
+  {
+   "id": "description_derived",
+   "description": "Placed by GTA6Help from a written description only, so somewhere in the neighbourhood."
+  },
+  {
+   "id": "verified_in_game",
+   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+  }
+ ],
+ "count": 18,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "gtavimap",
+   "name": "GTAVIMap by jeanropke",
+   "url": "https://jeanropke.github.io/GTAVIMap/",
+   "licence": "GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\"",
+   "licenceUrl": null,
+   "attribution": "Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/)",
+   "covers": "Collectibles, collectible cards, stunts and races, activities, crime, food and drink, shops and services, cars and travel. Names, categories and positions only.",
+   "lastChecked": "2026-11-30"
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+  },
+  {
+   "name": "verification",
+   "description": "Where the position comes from and how it was checked: game_files, external_dataset, screenshot_derived, description_derived or verified_in_game. See verificationLevels."
+  },
+  {
+   "name": "lastChecked",
+   "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  }
+ ],
+ "category": {
+  "slug": "electronics",
+  "name": "Electronics stores",
+  "group": "Shops and services"
+ },
+ "items": [
+  {
+   "key": "game:electronics-aae34c8b",
+   "name": "Empowered Electronics",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -1311,
+   "y": 2897,
+   "area": null,
+   "near": "Belville",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-aae34c8b",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-aae34c8b",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-28442f2b",
+   "name": "Electric Boulevard",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -382,
+   "y": 1563,
+   "area": null,
+   "near": "Crosstown, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-28442f2b",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-28442f2b",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-928258ee",
+   "name": "Cell Phone Zone",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -735,
+   "y": 889,
+   "area": null,
+   "near": "Crosstown, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-928258ee",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-928258ee",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-626f74cc",
+   "name": "Simply Sound",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -857,
+   "y": 106,
+   "area": null,
+   "near": "Downtown, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-626f74cc",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-626f74cc",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-96b9af5a",
+   "name": "Electronick",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -772,
+   "y": -282,
+   "area": null,
+   "near": "Downtown, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-96b9af5a",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-96b9af5a",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-94fa957f",
+   "name": "Zekes Gadgets",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -2596,
+   "y": -3170,
+   "area": null,
+   "near": "Hamlet",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-94fa957f",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-94fa957f",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-50335167",
+   "name": "Best Priced Electrical Supplies",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -932,
+   "y": 1643,
+   "area": null,
+   "near": "La Perle",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-50335167",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-50335167",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-f1efc200",
+   "name": "Super Friki Inc.",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -1250,
+   "y": 284,
+   "area": null,
+   "near": "Little Cuba, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-f1efc200",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-f1efc200",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-98c10ff1",
+   "name": "Tech Point - Ocean Beach",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": 1447,
+   "y": 1316,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-98c10ff1",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-98c10ff1",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-87907b3a",
+   "name": "Beta Audio and Electronics",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": 1789,
+   "y": 1314,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-87907b3a",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-87907b3a",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-fb19bf57",
+   "name": "Easy Electronics",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": 1834,
+   "y": 1202,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-fb19bf57",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-fb19bf57",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-9c9ceb6e",
+   "name": "ACPC",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": 1774,
+   "y": 904,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-9c9ceb6e",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-9c9ceb6e",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-68f30a54",
+   "name": "Aural Expert",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": 1573,
+   "y": 520,
+   "area": null,
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-68f30a54",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-68f30a54",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-f9199100",
+   "name": "Game Horde",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -6363,
+   "y": 3879,
+   "area": null,
+   "near": "Port Gellhorn",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-f9199100",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-f9199100",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-3e3a591d",
+   "name": "Tech Point - Tequesta",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -689,
+   "y": -832,
+   "area": null,
+   "near": "Tequesta, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-3e3a591d",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-3e3a591d",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-0c5adb88",
+   "name": "Hard Cell",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -2770,
+   "y": 786,
+   "area": null,
+   "near": "Tisha-Wocka, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-0c5adb88",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-0c5adb88",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-48fd2117",
+   "name": "Gadget Jim's Wholesale Electronics",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -2843,
+   "y": 769,
+   "area": null,
+   "near": "Tisha-Wocka, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-48fd2117",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-48fd2117",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  },
+  {
+   "key": "game:electronics-1ba5a039",
+   "name": "Vice City Wireless",
+   "category": "electronics",
+   "categoryName": "Electronics stores",
+   "group": "Shops and services",
+   "x": -2766,
+   "y": 701,
+   "area": null,
+   "near": "Tisha-Wocka, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=game%3Aelectronics-1ba5a039",
+   "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-1ba5a039",
+   "source": "gtavimap",
+   "verification": "game_files",
+   "lastChecked": "2026-11-30"
+  }
+ ]
+}

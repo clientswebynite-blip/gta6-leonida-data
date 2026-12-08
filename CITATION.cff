@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and credit the source of the rows you use (see ATTRIBUTION.md)."
+type: dataset
+title: "GTA 6 Leonida Data"
+abstract: "Open data about Leonida, the state of Grand Theft Auto VI: every place on the GTA6Help interactive map with game coordinates, the clothing and shoe stores, and a fact list of weapons. GTA6Help's own data is CC BY 4.0; rows from GTAVIMap and GTA VI Landmarks Data keep their own terms."
+authors:
+  - name: "GTA6Help"
+    website: "https://gta6help.com"
+url: "https://gta6help.com/map/data/"
+repository-code: "https://github.com/clientswebynite-blip/gta6-leonida-data"
+license: CC-BY-4.0
+version: "2026-12-07"
+date-released: "2026-12-08"
+keywords:
+  - "GTA 6"
+  - "Grand Theft Auto VI"
+  - "Leonida"
+  - "map"
+  - "coordinates"
+  - "open data"
