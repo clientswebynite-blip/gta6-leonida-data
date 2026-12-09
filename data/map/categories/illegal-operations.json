@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 27,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-12511ea4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-7e11d303",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-7e11d303",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-1f0c49a3",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-1f0c49a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-a346cebe",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-a346cebe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-1832e5bd",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-1832e5bd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-b2656a17",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-b2656a17",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-1195c418",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-1195c418",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-f5c49f2b",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-f5c49f2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/35e079ca6892.webp"
   },
   {
    "key": "game:illegal-operations-e4ddeae1",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-e4ddeae1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-424a5967",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-424a5967",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-1b670a5e",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-1b670a5e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-383fe84e",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-383fe84e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/08ec88eb81c2.webp"
   },
   {
    "key": "game:illegal-operations-63496e39",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-63496e39",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-8c0278de",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-8c0278de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-9ed8c712",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-9ed8c712",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-694769d2",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-694769d2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/5aae58cf0738.webp"
   },
   {
    "key": "game:illegal-operations-a919f5b7",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-a919f5b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-97f0e865",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-97f0e865",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-49a74196",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-49a74196",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-21f02439",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-21f02439",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-d0da5771",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-d0da5771",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9492009befb2.webp"
   },
   {
    "key": "game:illegal-operations-62ef2fc5",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-62ef2fc5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-3d4a3afd",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-3d4a3afd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-d5b8401f",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-d5b8401f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-38db62ee",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-38db62ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:illegal-operations-4c0c38fd",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-4c0c38fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1317df55a3d7.webp"
   },
   {
    "key": "game:illegal-operations-1800495c",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/illegal-operations/#game-illegal-operations-1800495c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

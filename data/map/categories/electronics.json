@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 18,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-aae34c8b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/aed0031a2fa9.webp"
   },
   {
    "key": "game:electronics-28442f2b",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-28442f2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:electronics-928258ee",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-928258ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/14a9a5c49aac.webp"
   },
   {
    "key": "game:electronics-626f74cc",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-626f74cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/52bc488a4c88.webp"
   },
   {
    "key": "game:electronics-96b9af5a",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-96b9af5a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/77a6798497df.webp"
   },
   {
    "key": "game:electronics-94fa957f",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-94fa957f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/33396b9fc258.webp"
   },
   {
    "key": "game:electronics-50335167",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-50335167",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:electronics-f1efc200",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-f1efc200",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/534c339e9743.webp"
   },
   {
    "key": "game:electronics-98c10ff1",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-98c10ff1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/96296577f27c.webp"
   },
   {
    "key": "game:electronics-87907b3a",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-87907b3a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9e4d14962c7a.webp"
   },
   {
    "key": "game:electronics-fb19bf57",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-fb19bf57",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/beda1fd45dc2.webp"
   },
   {
    "key": "game:electronics-9c9ceb6e",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-9c9ceb6e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:electronics-68f30a54",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-68f30a54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0fb883950a5f.webp"
   },
   {
    "key": "game:electronics-f9199100",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-f9199100",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/460362674384.webp"
   },
   {
    "key": "game:electronics-3e3a591d",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-3e3a591d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/fb7826be20f9.webp"
   },
   {
    "key": "game:electronics-0c5adb88",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-0c5adb88",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/5b436d79e569.webp"
   },
   {
    "key": "game:electronics-48fd2117",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-48fd2117",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cc9cd0d16496.webp"
   },
   {
    "key": "game:electronics-1ba5a039",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/electronics/#game-electronics-1ba5a039",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/284ca0f78d37.webp"
   }
  ]
 }

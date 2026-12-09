@@ -7,7 +7,8 @@
 //
 // What goes in, field by field, is decided here and documented in README.md
 // and ATTRIBUTION.md. Anything not listed below is left out on purpose:
-// prose, prices, stat bars, cheats, clothing catalog data, images.
+// prose, prices, stat bars, cheats, clothing catalog data, images. photoUrl is
+// only a link to a screenshot hosted on gta6help.com, never the image itself.
 
 import { mkdirSync, rmSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -129,6 +130,10 @@ write(
     lastChecked: MAP_DATA_UPDATED,
     total: places.length,
     categoryCount: categories.length,
+    // Places with a linked in-game screenshot (photoUrl). A visual check of the
+    // spot, not a verification level. The images are Rockstar Games footage and
+    // are not covered by CC BY 4.0, see README.md and ATTRIBUTION.md.
+    photoCount: map.MAP_PHOTO_PLACE_COUNT,
     perSource: Object.keys(MAP_SOURCES).map((id) => ({
       id,
       name: MAP_SOURCES[id].name,
@@ -147,6 +152,7 @@ write(
       verification: c.verification,
       verificationCounts: c.verificationCounts,
       lastChecked: c.lastChecked,
+      photoCount: c.photoCount,
       file: `map/categories/${c.slug}.json`,
     })),
   }),

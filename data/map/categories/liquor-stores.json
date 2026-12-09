@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 14,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-dd96259b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-d6d7e292",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-d6d7e292",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-7f32b064",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-7f32b064",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-e2cbd819",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-e2cbd819",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-fd334992",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-fd334992",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-6ebc6014",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-6ebc6014",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-4c50f9de",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-4c50f9de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-4b3a95ff",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-4b3a95ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-7213c16f",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-7213c16f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-d65f02f9",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-d65f02f9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-ca0cad4e",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-ca0cad4e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-035aa969",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-035aa969",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-b259c617",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-b259c617",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:liquor-stores-ffe22ac0",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/liquor-stores/#game-liquor-stores-ffe22ac0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

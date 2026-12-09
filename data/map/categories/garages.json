@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 21,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-c9af17d6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6f1d485ba668.webp"
   },
   {
    "key": "game:garages-5d083374",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-5d083374",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/165cdd938931.webp"
   },
   {
    "key": "game:garages-3c5a68d1",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-3c5a68d1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-1662fd70",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-1662fd70",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/491d7da71f81.webp"
   },
   {
    "key": "game:garages-dc33d6e2",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-dc33d6e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c39ed5bcf282.webp"
   },
   {
    "key": "game:garages-cd042cd5",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-cd042cd5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-38253df4",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-38253df4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-5ff89913",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-5ff89913",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6a7aec4b0bdc.webp"
   },
   {
    "key": "game:garages-074a5056",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-074a5056",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/43fa0c3287dd.webp"
   },
   {
    "key": "game:garages-0b8f4048",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-0b8f4048",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-e55f2cbd",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-e55f2cbd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-0ba2dad9",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-0ba2dad9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4aa2415cd9cf.webp"
   },
   {
    "key": "game:garages-bb8b6a81",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-bb8b6a81",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/bc3f3c894468.webp"
   },
   {
    "key": "game:garages-00afaf5d",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-00afaf5d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-77982609",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-77982609",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2fcdec0e647a.webp"
   },
   {
    "key": "game:garages-8aab2f33",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-8aab2f33",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-87ec183e",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-87ec183e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/056465c2b2cf.webp"
   },
   {
    "key": "game:garages-930e5970",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-930e5970",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-b8420b51",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-b8420b51",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-f6ba65e4",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-f6ba65e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:garages-6eb30eb5",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/garages/#game-garages-6eb30eb5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/df1b793f16b8.webp"
   }
  ]
 }

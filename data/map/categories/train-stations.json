@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 25,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-1b2fb2a7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-fdef7bc2",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-fdef7bc2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-4c98eb16",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-4c98eb16",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e1c5111f6ce9.webp"
   },
   {
    "key": "game:train-stations-768ccb03",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-768ccb03",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-0b1e489b",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-0b1e489b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-b2a7ddad",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-b2a7ddad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-47efa4f6",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-47efa4f6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-258c493d",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-258c493d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-53d56c96",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-53d56c96",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-1200cecd",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-1200cecd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-d0be784e",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-d0be784e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-1c9b4129",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-1c9b4129",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4c4664482ddb.webp"
   },
   {
    "key": "game:train-stations-b1758d01",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-b1758d01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c48852e1cc27.webp"
   },
   {
    "key": "game:train-stations-10b4cfe1",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-10b4cfe1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1551e6d3111e.webp"
   },
   {
    "key": "game:train-stations-3ed20917",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-3ed20917",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-5a6f8947",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-5a6f8947",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/da7908b777a0.webp"
   },
   {
    "key": "game:train-stations-eafb4abf",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-eafb4abf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-db6e1af6",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-db6e1af6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/079f04508116.webp"
   },
   {
    "key": "game:train-stations-c7724ffe",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-c7724ffe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-05da8daf",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-05da8daf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-dfa707e2",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-dfa707e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-9f539538",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-9f539538",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-685a0e12",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-685a0e12",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-523df88d",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-523df88d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:train-stations-09fd5b2c",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/train-stations/#game-train-stations-09fd5b2c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0dc2a63b91d5.webp"
   }
  ]
 }

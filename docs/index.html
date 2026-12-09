@@ -44,6 +44,7 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
 <div class="stats">
 <div><b>10,254</b><span>places on the map</span></div>
 <div><b>99</b><span>map categories</span></div>
+<div><b>773</b><span>places with a linked in-game screenshot</span></div>
 <div><b>84</b><span>clothing and shoe stores</span></div>
 <div><b>185</b><span>weapons</span></div>
 </div>
@@ -194,6 +195,10 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
 <h2>Coordinates</h2>
 <p><code>x</code> and <code>y</code> are game metres: <code>x</code> to the east, <code>y</code> to the north, <code>(0, 0)</code> at the centre of the 32,768 by 32,768 metre world grid, the same system as map.gtadb.org. They are not latitude and longitude. <code>realLat</code> and <code>realLng</code> exist only for landmark buildings and give the position of the real-world place a building is based on.</p>
 
+<h2>Screenshots: <code>photoUrl</code></h2>
+<p>773 places have a <code>photoUrl</code>: a link to an in-game screenshot of that exact spot, hosted on gta6help.com, so you can check the place visually. <code>summary.json</code> and every category line count them as <code>photoCount</code>. It is empty for all other places. A screenshot is a visual check of the place. It does not change <code>verification</code>, which only says where the coordinates come from.</p>
+<p><strong>The images behind <code>photoUrl</code> are in-game footage under the copyright of Rockstar Games. They are not covered by CC BY 4.0.</strong> Only the data fields are. The images are not part of this repository.</p>
+
 <h2>Sources and licences</h2>
 <div class="table"><table>
 <thead><tr><th>Source</th><th class="num">Places</th><th>Licence or terms</th></tr></thead>
@@ -203,7 +208,7 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
 <tr><td>GTA6Help clothing store guide</td><td class="num">98</td><td>CC BY 4.0</td></tr>
 </tbody>
 </table></div>
-<p>Weapons and stores are GTA6Help data under CC BY 4.0. Full credits and the exact licence scope in <a href="https://github.com/clientswebynite-blip/gta6-leonida-data/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, the full CC BY 4.0 legal code in <a href="https://github.com/clientswebynite-blip/gta6-leonida-data/blob/main/LICENSE">LICENSE</a>. Rows from GTAVIMap and map.gtadb.org keep their own terms.</p>
+<p>Weapons and stores are GTA6Help data under CC BY 4.0. The screenshots behind <code>photoUrl</code> are not: they belong to Rockstar Games. Full credits and the exact licence scope in <a href="https://github.com/clientswebynite-blip/gta6-leonida-data/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>, the full CC BY 4.0 legal code in <a href="https://github.com/clientswebynite-blip/gta6-leonida-data/blob/main/LICENSE">LICENSE</a>. Rows from GTAVIMap and map.gtadb.org keep their own terms.</p>
 
 <h2>How to cite / link back</h2>
 <p>Link to <a href="https://gta6help.com/map/data/">https://gta6help.com/map/data/</a> and credit the source of the rows you use. Ready to copy, as HTML:</p>

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 14,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-e646518e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/619b52377875.webp"
   },
   {
    "key": "game:mod-shops-19fa264b",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-19fa264b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/bc0df78429f7.webp"
   },
   {
    "key": "game:mod-shops-b7dfc667",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-b7dfc667",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:mod-shops-6effa1d1",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-6effa1d1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/56ade35543c2.webp"
   },
   {
    "key": "game:mod-shops-8012a216",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-8012a216",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:mod-shops-021b0c9f",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-021b0c9f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/5d2b6cb453f8.webp"
   },
   {
    "key": "game:mod-shops-7b6b937c",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-7b6b937c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:mod-shops-0c7c7af9",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-0c7c7af9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/da0ec82a9ec6.webp"
   },
   {
    "key": "game:mod-shops-221a359f",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-221a359f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1f71d7091bcb.webp"
   },
   {
    "key": "game:mod-shops-b4ac271b",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-b4ac271b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/120d79643320.webp"
   },
   {
    "key": "game:mod-shops-fa6f08d8",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-fa6f08d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e32ada38030e.webp"
   },
   {
    "key": "game:mod-shops-6efe3e3f",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-6efe3e3f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/124cff7dad24.webp"
   },
   {
    "key": "game:mod-shops-07b51bc3",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-07b51bc3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8959bfaec530.webp"
   },
   {
    "key": "game:mod-shops-e6600e95",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/mod-shops/#game-mod-shops-e6600e95",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f0181300062d.webp"
   }
  ]
 }

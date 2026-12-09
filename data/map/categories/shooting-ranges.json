@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 15,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-2e79090e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-d160d2d9",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-d160d2d9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-6233fda8",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-6233fda8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-a4a720aa",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-a4a720aa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-7238804a",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-7238804a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/bcf74aac8eb5.webp"
   },
   {
    "key": "game:shooting-ranges-c1890188",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-c1890188",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-0a888c1f",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-0a888c1f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-55d74053",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-55d74053",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-3f4dd3c1",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-3f4dd3c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-c7830c44",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-c7830c44",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b0d45da4fc5b.webp"
   },
   {
    "key": "game:shooting-ranges-36c2f994",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-36c2f994",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-b580ee2a",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-b580ee2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-dd92ed2d",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-dd92ed2d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-3750386b",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-3750386b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:shooting-ranges-6ef823a5",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/shooting-ranges/#game-shooting-ranges-6ef823a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

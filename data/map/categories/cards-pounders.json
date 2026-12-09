@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 24,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-c68d6800",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a257a75c169f.webp"
   },
   {
    "key": "game:cards-pounders-44ff4a73",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-44ff4a73",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1e20c59789e2.webp"
   },
   {
    "key": "game:cards-pounders-8291bb75",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-8291bb75",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c263e5c43884.webp"
   },
   {
    "key": "game:cards-pounders-927b99d3",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-927b99d3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/91c692821ba2.webp"
   },
   {
    "key": "game:cards-pounders-6d225159",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-6d225159",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d18cfe6f0744.webp"
   },
   {
    "key": "game:cards-pounders-f24482ee",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-f24482ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-pounders-715d841a",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-715d841a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/94b2d34206e9.webp"
   },
   {
    "key": "game:cards-pounders-d0abaaaf",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-d0abaaaf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8092f04ee5de.webp"
   },
   {
    "key": "game:cards-pounders-5f7ba448",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-5f7ba448",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a1c25e37f5ce.webp"
   },
   {
    "key": "game:cards-pounders-6750442e",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-6750442e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-pounders-7a55e6f2",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-7a55e6f2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4c6ef7e7e02b.webp"
   },
   {
    "key": "game:cards-pounders-73015464",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-73015464",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-pounders-d8685e27",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-d8685e27",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a9dd4f272e09.webp"
   },
   {
    "key": "game:cards-pounders-b97fe135",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-b97fe135",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/5858831b774b.webp"
   },
   {
    "key": "game:cards-pounders-16a28fbe",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-16a28fbe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-pounders-1bb51844",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-1bb51844",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a6cb027ff62e.webp"
   },
   {
    "key": "game:cards-pounders-e74e5386",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-e74e5386",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cc4bb636595f.webp"
   },
   {
    "key": "game:cards-pounders-6be5469b",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-6be5469b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f64893c2bbb0.webp"
   },
   {
    "key": "game:cards-pounders-84382b3a",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-84382b3a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/02f4bc071edc.webp"
   },
   {
    "key": "game:cards-pounders-0ca9de0a",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-0ca9de0a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/30eb5e99e22a.webp"
   },
   {
    "key": "game:cards-pounders-9d2f9a36",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-9d2f9a36",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/841af2050cde.webp"
   },
   {
    "key": "game:cards-pounders-bd6ee6c2",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-bd6ee6c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/99ca01bc8d23.webp"
   },
   {
    "key": "game:cards-pounders-b819ca56",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-b819ca56",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e891d51ee4f4.webp"
   },
   {
    "key": "game:cards-pounders-d31a7882",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-pounders-d31a7882",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

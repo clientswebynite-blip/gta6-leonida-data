@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 11,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-b0d48494",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4df5e3a4f476.webp"
   },
   {
    "key": "game:meditations-8a9b136c",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-8a9b136c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meditations-1259c203",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-1259c203",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/54cfd0d72b8c.webp"
   },
   {
    "key": "game:meditations-6f218cd0",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-6f218cd0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/54322bb9f0cf.webp"
   },
   {
    "key": "game:meditations-0eb6cd76",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-0eb6cd76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meditations-a98945c1",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-a98945c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7777f5b2dae8.webp"
   },
   {
    "key": "game:meditations-e95f2114",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-e95f2114",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meditations-bcba828f",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-bcba828f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/26df8fe5cbb1.webp"
   },
   {
    "key": "game:meditations-15ad2f7b",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-15ad2f7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meditations-9c3c224d",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-9c3c224d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/484318f40a12.webp"
   },
   {
    "key": "game:meditations-b1f317b4",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/meditations/#game-meditations-b1f317b4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

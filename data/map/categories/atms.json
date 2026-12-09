@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 210,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-5acaf145",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c58157ff",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c58157ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b026bbeb",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b026bbeb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-31b321fa",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-31b321fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a50c76c6",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a50c76c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-8b86114b",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-8b86114b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-bba6d60b",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-bba6d60b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-57c85cf1",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-57c85cf1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a94ad8f0",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a94ad8f0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-13c278b1",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-13c278b1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-fc41f669",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-fc41f669",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-73a9a9c2",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-73a9a9c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-fde7f8af",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-fde7f8af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-201b9093",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-201b9093",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-90cf624f",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-90cf624f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ad3f615d",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ad3f615d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-6dfb90e0",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-6dfb90e0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-01234d68",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-01234d68",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d5378cfb",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d5378cfb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a1d47d0c",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a1d47d0c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-068f6f0a",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-068f6f0a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-87bedc01",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-87bedc01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9d062de1",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9d062de1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1025f742",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1025f742",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-01cd6d22",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-01cd6d22",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-efa7fe4e",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-efa7fe4e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-7a740031",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-7a740031",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1e9e85c7",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1e9e85c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-4da3bc66",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-4da3bc66",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9c740d54",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9c740d54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d1b3f759",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d1b3f759",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-8de88b65",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-8de88b65",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1bb3ab87",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1bb3ab87",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-f10b140a",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-f10b140a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-321fc567",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-321fc567",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-512c6d48",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-512c6d48",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-4f736369",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-4f736369",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-aa3a7ff3",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-aa3a7ff3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a79f6b84",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a79f6b84",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e0c16e52",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e0c16e52",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-65e7620b",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-65e7620b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-14e66a43",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-14e66a43",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e160c42a",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e160c42a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-37feeffd",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-37feeffd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-cd66f75c",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-cd66f75c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a2ff91cc",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a2ff91cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1726b64a",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1726b64a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-4c3675eb",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-4c3675eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a2e52e2c",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a2e52e2c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-fae4846b",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-fae4846b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-6d96c1f7",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-6d96c1f7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-79956636",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-79956636",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a1f70007",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a1f70007",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9fbf1172",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9fbf1172",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1c42376e",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1c42376e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-4982d469",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-4982d469",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-bdcd4b14",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-bdcd4b14",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-f881cfd5",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-f881cfd5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c8174e30",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c8174e30",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-96b023ef",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-96b023ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-222d4207",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-222d4207",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b2350a82",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b2350a82",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-f4bb6297",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-f4bb6297",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-232c1e9f",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-232c1e9f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-26915fa0",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-26915fa0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-5b5efefc",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-5b5efefc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9a20ce67",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9a20ce67",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3dd60371",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3dd60371",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-eb8c8064",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-eb8c8064",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-6d2f4d0e",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-6d2f4d0e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-bb8b3a7a",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-bb8b3a7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-36991a33",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-36991a33",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ffe3e684",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ffe3e684",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-34f9375e",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-34f9375e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-8dce3fba",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-8dce3fba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-fabf3a77",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-fabf3a77",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-aa8086de",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-aa8086de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-cc6ffed5",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-cc6ffed5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b0a71077",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b0a71077",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3c2c61cd",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3c2c61cd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9789cc23",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9789cc23",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-205858f5",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-205858f5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c3132cfe",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c3132cfe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ac8763ab",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ac8763ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-dc2e4d4b",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-dc2e4d4b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-196b7a10",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-196b7a10",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-30293902",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-30293902",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a5a2807b",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a5a2807b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-7bc9b501",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-7bc9b501",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-6f940540",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-6f940540",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-7569796b",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-7569796b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c4665e70",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c4665e70",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-59f95c1b",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-59f95c1b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-cdf73d67",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-cdf73d67",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d46b5005",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d46b5005",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-69b7684e",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-69b7684e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ff9ea9a0",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ff9ea9a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9aabf0d0",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9aabf0d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-0a663802",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-0a663802",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e2ef1f49",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e2ef1f49",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ff4af175",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ff4af175",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-6f98ec55",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-6f98ec55",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d1706414",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d1706414",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-7c77ce16",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-7c77ce16",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9a0eca88",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9a0eca88",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-8ec4ec34",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-8ec4ec34",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-837867c4",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-837867c4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c048e2b7",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c048e2b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-17fe5d04",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-17fe5d04",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3daca323",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3daca323",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-0bf168eb",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-0bf168eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-06a5676a",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-06a5676a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c71d25b0",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c71d25b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-af1605ed",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-af1605ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e29a0608",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e29a0608",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-439afa0d",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-439afa0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b6d95313",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b6d95313",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ab61bb95",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ab61bb95",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-262f6815",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-262f6815",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1d28b51d",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1d28b51d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-cfeb42ae",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-cfeb42ae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-dd8c917b",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-dd8c917b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-7dd4fe1d",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-7dd4fe1d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b94d6b03",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b94d6b03",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-70037db2",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-70037db2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-4175c2e4",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-4175c2e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-5a9ba67c",
@@ -2671,7 +2801,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-5a9ba67c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-19078910",
@@ -2691,7 +2822,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-19078910",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-fb554f07",
@@ -2711,7 +2843,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-fb554f07",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e7903d8a",
@@ -2731,7 +2864,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e7903d8a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a5f80957",
@@ -2751,7 +2885,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a5f80957",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-48644046",
@@ -2771,7 +2906,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-48644046",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-2dd921cd",
@@ -2791,7 +2927,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-2dd921cd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-221a7fcc",
@@ -2811,7 +2948,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-221a7fcc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-77ee102b",
@@ -2831,7 +2969,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-77ee102b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d6a5a5e7",
@@ -2851,7 +2990,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d6a5a5e7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-813e6302",
@@ -2871,7 +3011,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-813e6302",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1f658ae7",
@@ -2891,7 +3032,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1f658ae7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b19ed340",
@@ -2911,7 +3053,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b19ed340",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e8c436af",
@@ -2931,7 +3074,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e8c436af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-f834db53",
@@ -2951,7 +3095,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-f834db53",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-f3155d3d",
@@ -2971,7 +3116,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-f3155d3d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-743e2987",
@@ -2991,7 +3137,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-743e2987",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-315c4135",
@@ -3011,7 +3158,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-315c4135",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1efd0b7a",
@@ -3031,7 +3179,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1efd0b7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ace4bb9d",
@@ -3051,7 +3200,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ace4bb9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ce8c456f",
@@ -3071,7 +3221,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ce8c456f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-5f05a916",
@@ -3091,7 +3242,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-5f05a916",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a54c05ac",
@@ -3111,7 +3263,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a54c05ac",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-bbdb8505",
@@ -3131,7 +3284,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-bbdb8505",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-097fc3ef",
@@ -3151,7 +3305,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-097fc3ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-4d39720a",
@@ -3171,7 +3326,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-4d39720a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-f76c0938",
@@ -3191,7 +3347,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-f76c0938",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-29758380",
@@ -3211,7 +3368,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-29758380",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e988a180",
@@ -3231,7 +3389,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e988a180",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-2b6d142a",
@@ -3251,7 +3410,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-2b6d142a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a06a5a45",
@@ -3271,7 +3431,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a06a5a45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3947cbf2",
@@ -3291,7 +3452,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3947cbf2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-26d049c9",
@@ -3311,7 +3473,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-26d049c9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1337d4d3",
@@ -3331,7 +3494,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1337d4d3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-8e1eb4dd",
@@ -3351,7 +3515,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-8e1eb4dd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3de2fe46",
@@ -3371,7 +3536,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3de2fe46",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a591994b",
@@ -3391,7 +3557,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a591994b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-6c269862",
@@ -3411,7 +3578,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-6c269862",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d5a8f468",
@@ -3431,7 +3599,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d5a8f468",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-dc1d206d",
@@ -3451,7 +3620,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-dc1d206d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ec2631de",
@@ -3471,7 +3641,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ec2631de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3c62df3b",
@@ -3491,7 +3662,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3c62df3b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-c66cec5c",
@@ -3511,7 +3683,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-c66cec5c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e710c5f4",
@@ -3531,7 +3704,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e710c5f4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a5d14e79",
@@ -3551,7 +3725,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a5d14e79",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-5c89d0ad",
@@ -3571,7 +3746,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-5c89d0ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-04e2b8dd",
@@ -3591,7 +3767,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-04e2b8dd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b13f668b",
@@ -3611,7 +3788,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b13f668b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-74e552a4",
@@ -3631,7 +3809,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-74e552a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-960d5d7d",
@@ -3651,7 +3830,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-960d5d7d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-10d6d4da",
@@ -3671,7 +3851,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-10d6d4da",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-45851652",
@@ -3691,7 +3872,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-45851652",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e7e78d93",
@@ -3711,7 +3893,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e7e78d93",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-766b16b1",
@@ -3731,7 +3914,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-766b16b1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-2c3b87e5",
@@ -3751,7 +3935,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-2c3b87e5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-3d298589",
@@ -3771,7 +3956,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-3d298589",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-9ef6a874",
@@ -3791,7 +3977,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-9ef6a874",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-e106cd1a",
@@ -3811,7 +3998,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-e106cd1a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-98b781f0",
@@ -3831,7 +4019,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-98b781f0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-2ec891b2",
@@ -3851,7 +4040,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-2ec891b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-54480ca9",
@@ -3871,7 +4061,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-54480ca9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-5fd2a5c3",
@@ -3891,7 +4082,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-5fd2a5c3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-493ef5b0",
@@ -3911,7 +4103,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-493ef5b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b1deb28f",
@@ -3931,7 +4124,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b1deb28f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-2d5a4a8f",
@@ -3951,7 +4145,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-2d5a4a8f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-1251b3b1",
@@ -3971,7 +4166,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-1251b3b1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-fe22808e",
@@ -3991,7 +4187,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-fe22808e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-cdc54caf",
@@ -4011,7 +4208,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-cdc54caf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-521a8778",
@@ -4031,7 +4229,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-521a8778",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-93991ba4",
@@ -4051,7 +4250,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-93991ba4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-7ebe28b4",
@@ -4071,7 +4271,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-7ebe28b4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d8ff2799",
@@ -4091,7 +4292,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d8ff2799",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-d99acac1",
@@ -4111,7 +4313,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-d99acac1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-35bbbc49",
@@ -4131,7 +4334,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-35bbbc49",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-088c5e46",
@@ -4151,7 +4355,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-088c5e46",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-66a040cb",
@@ -4171,7 +4376,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-66a040cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-438a31a2",
@@ -4191,7 +4397,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-438a31a2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a4b1be45",
@@ -4211,7 +4418,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a4b1be45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-459742fa",
@@ -4231,7 +4439,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-459742fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-b1ee58cc",
@@ -4251,7 +4460,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-b1ee58cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-a8de0e91",
@@ -4271,7 +4481,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-a8de0e91",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-ede4027e",
@@ -4291,7 +4502,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-ede4027e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-0549ba5a",
@@ -4311,7 +4523,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-0549ba5a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:atms-62f22168",
@@ -4331,7 +4544,8 @@
    "pageUrl": "https://gta6help.com/map/atms/#game-atms-62f22168",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

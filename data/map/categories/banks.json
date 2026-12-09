@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 21,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-61636255",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/035b5fb9e015.webp"
   },
   {
    "key": "game:banks-db248371",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-db248371",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/87604d34611c.webp"
   },
   {
    "key": "game:banks-ebad63c5",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-ebad63c5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/97af434923f6.webp"
   },
   {
    "key": "game:banks-0fe0d05e",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-0fe0d05e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-7c4e6d30",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-7c4e6d30",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cd64c59f5448.webp"
   },
   {
    "key": "game:banks-56f225cb",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-56f225cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/520bc0ca2b25.webp"
   },
   {
    "key": "game:banks-e5c5b2b5",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-e5c5b2b5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-3a63f575",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-3a63f575",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-9990c3b6",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-9990c3b6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-b7916e5c",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-b7916e5c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-250d47ee",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-250d47ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-dfaaf86e",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-dfaaf86e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-97d69e02",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-97d69e02",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-8281a7a5",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-8281a7a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/54ad2b7fd4ec.webp"
   },
   {
    "key": "game:banks-95c0d869",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-95c0d869",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d43d5342c6a5.webp"
   },
   {
    "key": "game:banks-4269382a",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-4269382a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e74bd654fa4f.webp"
   },
   {
    "key": "game:banks-03523498",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-03523498",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e70320453c2c.webp"
   },
   {
    "key": "game:banks-237b1b31",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-237b1b31",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:banks-56e036dd",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-56e036dd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/717c88b91676.webp"
   },
   {
    "key": "game:banks-30c7458c",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-30c7458c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/37b7423b65bf.webp"
   },
   {
    "key": "game:banks-c788f3eb",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/banks/#game-banks-c788f3eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

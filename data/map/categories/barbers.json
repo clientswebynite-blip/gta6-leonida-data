@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 18,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-f8a1b91c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:barbers-6a16b093",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-6a16b093",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/946e2c7e7d88.webp"
   },
   {
    "key": "game:barbers-7308f14d",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-7308f14d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/40b6b8e93b5b.webp"
   },
   {
    "key": "game:barbers-f1e2873a",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-f1e2873a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6074b95c30da.webp"
   },
   {
    "key": "game:barbers-e790967c",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-e790967c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8edffb87a41a.webp"
   },
   {
    "key": "game:barbers-8944c3b8",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-8944c3b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:barbers-13cea87f",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-13cea87f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e37a95cf7164.webp"
   },
   {
    "key": "game:barbers-6f1b893b",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-6f1b893b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:barbers-661b54a9",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-661b54a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a9a20cdd7d46.webp"
   },
   {
    "key": "game:barbers-a48b34da",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-a48b34da",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/42e5d1d7068e.webp"
   },
   {
    "key": "game:barbers-6c53764a",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-6c53764a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:barbers-92b45d16",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-92b45d16",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:barbers-4920a7d0",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-4920a7d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/267be4764eb0.webp"
   },
   {
    "key": "game:barbers-c46ad8b3",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-c46ad8b3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/021c8fb95206.webp"
   },
   {
    "key": "game:barbers-8c56b0fc",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-8c56b0fc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/aa24c21ffa57.webp"
   },
   {
    "key": "game:barbers-5ab34098",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-5ab34098",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/460460e6048f.webp"
   },
   {
    "key": "game:barbers-8429d4a0",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-8429d4a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:barbers-169f8e23",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/barbers/#game-barbers-169f8e23",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3ff3a7cc9d2f.webp"
   }
  ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 18,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-dcb67cdd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3acd15bf44e9.webp"
   },
   {
    "key": "game:cards-delights-ce423fbe",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-ce423fbe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/fa0a4b95545a.webp"
   },
   {
    "key": "game:cards-delights-313efb83",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-313efb83",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2739678fcaa0.webp"
   },
   {
    "key": "game:cards-delights-d64114b7",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-d64114b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-delights-a21fb692",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-a21fb692",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6f9dcccf3149.webp"
   },
   {
    "key": "game:cards-delights-5d33a704",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-5d33a704",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/69815abce08b.webp"
   },
   {
    "key": "game:cards-delights-0124442c",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-0124442c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4e7f25d5e8cc.webp"
   },
   {
    "key": "game:cards-delights-abaf16f2",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-abaf16f2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d185d8a3fadc.webp"
   },
   {
    "key": "game:cards-delights-10d22925",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-10d22925",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-delights-c1344f94",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-c1344f94",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/805520e0b0bd.webp"
   },
   {
    "key": "game:cards-delights-639aa917",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-639aa917",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f72624425369.webp"
   },
   {
    "key": "game:cards-delights-a4a5bbc8",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-a4a5bbc8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9da5c6151bc5.webp"
   },
   {
    "key": "game:cards-delights-0a882a89",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-0a882a89",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e48ea4b3e410.webp"
   },
   {
    "key": "game:cards-delights-fef4d37b",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-fef4d37b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/33786c673c37.webp"
   },
   {
    "key": "game:cards-delights-da762387",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-da762387",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f288bdc15c57.webp"
   },
   {
    "key": "game:cards-delights-bd7769d6",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-bd7769d6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/be3a352672a6.webp"
   },
   {
    "key": "game:cards-delights-4ea1d8df",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-4ea1d8df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d06519e46076.webp"
   },
   {
    "key": "game:cards-delights-8d6f101f",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-delights-8d6f101f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e82b330d054d.webp"
   }
  ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 304,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e3c15d6a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fa19f757",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fa19f757",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6cde92d8",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6cde92d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-738f2472",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-738f2472",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4baa2013",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4baa2013",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c70f399a",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c70f399a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fbc78908",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fbc78908",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3e2f464c",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3e2f464c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-36c5b523",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-36c5b523",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e8377f68",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e8377f68",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b8cf4be1",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b8cf4be1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-bac89120",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-bac89120",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-63e3d290",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-63e3d290",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ac925e63",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ac925e63",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6e8c5ab2",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6e8c5ab2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-47cf2cdb",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-47cf2cdb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6b6b1057",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6b6b1057",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-30b53c51",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-30b53c51",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cc877007",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cc877007",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7d48f48f",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7d48f48f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-24b65dbb",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-24b65dbb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-01272d76",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-01272d76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-245adcf2",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-245adcf2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-43d14c5f",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-43d14c5f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c3c4e23c",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c3c4e23c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-20406c43",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-20406c43",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fc25c986",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fc25c986",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5874c840",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5874c840",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8c15b85d",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8c15b85d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-543d8b1d",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-543d8b1d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b6a2ac61",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b6a2ac61",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3de23818",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3de23818",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cfe1be69",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cfe1be69",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d1235f3b",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d1235f3b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f3b7bef0",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f3b7bef0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-52fba118",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-52fba118",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-22afebd0",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-22afebd0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1feccc80",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1feccc80",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-20105bec",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-20105bec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d55e799c",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d55e799c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5bc22f3e",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5bc22f3e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5fad4f05",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5fad4f05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6d585ebf",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6d585ebf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-39e2f943",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-39e2f943",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0d8207e2",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0d8207e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2cf5dfa8",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2cf5dfa8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2ff0395c",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2ff0395c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-617fff67",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-617fff67",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f1746448",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f1746448",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4dc34761",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4dc34761",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-73ad151b",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-73ad151b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3b63c516",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3b63c516",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-9094b289",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-9094b289",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cda7ae20",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cda7ae20",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-aaa91b05",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-aaa91b05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e3f72795",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e3f72795",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c865e9a5",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c865e9a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a17333ad",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a17333ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f90cfc31",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f90cfc31",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2052fbec",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2052fbec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-04fe67bb",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-04fe67bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6836f944",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6836f944",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-40f53923",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-40f53923",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-32dc07a7",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-32dc07a7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cd4538a3",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cd4538a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-45640e5a",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-45640e5a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-26c7f7db",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-26c7f7db",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-63349547",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-63349547",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-65267448",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-65267448",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-933ce197",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-933ce197",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-09cbf9af",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-09cbf9af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a5d25bf0",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a5d25bf0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-88caa967",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-88caa967",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-24bd0b45",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-24bd0b45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-140125fe",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-140125fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-97acbece",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-97acbece",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-671af760",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-671af760",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-317952a5",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-317952a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-34982481",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-34982481",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-56036a5c",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-56036a5c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4baa80bc",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4baa80bc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cfbb0cd2",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cfbb0cd2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-db594541",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-db594541",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0e2313ef",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0e2313ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-22bd3aa8",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-22bd3aa8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-75b6d6ec",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-75b6d6ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-18d4c396",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-18d4c396",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8865c715",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8865c715",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fa3a3da5",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fa3a3da5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5fd6b1a1",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5fd6b1a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0aa92753",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0aa92753",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1f963479",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1f963479",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-874e5376",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-874e5376",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-da68b953",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-da68b953",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b23a56ad",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b23a56ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-9bfe893c",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-9bfe893c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e5c75d85",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e5c75d85",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-da1f281b",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-da1f281b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-98bc9df3",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-98bc9df3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-865a045d",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-865a045d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-49c8a970",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-49c8a970",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-18f0843c",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-18f0843c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-28468ef9",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-28468ef9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-da5d219c",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-da5d219c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-15c4406f",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-15c4406f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-50cbd6b0",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-50cbd6b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-bc799cff",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-bc799cff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a4289edb",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a4289edb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d90d9087",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d90d9087",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f7d83e5a",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f7d83e5a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1f0c63ec",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1f0c63ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cf30de90",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cf30de90",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ae274f5a",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ae274f5a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3faf1f0a",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3faf1f0a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-560a0a53",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-560a0a53",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7d2743b9",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7d2743b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2c15a5d1",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2c15a5d1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6d695351",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6d695351",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ac05cbab",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ac05cbab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-9951b23f",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-9951b23f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d668b18b",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d668b18b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8ac65ed2",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8ac65ed2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cc70cf97",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cc70cf97",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-77d8b9f0",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-77d8b9f0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7388313c",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7388313c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-99b297e4",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-99b297e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-67fcae33",
@@ -2671,7 +2801,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-67fcae33",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-929c0151",
@@ -2691,7 +2822,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-929c0151",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-944fed67",
@@ -2711,7 +2843,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-944fed67",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d7c85d09",
@@ -2731,7 +2864,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d7c85d09",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-297149c5",
@@ -2751,7 +2885,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-297149c5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-138af9fd",
@@ -2771,7 +2906,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-138af9fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cb6bb23b",
@@ -2791,7 +2927,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cb6bb23b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d74d820f",
@@ -2811,7 +2948,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d74d820f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c7d8da11",
@@ -2831,7 +2969,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c7d8da11",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-49af1158",
@@ -2851,7 +2990,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-49af1158",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-da8c896d",
@@ -2871,7 +3011,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-da8c896d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cc09d6b5",
@@ -2891,7 +3032,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cc09d6b5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e79e1cc2",
@@ -2911,7 +3053,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e79e1cc2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7b5fc199",
@@ -2931,7 +3074,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7b5fc199",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e0772e04",
@@ -2951,7 +3095,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e0772e04",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b8d33d34",
@@ -2971,7 +3116,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b8d33d34",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-04ec7bf5",
@@ -2991,7 +3137,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-04ec7bf5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4af9fb6e",
@@ -3011,7 +3158,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4af9fb6e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d0a25e7e",
@@ -3031,7 +3179,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d0a25e7e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d169d151",
@@ -3051,7 +3200,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d169d151",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2457eecd",
@@ -3071,7 +3221,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2457eecd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fde1f38e",
@@ -3091,7 +3242,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fde1f38e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b3a6a731",
@@ -3111,7 +3263,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b3a6a731",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6af4a485",
@@ -3131,7 +3284,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6af4a485",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-de4bf9b5",
@@ -3151,7 +3305,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-de4bf9b5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-65b5c4c3",
@@ -3171,7 +3326,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-65b5c4c3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-76d69584",
@@ -3191,7 +3347,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-76d69584",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-74369d27",
@@ -3211,7 +3368,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-74369d27",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4932f2ed",
@@ -3231,7 +3389,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4932f2ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-624fc352",
@@ -3251,7 +3410,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-624fc352",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-76802464",
@@ -3271,7 +3431,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-76802464",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-452d0ed6",
@@ -3291,7 +3452,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-452d0ed6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7b47531c",
@@ -3311,7 +3473,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7b47531c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ecedcc56",
@@ -3331,7 +3494,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ecedcc56",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2f0dccd1",
@@ -3351,7 +3515,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2f0dccd1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-84314e76",
@@ -3371,7 +3536,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-84314e76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cbe789a1",
@@ -3391,7 +3557,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cbe789a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-14248bd6",
@@ -3411,7 +3578,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-14248bd6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c9e4259c",
@@ -3431,7 +3599,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c9e4259c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-90b1317d",
@@ -3451,7 +3620,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-90b1317d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e8203ec9",
@@ -3471,7 +3641,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e8203ec9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4a35c331",
@@ -3491,7 +3662,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4a35c331",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-429be29d",
@@ -3511,7 +3683,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-429be29d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-689a62a0",
@@ -3531,7 +3704,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-689a62a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c73cd6f3",
@@ -3551,7 +3725,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c73cd6f3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-419c3a1b",
@@ -3571,7 +3746,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-419c3a1b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f1df63c7",
@@ -3591,7 +3767,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f1df63c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f30fef23",
@@ -3611,7 +3788,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f30fef23",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-631e163d",
@@ -3631,7 +3809,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-631e163d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2ebb7486",
@@ -3651,7 +3830,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2ebb7486",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f6eb10fa",
@@ -3671,7 +3851,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f6eb10fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-9c960747",
@@ -3691,7 +3872,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-9c960747",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c96d3393",
@@ -3711,7 +3893,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c96d3393",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-85545540",
@@ -3731,7 +3914,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-85545540",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7bed8495",
@@ -3751,7 +3935,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7bed8495",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-553c654d",
@@ -3771,7 +3956,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-553c654d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7a41eb11",
@@ -3791,7 +3977,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7a41eb11",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8ea85d3e",
@@ -3811,7 +3998,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8ea85d3e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-290b32a5",
@@ -3831,7 +4019,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-290b32a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-321c93cf",
@@ -3851,7 +4040,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-321c93cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ee659044",
@@ -3871,7 +4061,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ee659044",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3546f460",
@@ -3891,7 +4082,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3546f460",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-501e380d",
@@ -3911,7 +4103,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-501e380d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a81ae874",
@@ -3931,7 +4124,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a81ae874",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-bf40e27e",
@@ -3951,7 +4145,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-bf40e27e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-925d59f6",
@@ -3971,7 +4166,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-925d59f6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d18d9da7",
@@ -3991,7 +4187,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d18d9da7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5c0641f2",
@@ -4011,7 +4208,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5c0641f2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-bbb514cf",
@@ -4031,7 +4229,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-bbb514cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5ac1e717",
@@ -4051,7 +4250,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5ac1e717",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-86fbbc54",
@@ -4071,7 +4271,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-86fbbc54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5ea0cbd4",
@@ -4091,7 +4292,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5ea0cbd4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fb845111",
@@ -4111,7 +4313,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fb845111",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-35b480ea",
@@ -4131,7 +4334,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-35b480ea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-289fdaa9",
@@ -4151,7 +4355,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-289fdaa9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ccb1ef08",
@@ -4171,7 +4376,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ccb1ef08",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-502f9c54",
@@ -4191,7 +4397,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-502f9c54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7e2948fd",
@@ -4211,7 +4418,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7e2948fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-64bf07ce",
@@ -4231,7 +4439,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-64bf07ce",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5f2b35db",
@@ -4251,7 +4460,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5f2b35db",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-638eeb20",
@@ -4271,7 +4481,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-638eeb20",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-08e0c51c",
@@ -4291,7 +4502,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-08e0c51c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-39d69546",
@@ -4311,7 +4523,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-39d69546",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-18024725",
@@ -4331,7 +4544,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-18024725",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-bcdf031a",
@@ -4351,7 +4565,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-bcdf031a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0fa7b630",
@@ -4371,7 +4586,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0fa7b630",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6f2b78fe",
@@ -4391,7 +4607,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6f2b78fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b9abd75f",
@@ -4411,7 +4628,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b9abd75f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f04a8db0",
@@ -4431,7 +4649,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f04a8db0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f0911006",
@@ -4451,7 +4670,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f0911006",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-61e98049",
@@ -4471,7 +4691,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-61e98049",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2bb0b43a",
@@ -4491,7 +4712,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2bb0b43a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5440da69",
@@ -4511,7 +4733,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5440da69",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-54cb5325",
@@ -4531,7 +4754,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-54cb5325",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b93a8240",
@@ -4551,7 +4775,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b93a8240",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-58881b99",
@@ -4571,7 +4796,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-58881b99",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8d4029c2",
@@ -4591,7 +4817,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8d4029c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7b9289a4",
@@ -4611,7 +4838,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7b9289a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fcc2acb9",
@@ -4631,7 +4859,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fcc2acb9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cc699d80",
@@ -4651,7 +4880,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cc699d80",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-23e17df7",
@@ -4671,7 +4901,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-23e17df7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2d3424c4",
@@ -4691,7 +4922,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2d3424c4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e75848a1",
@@ -4711,7 +4943,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e75848a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-eeb5df5c",
@@ -4731,7 +4964,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-eeb5df5c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6e4da77b",
@@ -4751,7 +4985,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6e4da77b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2df1fde1",
@@ -4771,7 +5006,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2df1fde1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4fcc47d0",
@@ -4791,7 +5027,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4fcc47d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-352b5c76",
@@ -4811,7 +5048,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-352b5c76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a7012cd4",
@@ -4831,7 +5069,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a7012cd4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4157f8b6",
@@ -4851,7 +5090,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4157f8b6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-58caf71a",
@@ -4871,7 +5111,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-58caf71a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2a3f8b44",
@@ -4891,7 +5132,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2a3f8b44",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4cd73a36",
@@ -4911,7 +5153,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4cd73a36",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a921a2d5",
@@ -4931,7 +5174,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a921a2d5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8af27b16",
@@ -4951,7 +5195,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8af27b16",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d2e1cd4c",
@@ -4971,7 +5216,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d2e1cd4c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d38fa30e",
@@ -4991,7 +5237,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d38fa30e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b8fec096",
@@ -5011,7 +5258,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b8fec096",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7a27b86e",
@@ -5031,7 +5279,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7a27b86e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-c6bc43e2",
@@ -5051,7 +5300,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-c6bc43e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6c780b4d",
@@ -5071,7 +5321,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6c780b4d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2b2f2e27",
@@ -5091,7 +5342,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2b2f2e27",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ac5918cd",
@@ -5111,7 +5363,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ac5918cd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-88d2c975",
@@ -5131,7 +5384,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-88d2c975",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4a2d54ab",
@@ -5151,7 +5405,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4a2d54ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4456113b",
@@ -5171,7 +5426,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4456113b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3fb0b595",
@@ -5191,7 +5447,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3fb0b595",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-3d14aa64",
@@ -5211,7 +5468,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-3d14aa64",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6167ba00",
@@ -5231,7 +5489,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6167ba00",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-67f0402b",
@@ -5251,7 +5510,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-67f0402b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e0eb14eb",
@@ -5271,7 +5531,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e0eb14eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-7fc78b58",
@@ -5291,7 +5552,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-7fc78b58",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ee487e7f",
@@ -5311,7 +5573,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ee487e7f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-492ce040",
@@ -5331,7 +5594,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-492ce040",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0cab11a1",
@@ -5351,7 +5615,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0cab11a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1003eb8c",
@@ -5371,7 +5636,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1003eb8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-9e0c80d3",
@@ -5391,7 +5657,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-9e0c80d3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e4bbd115",
@@ -5411,7 +5678,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e4bbd115",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-62b73f47",
@@ -5431,7 +5699,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-62b73f47",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1a501d64",
@@ -5451,7 +5720,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1a501d64",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-219301c8",
@@ -5471,7 +5741,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-219301c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-24290619",
@@ -5491,7 +5762,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-24290619",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-02f2302e",
@@ -5511,7 +5783,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-02f2302e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-68955699",
@@ -5531,7 +5804,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-68955699",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-d4b1e8b1",
@@ -5551,7 +5825,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-d4b1e8b1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e8bedb59",
@@ -5571,7 +5846,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e8bedb59",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-585b7995",
@@ -5591,7 +5867,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-585b7995",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-91ebefdf",
@@ -5611,7 +5888,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-91ebefdf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1e4d9c7b",
@@ -5631,7 +5909,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1e4d9c7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-cf706014",
@@ -5651,7 +5930,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-cf706014",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a356f91f",
@@ -5671,7 +5951,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a356f91f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-ae1d033a",
@@ -5691,7 +5972,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-ae1d033a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-76925848",
@@ -5711,7 +5993,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-76925848",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5ace66fe",
@@ -5731,7 +6014,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5ace66fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-310a1572",
@@ -5751,7 +6035,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-310a1572",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-6ce403ab",
@@ -5771,7 +6056,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-6ce403ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b8640e3e5ffb.webp"
   },
   {
    "key": "game:meteorites-752f871b",
@@ -5791,7 +6077,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-752f871b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e5d6b0cb",
@@ -5811,7 +6098,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e5d6b0cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2d117885",
@@ -5831,7 +6119,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2d117885",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1c274d60",
@@ -5851,7 +6140,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1c274d60",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-05f66489",
@@ -5871,7 +6161,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-05f66489",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-8ceda68d",
@@ -5891,7 +6182,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-8ceda68d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-f8ac0499",
@@ -5911,7 +6203,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-f8ac0499",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-e75dac3f",
@@ -5931,7 +6224,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-e75dac3f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-552b2aea",
@@ -5951,7 +6245,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-552b2aea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-1c0c9323",
@@ -5971,7 +6266,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-1c0c9323",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b3e44712",
@@ -5991,7 +6287,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b3e44712",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0d82f661",
@@ -6011,7 +6308,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0d82f661",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-5bcc1afc",
@@ -6031,7 +6329,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-5bcc1afc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-a9dc3b7d",
@@ -6051,7 +6350,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-a9dc3b7d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-bffbca07",
@@ -6071,7 +6371,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-bffbca07",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-62952c49",
@@ -6091,7 +6392,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-62952c49",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-32bcaedb",
@@ -6111,7 +6413,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-32bcaedb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-b54db0ff",
@@ -6131,7 +6434,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-b54db0ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-2ef0caa2",
@@ -6151,7 +6455,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-2ef0caa2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-fc9516a8",
@@ -6171,7 +6476,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-fc9516a8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-4163866f",
@@ -6191,7 +6497,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-4163866f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:meteorites-0ffbf9d7",
@@ -6211,7 +6518,8 @@
    "pageUrl": "https://gta6help.com/map/meteorites/#game-meteorites-0ffbf9d7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

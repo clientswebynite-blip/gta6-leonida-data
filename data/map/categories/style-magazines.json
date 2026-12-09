@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 28,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-47d8f57b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-5fbeffa9",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-5fbeffa9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-f858122b",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-f858122b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-d439ec81",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-d439ec81",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-e51c43c8",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-e51c43c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-4836a8ce",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-4836a8ce",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-94de2612",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-94de2612",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-f7a2915f",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-f7a2915f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-e5572dd0",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-e5572dd0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-bc77fbac",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-bc77fbac",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-308cd762",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-308cd762",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-d2014a16",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-d2014a16",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-980a3081",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-980a3081",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-921dfd88",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-921dfd88",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-ea3fc24f",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-ea3fc24f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-853f9343",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-853f9343",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-54fe6920",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-54fe6920",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-5ccb49cb",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-5ccb49cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-8db1586f",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-8db1586f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-e060c00e",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-e060c00e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-9da2c0d4",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-9da2c0d4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-1a38f047",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-1a38f047",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-c59e70f4",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-c59e70f4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-c6574a24",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-c6574a24",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-c34a2087",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-c34a2087",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-7d0ad153",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-7d0ad153",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-dbd786b8",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-dbd786b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:style-magazines-55dfe132",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/style-magazines/#game-style-magazines-55dfe132",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 31,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-ef4549ba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-6fbc9ba4",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-6fbc9ba4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-b1cfa4a5",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-b1cfa4a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-48245729",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-48245729",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-e8305859",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-e8305859",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-e36e239b",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-e36e239b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-d66e7052",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-d66e7052",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-d4f70b03",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-d4f70b03",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-dafa02db",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-dafa02db",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-c1338555",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-c1338555",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-fa76911a",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-fa76911a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-4c78cb31",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-4c78cb31",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-acbf3c92",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-acbf3c92",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-ac509aac",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-ac509aac",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-67433ee0",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-67433ee0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-672945b2",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-672945b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-f8a1426b",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-f8a1426b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-3513bf9a",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-3513bf9a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-bea59016",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-bea59016",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-813e26dd",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-813e26dd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-5b4a7232",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-5b4a7232",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-df2b0c31",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-df2b0c31",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-3f9ab927",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-3f9ab927",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-71619ad6",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-71619ad6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-9fa9bb37",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-9fa9bb37",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-5e0769b3",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-5e0769b3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-22e98d4e",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-22e98d4e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-467ae822",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-467ae822",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-022c74ab",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-022c74ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-487b3994",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-487b3994",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:arcade-6276e209",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/arcade/#game-arcade-6276e209",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

@@ -6,6 +6,7 @@
  "lastChecked": "2026-12-07",
  "total": 10254,
  "categoryCount": 99,
+ "photoCount": 773,
  "perSource": [
   {
    "id": "gtavimap",
@@ -45,7 +46,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "perVerification": [
@@ -82,6 +83,7 @@
     "screenshot_derived": 17
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 11,
    "file": "map/categories/casual-street.json"
   },
   {
@@ -95,6 +97,7 @@
     "screenshot_derived": 11
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 5,
    "file": "map/categories/sportswear.json"
   },
   {
@@ -108,6 +111,7 @@
     "screenshot_derived": 10
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 5,
    "file": "map/categories/formal.json"
   },
   {
@@ -121,6 +125,7 @@
     "screenshot_derived": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 24,
    "file": "map/categories/souvenir-swimwear.json"
   },
   {
@@ -134,6 +139,7 @@
     "screenshot_derived": 5
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 4,
    "file": "map/categories/thrift.json"
   },
   {
@@ -147,6 +153,7 @@
     "screenshot_derived": 17
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 11,
    "file": "map/categories/footwear.json"
   },
   {
@@ -160,6 +167,7 @@
     "game_files": 304
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 1,
    "file": "map/categories/meteorites.json"
   },
   {
@@ -173,6 +181,7 @@
     "game_files": 123
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/cocaine-flamingos.json"
   },
   {
@@ -186,6 +195,7 @@
     "game_files": 304
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/scoop-containers.json"
   },
   {
@@ -199,6 +209,7 @@
     "game_files": 99
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/doubloons.json"
   },
   {
@@ -212,6 +223,7 @@
     "game_files": 112
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/ahol-street-art.json"
   },
   {
@@ -225,6 +237,7 @@
     "game_files": 5
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/murals.json"
   },
   {
@@ -238,6 +251,7 @@
     "game_files": 33
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 17,
    "file": "map/categories/underwater.json"
   },
   {
@@ -251,6 +265,7 @@
     "game_files": 108
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 91,
    "file": "map/categories/waink-scans.json"
   },
   {
@@ -264,6 +279,7 @@
     "game_files": 92
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/reading.json"
   },
   {
@@ -277,6 +293,7 @@
     "game_files": 28
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/style-magazines.json"
   },
   {
@@ -290,6 +307,7 @@
     "game_files": 17
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 2,
    "file": "map/categories/tattoo-magazines.json"
   },
   {
@@ -303,6 +321,7 @@
     "game_files": 12
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/luxury-watches.json"
   },
   {
@@ -316,6 +335,7 @@
     "game_files": 7
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/book-swaps.json"
   },
   {
@@ -329,6 +349,7 @@
     "game_files": 7
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/playlists.json"
   },
   {
@@ -342,6 +363,7 @@
     "game_files": 7
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 4,
    "file": "map/categories/kenton-treasures.json"
   },
   {
@@ -355,6 +377,7 @@
     "game_files": 11
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 6,
    "file": "map/categories/meditations.json"
   },
   {
@@ -368,6 +391,7 @@
     "game_files": 36
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 32,
    "file": "map/categories/cards-jack-of-hearts.json"
   },
   {
@@ -381,6 +405,7 @@
     "game_files": 36
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 24,
    "file": "map/categories/cards-nine1nine.json"
   },
   {
@@ -394,6 +419,7 @@
     "game_files": 18
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 16,
    "file": "map/categories/cards-delights.json"
   },
   {
@@ -407,6 +433,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 8,
    "file": "map/categories/cards-hooker.json"
   },
   {
@@ -420,6 +447,7 @@
     "game_files": 36
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 19,
    "file": "map/categories/cards-ratface.json"
   },
   {
@@ -433,6 +461,7 @@
     "game_files": 36
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 19,
    "file": "map/categories/cards-eduni.json"
   },
   {
@@ -446,6 +475,7 @@
     "game_files": 37
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 15,
    "file": "map/categories/cards-amhero.json"
   },
   {
@@ -459,6 +489,7 @@
     "game_files": 12
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 10,
    "file": "map/categories/cards-bywrestling.json"
   },
   {
@@ -472,6 +503,7 @@
     "game_files": 30
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 16,
    "file": "map/categories/cards-clubfutbol.json"
   },
   {
@@ -485,6 +517,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 18,
    "file": "map/categories/cards-flamingos.json"
   },
   {
@@ -498,6 +531,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 16,
    "file": "map/categories/cards-manatees.json"
   },
   {
@@ -511,6 +545,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 19,
    "file": "map/categories/cards-narcos.json"
   },
   {
@@ -524,6 +559,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 8,
    "file": "map/categories/cards-penetrators.json"
   },
   {
@@ -537,6 +573,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 16,
    "file": "map/categories/cards-swingers.json"
   },
   {
@@ -550,6 +587,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 14,
    "file": "map/categories/cards-wrath.json"
   },
   {
@@ -563,6 +601,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 19,
    "file": "map/categories/cards-corkers.json"
   },
   {
@@ -576,6 +615,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 21,
    "file": "map/categories/cards-panic.json"
   },
   {
@@ -589,6 +629,7 @@
     "game_files": 24
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 19,
    "file": "map/categories/cards-pounders.json"
   },
   {
@@ -602,6 +643,7 @@
     "game_files": 130
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 5,
    "file": "map/categories/stunt-jumps.json"
   },
   {
@@ -615,6 +657,7 @@
     "game_files": 202
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/under-the-bridge.json"
   },
   {
@@ -628,6 +671,7 @@
     "game_files": 40
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 2,
    "file": "map/categories/knife-flights.json"
   },
   {
@@ -641,6 +685,7 @@
     "game_files": 25
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 6,
    "file": "map/categories/base-jumps.json"
   },
   {
@@ -654,6 +699,7 @@
     "game_files": 41
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 16,
    "file": "map/categories/drone-races.json"
   },
   {
@@ -667,6 +713,7 @@
     "game_files": 32
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 3,
    "file": "map/categories/races.json"
   },
   {
@@ -680,6 +727,7 @@
     "game_files": 13
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 7,
    "file": "map/categories/race-challenges.json"
   },
   {
@@ -693,6 +741,7 @@
     "game_files": 501
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/random-events.json"
   },
   {
@@ -706,6 +755,7 @@
     "game_files": 100
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/basketball.json"
   },
   {
@@ -719,6 +769,7 @@
     "game_files": 36
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 7,
    "file": "map/categories/pool.json"
   },
   {
@@ -732,6 +783,7 @@
     "game_files": 31
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/arcade.json"
   },
   {
@@ -745,6 +797,7 @@
     "game_files": 34
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 4,
    "file": "map/categories/fishing.json"
   },
   {
@@ -758,6 +811,7 @@
     "game_files": 15
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 2,
    "file": "map/categories/shooting-ranges.json"
   },
   {
@@ -771,6 +825,7 @@
     "game_files": 10
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 6,
    "file": "map/categories/gyms.json"
   },
   {
@@ -784,6 +839,7 @@
     "game_files": 2
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/golf.json"
   },
   {
@@ -797,6 +853,7 @@
     "game_files": 3
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 1,
    "file": "map/categories/mini-golf.json"
   },
   {
@@ -811,6 +868,7 @@
     "game_files": 30
    },
    "lastChecked": "2026-12-07",
+   "photoCount": 0,
    "file": "map/categories/easter-eggs.json"
   },
   {
@@ -824,6 +882,7 @@
     "game_files": 342
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 14,
    "file": "map/categories/safes.json"
   },
   {
@@ -837,6 +896,7 @@
     "game_files": 128
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/towable-atms.json"
   },
   {
@@ -850,6 +910,7 @@
     "game_files": 21
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 11,
    "file": "map/categories/banks.json"
   },
   {
@@ -863,6 +924,7 @@
     "game_files": 20
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 18,
    "file": "map/categories/jewelry-stores.json"
   },
   {
@@ -876,6 +938,7 @@
     "game_files": 7
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 6,
    "file": "map/categories/payday-loans.json"
   },
   {
@@ -889,6 +952,7 @@
     "game_files": 27
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 5,
    "file": "map/categories/illegal-operations.json"
   },
   {
@@ -902,6 +966,7 @@
     "game_files": 13
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 5,
    "file": "map/categories/criminal-compounds.json"
   },
   {
@@ -915,6 +980,7 @@
     "game_files": 10
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 6,
    "file": "map/categories/contacts.json"
   },
   {
@@ -928,6 +994,7 @@
     "game_files": 21
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 18,
    "file": "map/categories/pawn-shops.json"
   },
   {
@@ -941,6 +1008,7 @@
     "game_files": 144
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 25,
    "file": "map/categories/bars-clubs.json"
   },
   {
@@ -954,6 +1022,7 @@
     "game_files": 103
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/cafes.json"
   },
   {
@@ -967,6 +1036,7 @@
     "game_files": 23
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/fast-food.json"
   },
   {
@@ -980,6 +1050,7 @@
     "game_files": 122
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/street-food.json"
   },
   {
@@ -993,6 +1064,7 @@
     "game_files": 78
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/convenience-stores.json"
   },
   {
@@ -1006,6 +1078,7 @@
     "game_files": 14
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/liquor-stores.json"
   },
   {
@@ -1019,6 +1092,7 @@
     "game_files": 18
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 15,
    "file": "map/categories/electronics.json"
   },
   {
@@ -1032,6 +1106,7 @@
     "game_files": 25
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 14,
    "file": "map/categories/gun-stores.json"
   },
   {
@@ -1045,6 +1120,7 @@
     "game_files": 18
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 12,
    "file": "map/categories/barbers.json"
   },
   {
@@ -1058,6 +1134,7 @@
     "game_files": 11
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 7,
    "file": "map/categories/tattoos.json"
   },
   {
@@ -1071,6 +1148,7 @@
     "game_files": 210
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/atms.json"
   },
   {
@@ -1084,6 +1162,7 @@
     "game_files": 57
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/gas-stations.json"
   },
   {
@@ -1097,6 +1176,7 @@
     "game_files": 126
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/ev-chargers.json"
   },
   {
@@ -1110,6 +1190,7 @@
     "game_files": 14
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 11,
    "file": "map/categories/mod-shops.json"
   },
   {
@@ -1123,6 +1204,7 @@
     "game_files": 19
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 19,
    "file": "map/categories/pay-n-spray.json"
   },
   {
@@ -1136,6 +1218,7 @@
     "game_files": 6
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 5,
    "file": "map/categories/car-washes.json"
   },
   {
@@ -1149,6 +1232,7 @@
     "game_files": 21
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 11,
    "file": "map/categories/garages.json"
   },
   {
@@ -1163,6 +1247,7 @@
     "game_files": 67
    },
    "lastChecked": "2026-12-07",
+   "photoCount": 4,
    "file": "map/categories/standout-vehicles.json"
   },
   {
@@ -1176,6 +1261,7 @@
     "game_files": 17
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 4,
    "file": "map/categories/contact-cars.json"
   },
   {
@@ -1189,6 +1275,7 @@
     "game_files": 25
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 7,
    "file": "map/categories/train-stations.json"
   },
   {
@@ -1202,6 +1289,7 @@
     "game_files": 2
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 1,
    "file": "map/categories/ferry-terminals.json"
   },
   {
@@ -1215,6 +1303,7 @@
     "game_files": 408
    },
    "lastChecked": "2026-11-30",
+   "photoCount": 0,
    "file": "map/categories/bus-stops.json"
   },
   {
@@ -1228,6 +1317,7 @@
     "description_derived": 7
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 0,
    "file": "map/categories/car-meets.json"
   },
   {
@@ -1241,6 +1331,7 @@
     "screenshot_derived": 3
    },
    "lastChecked": "2026-12-07",
+   "photoCount": 0,
    "file": "map/categories/unique-weapons.json"
   },
   {
@@ -1254,6 +1345,7 @@
     "screenshot_derived": 2
    },
    "lastChecked": "2026-12-07",
+   "photoCount": 0,
    "file": "map/categories/rare-animals.json"
   },
   {
@@ -1267,6 +1359,7 @@
     "external_dataset": 2013
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 0,
    "file": "map/categories/landmark-real.json"
   },
   {
@@ -1280,6 +1373,7 @@
     "external_dataset": 776
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 0,
    "file": "map/categories/landmark-named.json"
   },
   {
@@ -1293,6 +1387,7 @@
     "external_dataset": 11
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 4,
    "file": "map/categories/airports.json"
   },
   {
@@ -1306,6 +1401,7 @@
     "external_dataset": 10
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 1,
    "file": "map/categories/marinas.json"
   },
   {
@@ -1319,6 +1415,7 @@
     "external_dataset": 9
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 0,
    "file": "map/categories/public-services.json"
   },
   {
@@ -1332,6 +1429,7 @@
     "external_dataset": 5
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 1,
    "file": "map/categories/safehouses.json"
   },
   {
@@ -1345,6 +1443,7 @@
     "external_dataset": 13
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 0,
    "file": "map/categories/sights.json"
   },
   {
@@ -1358,6 +1457,7 @@
     "external_dataset": 2207
    },
    "lastChecked": "2026-12-01",
+   "photoCount": 0,
    "file": "map/categories/landmark-unnamed.json"
   }
  ]

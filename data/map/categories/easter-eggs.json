@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 31,
@@ -135,6 +135,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -161,7 +165,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-8beff17b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-77983c57",
@@ -181,7 +186,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-77983c57",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-386b93c2",
@@ -201,7 +207,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-386b93c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-8f65627c",
@@ -221,7 +228,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-8f65627c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-18e5d2cb",
@@ -241,7 +249,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-18e5d2cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-7625c44e",
@@ -261,7 +270,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-7625c44e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-c20dd7ed",
@@ -281,7 +291,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-c20dd7ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-f0ba7263",
@@ -301,7 +312,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-f0ba7263",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-81499360",
@@ -321,7 +333,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-81499360",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-ed487161",
@@ -341,7 +354,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-ed487161",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-8744715d",
@@ -361,7 +375,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-8744715d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-c0d9c677",
@@ -381,7 +396,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-c0d9c677",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-dc3f6f73",
@@ -401,7 +417,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-dc3f6f73",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-a4d76ae3",
@@ -421,7 +438,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-a4d76ae3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-96df8b0d",
@@ -441,7 +459,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-96df8b0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-66f0de98",
@@ -461,7 +480,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-66f0de98",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-744f55d4",
@@ -481,7 +501,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-744f55d4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "gta6help:ghost-ship-boat",
@@ -501,7 +522,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#gta6help-ghost-ship-boat",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-07"
+   "lastChecked": "2026-12-07",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-6b48bbb5",
@@ -521,7 +543,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-6b48bbb5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-9382bdcb",
@@ -541,7 +564,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-9382bdcb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-77798138",
@@ -561,7 +585,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-77798138",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-81b8a7c0",
@@ -581,7 +606,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-81b8a7c0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-231d61bb",
@@ -601,7 +627,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-231d61bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-3ff1e39e",
@@ -621,7 +648,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-3ff1e39e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-96258947",
@@ -641,7 +669,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-96258947",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-0c7fd4fe",
@@ -661,7 +690,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-0c7fd4fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-9c5da29c",
@@ -681,7 +711,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-9c5da29c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-d1c90069",
@@ -701,7 +732,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-d1c90069",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-47419b11",
@@ -721,7 +753,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-47419b11",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-a341c0fa",
@@ -741,7 +774,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-a341c0fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:easter-eggs-5eab418c",
@@ -761,7 +795,8 @@
    "pageUrl": "https://gta6help.com/map/easter-eggs/#game-easter-eggs-5eab418c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

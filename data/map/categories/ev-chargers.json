@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 126,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-909dac4d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ec5afed3",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ec5afed3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-779f353e",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-779f353e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-a680cdf1",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-a680cdf1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ab976964",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ab976964",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-87c7ea41",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-87c7ea41",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-955bed8d",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-955bed8d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d261f2b8",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d261f2b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-86c51d2c",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-86c51d2c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d1f110ed",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d1f110ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-1108ad13",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-1108ad13",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-5492b4ab",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-5492b4ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-8d1374ca",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-8d1374ca",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-87ec66ba",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-87ec66ba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-3064dc7b",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-3064dc7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-16d68dc9",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-16d68dc9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-777cfdff",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-777cfdff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-191facd9",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-191facd9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-0ae846fc",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-0ae846fc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d2d5d543",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d2d5d543",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-f68c6f4b",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-f68c6f4b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-af0c2b71",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-af0c2b71",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-50a8bba4",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-50a8bba4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-65efcc80",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-65efcc80",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-32245474",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-32245474",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-a4144fe6",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-a4144fe6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-10366604",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-10366604",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-e1a86550",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-e1a86550",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ba09aed3",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ba09aed3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-e07b4d7c",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-e07b4d7c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-9a6f2c47",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-9a6f2c47",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-fa3eeab5",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-fa3eeab5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-b6cf493f",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-b6cf493f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-67b16ef5",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-67b16ef5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-36fa1407",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-36fa1407",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-b5777bf8",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-b5777bf8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-c8236fd6",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-c8236fd6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-42432840",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-42432840",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-f4fe8892",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-f4fe8892",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-caf9d9f3",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-caf9d9f3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-2de56a4f",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-2de56a4f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ea742dc8",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ea742dc8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-376f857e",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-376f857e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-a6bab425",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-a6bab425",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-bd6fa2ae",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-bd6fa2ae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-606ea428",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-606ea428",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-62170843",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-62170843",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-618dc9a8",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-618dc9a8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-34e0e154",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-34e0e154",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ecd99e94",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ecd99e94",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-820d4ee8",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-820d4ee8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-653c0e82",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-653c0e82",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-4f40f91b",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-4f40f91b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-1d2943e2",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-1d2943e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-e41608ee",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-e41608ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-07beb563",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-07beb563",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-6d112a25",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-6d112a25",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ab926f7f",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ab926f7f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-4c5f19d9",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-4c5f19d9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-f3a9720d",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-f3a9720d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-3f2adb0e",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-3f2adb0e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-19a870dc",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-19a870dc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-bd783da3",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-bd783da3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-3b174ec9",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-3b174ec9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ce872ce6",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ce872ce6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ce93f3c6",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ce93f3c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-9a7f8c39",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-9a7f8c39",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-f5a678a7",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-f5a678a7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-7b910f6b",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-7b910f6b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-03c5ad22",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-03c5ad22",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-197d1942",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-197d1942",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-6096c08c",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-6096c08c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-8dcea3cf",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-8dcea3cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-147ed3e4",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-147ed3e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-17183230",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-17183230",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-485fca86",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-485fca86",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-390cf92a",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-390cf92a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-4af541da",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-4af541da",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-6c83ea8f",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-6c83ea8f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-567224c5",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-567224c5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d810706c",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d810706c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-66de6d40",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-66de6d40",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-88744308",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-88744308",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-54d446e8",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-54d446e8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-71b683a3",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-71b683a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-1af7d968",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-1af7d968",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d0764eb1",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d0764eb1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-cb2c840c",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-cb2c840c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-af12e98a",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-af12e98a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-9a37d98c",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-9a37d98c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-5908720e",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-5908720e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-ef3f5d8c",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-ef3f5d8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-884ec484",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-884ec484",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-9a103134",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-9a103134",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-836472c7",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-836472c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-1e710763",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-1e710763",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-bbd987a3",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-bbd987a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-a7498d1f",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-a7498d1f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-c6e89f8a",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-c6e89f8a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-96fab6b5",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-96fab6b5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-366ac5a3",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-366ac5a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-184c200c",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-184c200c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-8c5fd26c",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-8c5fd26c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-4e4e0dc6",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-4e4e0dc6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d17cf67b",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d17cf67b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-258bcfe7",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-258bcfe7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-59054c0f",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-59054c0f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-cdf949a0",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-cdf949a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-3ed2be46",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-3ed2be46",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-a709f55c",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-a709f55c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-58ee6551",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-58ee6551",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-937b628b",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-937b628b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-dd32f892",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-dd32f892",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-2dedae62",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-2dedae62",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-32c9777f",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-32c9777f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-fbf15049",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-fbf15049",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-56b7667f",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-56b7667f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-eee05168",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-eee05168",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-d79ac63b",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-d79ac63b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-8a9b235d",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-8a9b235d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-94f9521f",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-94f9521f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-5f861795",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-5f861795",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-53a49a8d",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-53a49a8d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-cc966330",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-cc966330",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-172937fa",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-172937fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ev-chargers-1bc2ca29",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/ev-chargers/#game-ev-chargers-1bc2ca29",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

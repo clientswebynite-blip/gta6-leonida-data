@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 19,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-dc7e348f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e74aa37328b3.webp"
   },
   {
    "key": "game:pay-n-spray-10a8028a",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-10a8028a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/18d4d83ac8e4.webp"
   },
   {
    "key": "game:pay-n-spray-670bd32d",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-670bd32d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2d366c9d9d51.webp"
   },
   {
    "key": "game:pay-n-spray-fc50048c",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-fc50048c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/89a46e22d2e9.webp"
   },
   {
    "key": "game:pay-n-spray-a56d15e1",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-a56d15e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7dd65bc99ddd.webp"
   },
   {
    "key": "game:pay-n-spray-44f4b115",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-44f4b115",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/92480314548e.webp"
   },
   {
    "key": "game:pay-n-spray-db070e66",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-db070e66",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d8c60cc08cef.webp"
   },
   {
    "key": "game:pay-n-spray-c9b35ac9",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-c9b35ac9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/65e31b154378.webp"
   },
   {
    "key": "game:pay-n-spray-a370acb4",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-a370acb4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/ef5132d24e7a.webp"
   },
   {
    "key": "game:pay-n-spray-f1629f2d",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-f1629f2d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/25c2218f5042.webp"
   },
   {
    "key": "game:pay-n-spray-9aab81ea",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-9aab81ea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0c68ba4dc95a.webp"
   },
   {
    "key": "game:pay-n-spray-0bbe3cf3",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-0bbe3cf3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/be6356f60b18.webp"
   },
   {
    "key": "game:pay-n-spray-55e55c34",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-55e55c34",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8b2a68d304cc.webp"
   },
   {
    "key": "game:pay-n-spray-e1d3cd7b",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-e1d3cd7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/932df4a3e701.webp"
   },
   {
    "key": "game:pay-n-spray-2acf2764",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-2acf2764",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b27938d57f41.webp"
   },
   {
    "key": "game:pay-n-spray-c4f7ba64",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-c4f7ba64",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c929c4b596b6.webp"
   },
   {
    "key": "game:pay-n-spray-2796d868",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-2796d868",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3cfc016f2528.webp"
   },
   {
    "key": "game:pay-n-spray-7b19e437",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-7b19e437",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d0ac175cd707.webp"
   },
   {
    "key": "game:pay-n-spray-0346ef54",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/pay-n-spray/#game-pay-n-spray-0346ef54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/333df8773910.webp"
   }
  ]
 }

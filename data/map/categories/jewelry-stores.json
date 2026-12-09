@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 20,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-c3b1e417",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/5b4f046ade86.webp"
   },
   {
    "key": "game:jewelry-stores-75cfc377",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-75cfc377",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7fd064c390d1.webp"
   },
   {
    "key": "game:jewelry-stores-295a8f3f",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-295a8f3f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e855ca15a065.webp"
   },
   {
    "key": "game:jewelry-stores-422c10e6",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-422c10e6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/21e3767a2a3b.webp"
   },
   {
    "key": "game:jewelry-stores-9bfbd293",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-9bfbd293",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0bfd11718164.webp"
   },
   {
    "key": "game:jewelry-stores-ffd12c07",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-ffd12c07",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a4a6ca3a9dac.webp"
   },
   {
    "key": "game:jewelry-stores-fa9e6d05",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-fa9e6d05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cbc15022a4c4.webp"
   },
   {
    "key": "game:jewelry-stores-5405b87c",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-5405b87c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8c02e0737a52.webp"
   },
   {
    "key": "game:jewelry-stores-03c37244",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-03c37244",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0841db13ead3.webp"
   },
   {
    "key": "game:jewelry-stores-b0b10bbd",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-b0b10bbd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/456c7491676a.webp"
   },
   {
    "key": "game:jewelry-stores-01a0bda7",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-01a0bda7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1c891cf5f975.webp"
   },
   {
    "key": "game:jewelry-stores-3e361c11",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-3e361c11",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e43d02959b38.webp"
   },
   {
    "key": "game:jewelry-stores-ba7df3a5",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-ba7df3a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1113f341911e.webp"
   },
   {
    "key": "game:jewelry-stores-58e709bb",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-58e709bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d6ea79d7d8bc.webp"
   },
   {
    "key": "game:jewelry-stores-51490a36",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-51490a36",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2bd548ea8ccb.webp"
   },
   {
    "key": "game:jewelry-stores-5d5caa84",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-5d5caa84",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:jewelry-stores-ee9e5c2b",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-ee9e5c2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:jewelry-stores-914c9b1e",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-914c9b1e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c8202c40f232.webp"
   },
   {
    "key": "game:jewelry-stores-39185b4d",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-39185b4d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d5eb4c273501.webp"
   },
   {
    "key": "game:jewelry-stores-622c5269",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/jewelry-stores/#game-jewelry-stores-622c5269",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f33d4154518e.webp"
   }
  ]
 }

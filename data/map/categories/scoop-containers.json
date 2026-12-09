@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 304,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d5b5a5a8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a194f7de",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a194f7de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-83e539b4",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-83e539b4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3adb5f2a",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3adb5f2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-044651f7",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-044651f7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-57d52d29",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-57d52d29",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7ec0d796",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7ec0d796",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d26c3ef6",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d26c3ef6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0f286452",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0f286452",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-eb881d44",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-eb881d44",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-19989f59",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-19989f59",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-41116697",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-41116697",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-83a5957d",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-83a5957d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b77667de",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b77667de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-08e75e69",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-08e75e69",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7ef0fa14",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7ef0fa14",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-2e5faffe",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-2e5faffe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f3f333f8",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f3f333f8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3ed734aa",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3ed734aa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ca8656e3",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ca8656e3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-eb57f30b",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-eb57f30b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bed16d6f",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bed16d6f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-af7d6c23",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-af7d6c23",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-6fe80c99",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-6fe80c99",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-cbc4f5bd",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-cbc4f5bd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c6c161c8",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c6c161c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7fc4a5ab",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7fc4a5ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-dd251135",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-dd251135",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-95d0c654",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-95d0c654",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-49392aa0",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-49392aa0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-58f60ead",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-58f60ead",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-050c7d75",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-050c7d75",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-60db4bf4",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-60db4bf4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7604527f",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7604527f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-2eb53c32",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-2eb53c32",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8f6ee63e",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8f6ee63e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ede896cb",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ede896cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-044fd8e4",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-044fd8e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-32f3c52a",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-32f3c52a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4578c495",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4578c495",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-68f5c2fc",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-68f5c2fc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-042d7ad2",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-042d7ad2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c1b985d6",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c1b985d6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c3a25a29",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c3a25a29",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-61ae60d8",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-61ae60d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-db049946",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-db049946",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-12804270",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-12804270",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-934bff74",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-934bff74",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ece2a2bb",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ece2a2bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9c4de014",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9c4de014",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f2b44859",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f2b44859",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b6edbdda",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b6edbdda",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-618ef2c2",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-618ef2c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-afece3ee",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-afece3ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ee0d6a11",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ee0d6a11",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-37f11d87",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-37f11d87",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-367350e4",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-367350e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0189839b",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0189839b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7ef7ad9f",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7ef7ad9f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3b09c133",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3b09c133",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e83ce9bc",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e83ce9bc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-885ffba8",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-885ffba8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-29a9fa46",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-29a9fa46",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-efafec8c",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-efafec8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-cb5cb13f",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-cb5cb13f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bd56aacd",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bd56aacd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f26f03e1",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f26f03e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3922c8a7",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3922c8a7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bb66a9f9",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bb66a9f9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-45fc905a",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-45fc905a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-761f6752",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-761f6752",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-79aec615",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-79aec615",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5faa4bdb",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5faa4bdb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-606c17ae",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-606c17ae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-2a0c0208",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-2a0c0208",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4688ac28",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4688ac28",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-6ff497b2",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-6ff497b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3d756211",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3d756211",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-77c8681e",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-77c8681e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-619a9700",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-619a9700",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e030ab65",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e030ab65",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bc59671b",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bc59671b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9bcf4e8a",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9bcf4e8a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-11ea6e2d",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-11ea6e2d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7f8e5db3",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7f8e5db3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0a6f9a5e",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0a6f9a5e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-385f181c",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-385f181c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7b0656aa",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7b0656aa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d1ec6235",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d1ec6235",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8ca962f8",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8ca962f8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c1c95ff7",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c1c95ff7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-686da91a",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-686da91a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-932b6210",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-932b6210",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5bd599bf",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5bd599bf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b5d6f66e",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b5d6f66e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-6cc9c9ad",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-6cc9c9ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-39d3dd9d",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-39d3dd9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a8a99e1e",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a8a99e1e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ba4cb4da",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ba4cb4da",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f36f57ba",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f36f57ba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-13910621",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-13910621",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8b769eb4",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8b769eb4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3257b371",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3257b371",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4de3534c",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4de3534c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-01ca578f",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-01ca578f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9790c5d4",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9790c5d4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f0a65d74",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f0a65d74",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-fd0cfd82",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-fd0cfd82",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d413e097",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d413e097",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f6a96243",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f6a96243",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8c8a81f1",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8c8a81f1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d04b5829",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d04b5829",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e9354704",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e9354704",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9659e23e",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9659e23e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d662049b",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d662049b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5893e1d8",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5893e1d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1e11d350",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1e11d350",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-dc4a61b9",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-dc4a61b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a474d156",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a474d156",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b515e78f",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b515e78f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e892ae4a",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e892ae4a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4b6dcc36",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4b6dcc36",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-66194149",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-66194149",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f244bfa1",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f244bfa1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c02b98be",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c02b98be",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-61b6fa6a",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-61b6fa6a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1ab6e405",
@@ -2671,7 +2801,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1ab6e405",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7b01ecc7",
@@ -2691,7 +2822,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7b01ecc7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-920c3372",
@@ -2711,7 +2843,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-920c3372",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f3fe52c7",
@@ -2731,7 +2864,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f3fe52c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-59e5c847",
@@ -2751,7 +2885,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-59e5c847",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b7c4849a",
@@ -2771,7 +2906,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b7c4849a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8c9b474e",
@@ -2791,7 +2927,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8c9b474e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c8abe3cc",
@@ -2811,7 +2948,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c8abe3cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d519cae8",
@@ -2831,7 +2969,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d519cae8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-511f1626",
@@ -2851,7 +2990,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-511f1626",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8163ed71",
@@ -2871,7 +3011,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8163ed71",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4ec98e63",
@@ -2891,7 +3032,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4ec98e63",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e70da613",
@@ -2911,7 +3053,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e70da613",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-2819d909",
@@ -2931,7 +3074,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-2819d909",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9c842c6c",
@@ -2951,7 +3095,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9c842c6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-23495db8",
@@ -2971,7 +3116,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-23495db8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-493f1bfe",
@@ -2991,7 +3137,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-493f1bfe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f24bc26f",
@@ -3011,7 +3158,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f24bc26f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f26d7fe8",
@@ -3031,7 +3179,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f26d7fe8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1502b643",
@@ -3051,7 +3200,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1502b643",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d846e1a0",
@@ -3071,7 +3221,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d846e1a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f4e67b35",
@@ -3091,7 +3242,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f4e67b35",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-49a522ae",
@@ -3111,7 +3263,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-49a522ae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-edce87a7",
@@ -3131,7 +3284,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-edce87a7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4a2eb74e",
@@ -3151,7 +3305,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4a2eb74e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-488ae87d",
@@ -3171,7 +3326,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-488ae87d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-fbde75d4",
@@ -3191,7 +3347,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-fbde75d4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-40c482de",
@@ -3211,7 +3368,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-40c482de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-77dde0de",
@@ -3231,7 +3389,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-77dde0de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1c1392e4",
@@ -3251,7 +3410,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1c1392e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0a6d96b3",
@@ -3271,7 +3431,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0a6d96b3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-092fcae7",
@@ -3291,7 +3452,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-092fcae7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-278836e7",
@@ -3311,7 +3473,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-278836e7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3891d9a1",
@@ -3331,7 +3494,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3891d9a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-22dc2419",
@@ -3351,7 +3515,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-22dc2419",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ca07ab25",
@@ -3371,7 +3536,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ca07ab25",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-98d64909",
@@ -3391,7 +3557,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-98d64909",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8b856732",
@@ -3411,7 +3578,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8b856732",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-54f2e382",
@@ -3431,7 +3599,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-54f2e382",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-fc9ee490",
@@ -3451,7 +3620,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-fc9ee490",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bac63f83",
@@ -3471,7 +3641,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bac63f83",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-f80af5c4",
@@ -3491,7 +3662,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-f80af5c4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-19cf84df",
@@ -3511,7 +3683,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-19cf84df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e645c6b7",
@@ -3531,7 +3704,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e645c6b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1fcac006",
@@ -3551,7 +3725,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1fcac006",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ad297166",
@@ -3571,7 +3746,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ad297166",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-343e0b81",
@@ -3591,7 +3767,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-343e0b81",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-2578d214",
@@ -3611,7 +3788,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-2578d214",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-eb4d0971",
@@ -3631,7 +3809,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-eb4d0971",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-954bd55c",
@@ -3651,7 +3830,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-954bd55c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-6930f879",
@@ -3671,7 +3851,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-6930f879",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-30c4f0f6",
@@ -3691,7 +3872,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-30c4f0f6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e90931de",
@@ -3711,7 +3893,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e90931de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-beb94718",
@@ -3731,7 +3914,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-beb94718",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-487c8f91",
@@ -3751,7 +3935,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-487c8f91",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-584ea3ca",
@@ -3771,7 +3956,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-584ea3ca",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-91377f78",
@@ -3791,7 +3977,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-91377f78",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e7158bf8",
@@ -3811,7 +3998,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e7158bf8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ca6336ec",
@@ -3831,7 +4019,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ca6336ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7d690d8c",
@@ -3851,7 +4040,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7d690d8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8d95e03e",
@@ -3871,7 +4061,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8d95e03e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d72d9522",
@@ -3891,7 +4082,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d72d9522",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-68b95de6",
@@ -3911,7 +4103,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-68b95de6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-06f918a6",
@@ -3931,7 +4124,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-06f918a6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b6cb80d3",
@@ -3951,7 +4145,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b6cb80d3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8e488dde",
@@ -3971,7 +4166,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8e488dde",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5485a05a",
@@ -3991,7 +4187,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5485a05a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c6e6dcbb",
@@ -4011,7 +4208,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c6e6dcbb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-2afdc39d",
@@ -4031,7 +4229,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-2afdc39d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1c14656a",
@@ -4051,7 +4250,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1c14656a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ad3bb13b",
@@ -4071,7 +4271,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ad3bb13b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-e17a46e7",
@@ -4091,7 +4292,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-e17a46e7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3114894b",
@@ -4111,7 +4313,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3114894b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-81c59332",
@@ -4131,7 +4334,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-81c59332",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-23b2444c",
@@ -4151,7 +4355,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-23b2444c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-689708b1",
@@ -4171,7 +4376,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-689708b1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-47796cd7",
@@ -4191,7 +4397,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-47796cd7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-db7ced79",
@@ -4211,7 +4418,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-db7ced79",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-22d78e43",
@@ -4231,7 +4439,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-22d78e43",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1ffd3a52",
@@ -4251,7 +4460,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1ffd3a52",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9ce54acd",
@@ -4271,7 +4481,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9ce54acd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9ebc3e4a",
@@ -4291,7 +4502,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9ebc3e4a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-024b5df5",
@@ -4311,7 +4523,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-024b5df5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-65c8d078",
@@ -4331,7 +4544,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-65c8d078",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3f0382b2",
@@ -4351,7 +4565,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3f0382b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-089c8339",
@@ -4371,7 +4586,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-089c8339",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c4c913e1",
@@ -4391,7 +4607,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c4c913e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a568335b",
@@ -4411,7 +4628,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a568335b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0814bd5e",
@@ -4431,7 +4649,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0814bd5e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-83df1649",
@@ -4451,7 +4670,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-83df1649",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-73ba3ed8",
@@ -4471,7 +4691,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-73ba3ed8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-73c8f4d2",
@@ -4491,7 +4712,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-73c8f4d2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5c3231b0",
@@ -4511,7 +4733,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5c3231b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-53438188",
@@ -4531,7 +4754,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-53438188",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-34d1ff01",
@@ -4551,7 +4775,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-34d1ff01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a43a084b",
@@ -4571,7 +4796,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a43a084b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-913538c7",
@@ -4591,7 +4817,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-913538c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-27606227",
@@ -4611,7 +4838,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-27606227",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bd96bf39",
@@ -4631,7 +4859,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bd96bf39",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-fd719b29",
@@ -4651,7 +4880,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-fd719b29",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-599685fe",
@@ -4671,7 +4901,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-599685fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8bcc5c68",
@@ -4691,7 +4922,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8bcc5c68",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b4400c01",
@@ -4711,7 +4943,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b4400c01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d4b659b0",
@@ -4731,7 +4964,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d4b659b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-29394d6c",
@@ -4751,7 +4985,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-29394d6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5762d625",
@@ -4771,7 +5006,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5762d625",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-565f355a",
@@ -4791,7 +5027,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-565f355a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-33e7b6fd",
@@ -4811,7 +5048,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-33e7b6fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-fcc118a2",
@@ -4831,7 +5069,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-fcc118a2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3874504c",
@@ -4851,7 +5090,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3874504c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b705d861",
@@ -4871,7 +5111,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b705d861",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-153a85d9",
@@ -4891,7 +5132,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-153a85d9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-18e48cb4",
@@ -4911,7 +5153,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-18e48cb4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a5540539",
@@ -4931,7 +5174,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a5540539",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1f2d76ad",
@@ -4951,7 +5195,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1f2d76ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-34d78a07",
@@ -4971,7 +5216,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-34d78a07",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8a8b3326",
@@ -4991,7 +5237,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8a8b3326",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-20f9aba6",
@@ -5011,7 +5258,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-20f9aba6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d0a8f656",
@@ -5031,7 +5279,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d0a8f656",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-10b8bc8c",
@@ -5051,7 +5300,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-10b8bc8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0baa2877",
@@ -5071,7 +5321,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0baa2877",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b6603b9d",
@@ -5091,7 +5342,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b6603b9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a6b53022",
@@ -5111,7 +5363,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a6b53022",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5094c22e",
@@ -5131,7 +5384,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5094c22e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c021939d",
@@ -5151,7 +5405,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c021939d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3f93f23a",
@@ -5171,7 +5426,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3f93f23a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-70720918",
@@ -5191,7 +5447,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-70720918",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a930d0b9",
@@ -5211,7 +5468,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a930d0b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-81dade8f",
@@ -5231,7 +5489,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-81dade8f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c3131f68",
@@ -5251,7 +5510,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c3131f68",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d3a9a1e6",
@@ -5271,7 +5531,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d3a9a1e6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-45eb2e4d",
@@ -5291,7 +5552,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-45eb2e4d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-9aa8b835",
@@ -5311,7 +5573,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-9aa8b835",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-67e6c66f",
@@ -5331,7 +5594,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-67e6c66f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-6b144c0a",
@@ -5351,7 +5615,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-6b144c0a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-cf07a250",
@@ -5371,7 +5636,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-cf07a250",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-408aa9f6",
@@ -5391,7 +5657,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-408aa9f6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-d53549b9",
@@ -5411,7 +5678,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-d53549b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-8a64cd89",
@@ -5431,7 +5699,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-8a64cd89",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-91912ada",
@@ -5451,7 +5720,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-91912ada",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-c953c583",
@@ -5471,7 +5741,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-c953c583",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7388baf4",
@@ -5491,7 +5762,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7388baf4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-a5695755",
@@ -5511,7 +5783,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-a5695755",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3f6060a3",
@@ -5531,7 +5804,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3f6060a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b6050f7c",
@@ -5551,7 +5825,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b6050f7c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-65dd7389",
@@ -5571,7 +5846,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-65dd7389",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-eded700f",
@@ -5591,7 +5867,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-eded700f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3b122032",
@@ -5611,7 +5888,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3b122032",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-42e5aea5",
@@ -5631,7 +5909,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-42e5aea5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-867e0aa0",
@@ -5651,7 +5930,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-867e0aa0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3064c678",
@@ -5671,7 +5951,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3064c678",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7376146b",
@@ -5691,7 +5972,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7376146b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-01944bb5",
@@ -5711,7 +5993,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-01944bb5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-5157b30f",
@@ -5731,7 +6014,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-5157b30f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-1fca9c3f",
@@ -5751,7 +6035,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-1fca9c3f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ddf424f9",
@@ -5771,7 +6056,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ddf424f9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-979a1b32",
@@ -5791,7 +6077,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-979a1b32",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-adcea9f7",
@@ -5811,7 +6098,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-adcea9f7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-99c0d9a2",
@@ -5831,7 +6119,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-99c0d9a2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-603e75ca",
@@ -5851,7 +6140,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-603e75ca",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bd165e6b",
@@ -5871,7 +6161,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bd165e6b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-dafa2c33",
@@ -5891,7 +6182,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-dafa2c33",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-b2bcb29d",
@@ -5911,7 +6203,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-b2bcb29d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-942abd2a",
@@ -5931,7 +6224,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-942abd2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-83ab7b73",
@@ -5951,7 +6245,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-83ab7b73",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-6a351f24",
@@ -5971,7 +6266,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-6a351f24",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-be8b8715",
@@ -5991,7 +6287,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-be8b8715",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-3ca12739",
@@ -6011,7 +6308,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-3ca12739",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-ef1d56e2",
@@ -6031,7 +6329,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-ef1d56e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-fe645a45",
@@ -6051,7 +6350,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-fe645a45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-59894212",
@@ -6071,7 +6371,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-59894212",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-31da771f",
@@ -6091,7 +6392,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-31da771f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-bd3df703",
@@ -6111,7 +6413,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-bd3df703",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-4c3def05",
@@ -6131,7 +6434,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-4c3def05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-0c145ff6",
@@ -6151,7 +6455,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-0c145ff6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-94e89e8c",
@@ -6171,7 +6476,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-94e89e8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-7f161191",
@@ -6191,7 +6497,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-7f161191",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:scoop-containers-96a32a63",
@@ -6211,7 +6518,8 @@
    "pageUrl": "https://gta6help.com/map/scoop-containers/#game-scoop-containers-96a32a63",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

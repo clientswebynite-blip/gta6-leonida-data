@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 11,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1391",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L354",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l354",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L1542",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1542",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L1565",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1565",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L1560",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1560",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L1568",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1568",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L1562",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1562",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": "https://gta6help.com/images/map/places/9ec5dbdcb94b.webp"
   },
   {
    "key": "gtadb:L1554",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1554",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": "https://gta6help.com/images/map/places/f6d4876ed65f.webp"
   },
   {
    "key": "gtadb:L1566",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1566",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": "https://gta6help.com/images/map/places/fbacd89425fd.webp"
   },
   {
    "key": "gtadb:L345",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l345",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "gtadb:L1561",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/airports/#gtadb-l1561",
    "source": "gtadb",
    "verification": "external_dataset",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": "https://gta6help.com/images/map/places/025a0d35e8a2.webp"
   }
  ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 99,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-b41eb1d6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-acc146a0",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-acc146a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ba53c67f",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ba53c67f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-82669fde",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-82669fde",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-049e0891",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-049e0891",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-85fe4df8",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-85fe4df8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-fc2b6746",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-fc2b6746",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-b8de026e",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-b8de026e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-5630c99c",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-5630c99c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-9e46e400",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-9e46e400",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-c4696e95",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-c4696e95",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-51825d85",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-51825d85",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-65fb0d4e",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-65fb0d4e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-bf12885b",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-bf12885b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-a5b28112",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-a5b28112",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-d90967d4",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-d90967d4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e9b28d47",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e9b28d47",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-63849b80",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-63849b80",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-3b2b1f24",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-3b2b1f24",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-5f3288fe",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-5f3288fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-f6a7fdad",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-f6a7fdad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ad6f3e4b",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ad6f3e4b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-fbbb4c1c",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-fbbb4c1c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-1f1997e8",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-1f1997e8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-92d9011c",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-92d9011c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-be6065c5",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-be6065c5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-01ba464d",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-01ba464d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-d3019bdb",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-d3019bdb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-737903ab",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-737903ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-1db1cd8c",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-1db1cd8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ce9d14c8",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ce9d14c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e0f4d427",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e0f4d427",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-1b755556",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-1b755556",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-034aaff9",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-034aaff9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e28328c2",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e28328c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-3b3d68ed",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-3b3d68ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e05c227f",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e05c227f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-f8ac24f1",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-f8ac24f1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-64c60494",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-64c60494",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-b0aaba4e",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-b0aaba4e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-49ee4b20",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-49ee4b20",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-239e4f0d",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-239e4f0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ffd5466d",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ffd5466d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-78ef7b59",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-78ef7b59",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-4b628353",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-4b628353",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ac9fff9d",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ac9fff9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-c42b5378",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-c42b5378",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-feeddd7f",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-feeddd7f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e60c90a9",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e60c90a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ec93da84",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ec93da84",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-00e282eb",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-00e282eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-c8267b35",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-c8267b35",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-1a5cb6a0",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-1a5cb6a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-27e1de69",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-27e1de69",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-031be835",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-031be835",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-b4b802aa",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-b4b802aa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-fb76baf1",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-fb76baf1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-ec64191e",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-ec64191e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-5b61768b",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-5b61768b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-8bb8a631",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-8bb8a631",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-673af8a2",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-673af8a2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-402b1dec",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-402b1dec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e33f958d",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e33f958d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-a98dfdda",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-a98dfdda",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-6a18b118",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-6a18b118",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-2ded5c13",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-2ded5c13",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-7fc3eaf0",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-7fc3eaf0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-a09c1a81",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-a09c1a81",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-9107d485",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-9107d485",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-f38f6a76",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-f38f6a76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-f9b036cd",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-f9b036cd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-a92013d0",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-a92013d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-6c0a2c8f",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-6c0a2c8f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-1265c6e6",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-1265c6e6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e4c269c1",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e4c269c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-be4851a3",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-be4851a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-0688cfdc",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-0688cfdc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-09fd6f0c",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-09fd6f0c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-26b5f6ef",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-26b5f6ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-1c29322d",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-1c29322d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-f9f551d8",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-f9f551d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-96d46b16",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-96d46b16",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-cfb22f7d",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-cfb22f7d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-99ac4c1a",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-99ac4c1a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-72ac5d97",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-72ac5d97",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-780c9574",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-780c9574",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-bccc7032",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-bccc7032",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-3ab68ca9",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-3ab68ca9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-7811e546",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-7811e546",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-5abfc4cd",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-5abfc4cd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-aaa4f4a9",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-aaa4f4a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-7b08b0be",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-7b08b0be",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-c8a91c20",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-c8a91c20",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-fcdbbe5d",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-fcdbbe5d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-223c328b",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-223c328b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-e0b6038b",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-e0b6038b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-5a72601a",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-5a72601a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-c01ca3f9",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-c01ca3f9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:doubloons-3e783b3b",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/doubloons/#game-doubloons-3e783b3b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

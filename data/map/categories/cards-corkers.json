@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 24,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-02d168f5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/50d940af59c4.webp"
   },
   {
    "key": "game:cards-corkers-e19e5040",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-e19e5040",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6fe757ce8fce.webp"
   },
   {
    "key": "game:cards-corkers-d529f97b",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-d529f97b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-corkers-8261767e",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-8261767e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a3fb6bb0dc00.webp"
   },
   {
    "key": "game:cards-corkers-7b2e857f",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-7b2e857f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e5abfd59b9dd.webp"
   },
   {
    "key": "game:cards-corkers-e354d417",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-e354d417",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-corkers-b32f96af",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-b32f96af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-corkers-46fa7e59",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-46fa7e59",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/06aa75e6c7ea.webp"
   },
   {
    "key": "game:cards-corkers-dafcbb6d",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-dafcbb6d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/eb139b0012cf.webp"
   },
   {
    "key": "game:cards-corkers-e2ff4550",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-e2ff4550",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d4fbd60c4454.webp"
   },
   {
    "key": "game:cards-corkers-307d13d7",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-307d13d7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-corkers-d172bdcf",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-d172bdcf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a82bcce570f5.webp"
   },
   {
    "key": "game:cards-corkers-15d44a27",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-15d44a27",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/00147a72bf3f.webp"
   },
   {
    "key": "game:cards-corkers-c639cde4",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-c639cde4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e2f19ab2f425.webp"
   },
   {
    "key": "game:cards-corkers-549539ef",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-549539ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a451d7531e9e.webp"
   },
   {
    "key": "game:cards-corkers-556182ec",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-556182ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1428e4d2520d.webp"
   },
   {
    "key": "game:cards-corkers-f6abdc54",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-f6abdc54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7161c61d51b5.webp"
   },
   {
    "key": "game:cards-corkers-29843984",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-29843984",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4726ba81ed43.webp"
   },
   {
    "key": "game:cards-corkers-c0cb96f3",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-c0cb96f3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-corkers-17e90324",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-17e90324",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/47c970b66f8a.webp"
   },
   {
    "key": "game:cards-corkers-63960ea7",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-63960ea7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4c0e3376c435.webp"
   },
   {
    "key": "game:cards-corkers-69d0f22e",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-69d0f22e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/744f2f40adac.webp"
   },
   {
    "key": "game:cards-corkers-56bc8ffa",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-56bc8ffa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f86f2d6a7d9f.webp"
   },
   {
    "key": "game:cards-corkers-39c4fdbf",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-corkers-39c4fdbf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6e1bb4615d82.webp"
   }
  ]
 }

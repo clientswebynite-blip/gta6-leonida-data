@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 32,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-7f21716c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-858cee9c",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-858cee9c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-ef4d5360",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-ef4d5360",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-8e0361e7",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-8e0361e7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-53a9de07",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-53a9de07",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e101d5513540.webp"
   },
   {
    "key": "game:races-3f10e8bc",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-3f10e8bc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-3960770b",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-3960770b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-8d555691",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-8d555691",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-b449a9a2",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-b449a9a2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-911c258d",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-911c258d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-d03322af",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-d03322af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-00a57a5d",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-00a57a5d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-c5615cab",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-c5615cab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8589249d6e4d.webp"
   },
   {
    "key": "game:races-ec2cca37",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-ec2cca37",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-fc2ed017",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-fc2ed017",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-67caa523",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-67caa523",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-93bf4ab8",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-93bf4ab8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-18677387",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-18677387",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-8927534c",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-8927534c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-577fe3fb",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-577fe3fb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-f1e372eb",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-f1e372eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-f8913dbf",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-f8913dbf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-ad7530ff",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-ad7530ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-3bc8a979",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-3bc8a979",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-11fc713b",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-11fc713b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-807f26df",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-807f26df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-56d52242",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-56d52242",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-689dbb7d",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-689dbb7d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-7e8cb366",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-7e8cb366",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-3c67f69b",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-3c67f69b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/371024ae7494.webp"
   },
   {
    "key": "game:races-de445960",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-de445960",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:races-987401f7",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/races/#game-races-987401f7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

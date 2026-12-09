@@ -15,6 +15,8 @@ This dataset combines three sources. Every place row names its source in the `so
 
 Place rows from other sources are **not** relicensed by GTA6Help. They stay under the terms of their own source, listed below: rows with source `gtavimap` under the terms of GTAVIMap, rows with source `gtadb` under CC BY 4.0 from map.gtadb.org. The `source` field of each row says which one applies.
 
+The images behind the `photoUrl` field are **not** covered by this licence. They are in-game screenshots hosted on gta6help.com, game footage that belongs to Rockstar Games. The `photoUrl` value itself is a link and is part of the data, the image it points to is not. See [Game content](#game-content).
+
 Neither licence grants any right in the game itself; see [Game content](#game-content).
 
 ## GTAVIMap by jeanropke
@@ -53,7 +55,7 @@ How the GTA6Help data was made:
 ## What is not in this dataset
 
 - No prose, article text or HTML from gta6help.com or anyone else.
-- No images.
+- No images. `photoUrl` links to in-game screenshots hosted on gta6help.com for 773 places. The files are not in this repository, are Rockstar Games footage and are not under CC BY 4.0.
 - No prices or stat bars for weapons.
 - No vehicles list: the site's vehicle list is checked against GTA Wiki (CC BY-NC-SA), which does not match this repository's CC BY 4.0 licence.
 - No cheat codes: the list on gta6help.com is used there with permission from its source, which does not extend to this repository.
@@ -62,4 +64,4 @@ How the GTA6Help data was made:
 
 ## Game content
 
-Grand Theft Auto, Grand Theft Auto VI, Leonida, Vice City and all names, brands and places in the game are trademarks or property of Rockstar Games and Take-Two Interactive. This is an unofficial fan project. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+Grand Theft Auto, Grand Theft Auto VI, Leonida, Vice City and all names, brands and places in the game are trademarks or property of Rockstar Games and Take-Two Interactive. In-game screenshots, including those behind `photoUrl`, are game footage under the copyright of Rockstar Games and are not covered by CC BY 4.0. This is an unofficial fan project. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.

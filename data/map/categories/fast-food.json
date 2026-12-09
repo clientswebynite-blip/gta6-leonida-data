@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 23,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-2a371222",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-5d91ed52",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-5d91ed52",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-45ecaf05",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-45ecaf05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-007da4a6",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-007da4a6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-d1e1abde",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-d1e1abde",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-04b57a22",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-04b57a22",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-12e2c2d5",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-12e2c2d5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-b79b53ab",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-b79b53ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-36882ecc",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-36882ecc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-dbc65fa6",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-dbc65fa6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-1fe9f58b",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-1fe9f58b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-d7406821",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-d7406821",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-2f807eea",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-2f807eea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-97924e6c",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-97924e6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-0b8a9194",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-0b8a9194",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-f700bfbd",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-f700bfbd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-68ac1925",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-68ac1925",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-518df5fc",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-518df5fc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-e867207b",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-e867207b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-60ecbf13",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-60ecbf13",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-35fdf48a",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-35fdf48a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-f8eb58c1",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-f8eb58c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:fast-food-87b7c786",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/fast-food/#game-fast-food-87b7c786",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

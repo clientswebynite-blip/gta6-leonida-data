@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 13,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-f5393361",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:race-challenges-a3db23cf",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-a3db23cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:race-challenges-d79354a9",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-d79354a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:race-challenges-54bb7c38",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-54bb7c38",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/636ad1a371f9.webp"
   },
   {
    "key": "game:race-challenges-ace5eabe",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-ace5eabe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:race-challenges-dc034533",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-dc034533",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/98d90df36149.webp"
   },
   {
    "key": "game:race-challenges-44aac482",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-44aac482",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7aa70f66ea48.webp"
   },
   {
    "key": "game:race-challenges-c17458d4",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-c17458d4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4cacf1a34076.webp"
   },
   {
    "key": "game:race-challenges-e7210d7b",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-e7210d7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e511ab95dd6f.webp"
   },
   {
    "key": "game:race-challenges-5618e9a5",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-5618e9a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c08d9d89d84c.webp"
   },
   {
    "key": "game:race-challenges-813342bc",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-813342bc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7867306a676e.webp"
   },
   {
    "key": "game:race-challenges-d91b2811",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-d91b2811",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:race-challenges-9f12b97b",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/race-challenges/#game-race-challenges-9f12b97b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 7,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-capri",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "car-meet:gloriana-key",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-gloriana-key",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "car-meet:la-perle-hit-n-run",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-la-perle-hit-n-run",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "car-meet:la-perle-sneakers",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-la-perle-sneakers",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "car-meet:la-perle-garage",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-la-perle-garage",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "car-meet:ocean-beach",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-ocean-beach",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   },
   {
    "key": "car-meet:salton",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/car-meets/#car-meet-salton",
    "source": "gta6help",
    "verification": "description_derived",
-   "lastChecked": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "photoUrl": null
   }
  ]
 }

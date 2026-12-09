@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 24,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-62683d78",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/90d7d496d15a.webp"
   },
   {
    "key": "game:cards-penetrators-937c6e62",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-937c6e62",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-d921bef9",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-d921bef9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-68b713a3",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-68b713a3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-02657387",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-02657387",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-336c008b",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-336c008b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-835e06f8",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-835e06f8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-834cedbf",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-834cedbf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4b95baeb1c6d.webp"
   },
   {
    "key": "game:cards-penetrators-ee8ac8bb",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-ee8ac8bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6ef088e70a32.webp"
   },
   {
    "key": "game:cards-penetrators-26210d9b",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-26210d9b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2004dc7571ec.webp"
   },
   {
    "key": "game:cards-penetrators-e89b316a",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-e89b316a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-acb03cfc",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-acb03cfc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7352baafb7d6.webp"
   },
   {
    "key": "game:cards-penetrators-025f1bf3",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-025f1bf3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-6ea4407f",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-6ea4407f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-f3e34caf",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-f3e34caf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-879fe1af",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-879fe1af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-a0ddd876",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-a0ddd876",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-ca85ba42",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-ca85ba42",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-24581707",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-24581707",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-e79746fa",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-e79746fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4e044b15a017.webp"
   },
   {
    "key": "game:cards-penetrators-50d8ee1e",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-50d8ee1e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-penetrators-83987f9b",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-83987f9b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/90ac00979c1b.webp"
   },
   {
    "key": "game:cards-penetrators-720af203",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-720af203",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9611f7d465f0.webp"
   },
   {
    "key": "game:cards-penetrators-c82e0993",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-penetrators-c82e0993",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

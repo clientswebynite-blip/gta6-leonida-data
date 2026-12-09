@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 7,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-a47d31ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/df57e0ca1088.webp"
   },
   {
    "key": "game:kenton-treasures-a742bb43",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-a742bb43",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:kenton-treasures-65030cec",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-65030cec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/83bb0083b511.webp"
   },
   {
    "key": "game:kenton-treasures-89e76810",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-89e76810",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:kenton-treasures-ca10bb69",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-ca10bb69",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e1ad55e94a0b.webp"
   },
   {
    "key": "game:kenton-treasures-2991c620",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-2991c620",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/902f97823b01.webp"
   },
   {
    "key": "game:kenton-treasures-4ca0a205",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/kenton-treasures/#game-kenton-treasures-4ca0a205",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

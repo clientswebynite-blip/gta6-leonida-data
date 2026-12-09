@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 128,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-abad6c21",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-12764114",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-12764114",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-b2647dea",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-b2647dea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-198590b7",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-198590b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-72c3e98e",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-72c3e98e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-c7cd0be5",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-c7cd0be5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-02caccfc",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-02caccfc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-453a242f",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-453a242f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-701e1aa5",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-701e1aa5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-c023901c",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-c023901c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-52f5a669",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-52f5a669",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-3207a369",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-3207a369",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-0ff714fe",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-0ff714fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-2399306b",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-2399306b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-4c377f4f",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-4c377f4f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-99e800a9",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-99e800a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-202e1367",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-202e1367",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-9d0a1433",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-9d0a1433",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-954ee751",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-954ee751",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-7461ce23",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-7461ce23",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-07eafa9d",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-07eafa9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a54ca726",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a54ca726",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-c2c63256",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-c2c63256",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-9eba60e2",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-9eba60e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-765bb31d",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-765bb31d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-edbce263",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-edbce263",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-86e6d2d9",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-86e6d2d9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-39d26f26",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-39d26f26",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-ffa54694",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-ffa54694",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-4ad373b5",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-4ad373b5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a7f1e62b",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a7f1e62b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-166d3bbe",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-166d3bbe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-62114197",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-62114197",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-29878238",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-29878238",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-fa02537e",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-fa02537e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-eaa6d79c",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-eaa6d79c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-f578a135",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-f578a135",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-fcb91a6c",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-fcb91a6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-542472c4",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-542472c4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-52a47773",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-52a47773",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-8ccaf6c6",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-8ccaf6c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-37ca4784",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-37ca4784",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-e46bc20b",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-e46bc20b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-d391293d",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-d391293d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-afe0d824",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-afe0d824",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-516f6165",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-516f6165",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-4428ff85",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-4428ff85",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-91831f67",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-91831f67",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-1350b0b0",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-1350b0b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-f8c6a6a4",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-f8c6a6a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-ddc608bd",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-ddc608bd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-5b6f5a79",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-5b6f5a79",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-cdbd55ee",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-cdbd55ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-8c60e285",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-8c60e285",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-be79a88d",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-be79a88d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-d506dcb0",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-d506dcb0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-93f5236a",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-93f5236a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-2b3c92ed",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-2b3c92ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-2ced148b",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-2ced148b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-0e8eb77b",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-0e8eb77b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-32bc6f68",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-32bc6f68",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-b2450cd2",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-b2450cd2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-e10217f9",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-e10217f9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-54af2b0c",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-54af2b0c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-56c37394",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-56c37394",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-142dd951",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-142dd951",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-9590fdae",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-9590fdae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a8341abe",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a8341abe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-4f44157c",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-4f44157c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-b921d08f",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-b921d08f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-17e3d14a",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-17e3d14a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-21588ad4",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-21588ad4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-990b1147",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-990b1147",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-aa255366",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-aa255366",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-f29eccbd",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-f29eccbd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-8777e625",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-8777e625",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-4f3e5776",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-4f3e5776",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-112761ce",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-112761ce",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-55f65d1d",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-55f65d1d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-f87e68f0",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-f87e68f0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-5b189025",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-5b189025",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-f4d1311e",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-f4d1311e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a2855855",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a2855855",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-bf35bedc",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-bf35bedc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-1a6e973e",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-1a6e973e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-ace74763",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-ace74763",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-be203371",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-be203371",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-1a578d3a",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-1a578d3a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-c6116ee4",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-c6116ee4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-d8d9f544",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-d8d9f544",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-abc3a70d",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-abc3a70d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-e57a5858",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-e57a5858",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-acf8c204",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-acf8c204",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-04e8e6d2",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-04e8e6d2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-b63092d7",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-b63092d7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-b940c440",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-b940c440",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-13430d44",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-13430d44",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-311565ea",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-311565ea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-ada91e80",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-ada91e80",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-2f856a66",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-2f856a66",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-10aac727",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-10aac727",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-1327bee6",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-1327bee6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-660aa08e",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-660aa08e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-b1b41a91",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-b1b41a91",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-63342d48",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-63342d48",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-f8fe8d18",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-f8fe8d18",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-26ce6340",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-26ce6340",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a1c1b08c",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a1c1b08c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a482db0f",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a482db0f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-0a7da604",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-0a7da604",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-722567e9",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-722567e9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-5202c828",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-5202c828",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-30f888cb",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-30f888cb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-118b0e4d",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-118b0e4d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-48ba767d",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-48ba767d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-c79178c8",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-c79178c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-d5fea859",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-d5fea859",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-005d399c",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-005d399c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-04f97ac6",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-04f97ac6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-cc9538c3",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-cc9538c3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-78d8393d",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-78d8393d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-181b4c21",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-181b4c21",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-5395d45a",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-5395d45a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-943dc17f",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-943dc17f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-c7e132ff",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-c7e132ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-a8875d9c",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-a8875d9c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-6ea5008f",
@@ -2671,7 +2801,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-6ea5008f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:towable-atms-8cea1985",
@@ -2691,7 +2822,8 @@
    "pageUrl": "https://gta6help.com/map/towable-atms/#game-towable-atms-8cea1985",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

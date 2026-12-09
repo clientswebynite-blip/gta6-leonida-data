@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 30,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-d6a39c8d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/07593c99fa3a.webp"
   },
   {
    "key": "game:cards-clubfutbol-5baf0c2b",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-5baf0c2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-08c7a024",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-08c7a024",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0c004987776a.webp"
   },
   {
    "key": "game:cards-clubfutbol-7e8ede08",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-7e8ede08",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-54604274",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-54604274",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6109a16124e5.webp"
   },
   {
    "key": "game:cards-clubfutbol-f8f4e33a",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-f8f4e33a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/59248e95b7a8.webp"
   },
   {
    "key": "game:cards-clubfutbol-ad708a7d",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-ad708a7d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/96f9295dd22e.webp"
   },
   {
    "key": "game:cards-clubfutbol-152b4162",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-152b4162",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-5c5c2c52",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-5c5c2c52",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-6d5670b7",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-6d5670b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-468046bf",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-468046bf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-d758c515",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-d758c515",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/568bdd1cacf2.webp"
   },
   {
    "key": "game:cards-clubfutbol-c733d775",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-c733d775",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-468bac4c",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-468bac4c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d92d347db9a2.webp"
   },
   {
    "key": "game:cards-clubfutbol-d93cc25c",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-d93cc25c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-423f35cc",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-423f35cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-f760c2b2",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-f760c2b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-bd8405e0",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-bd8405e0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6aa05760c3fc.webp"
   },
   {
    "key": "game:cards-clubfutbol-453f0329",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-453f0329",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9b2b63f34acb.webp"
   },
   {
    "key": "game:cards-clubfutbol-12a77e2f",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-12a77e2f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f096d41e4590.webp"
   },
   {
    "key": "game:cards-clubfutbol-8d093288",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-8d093288",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/ab0d360938da.webp"
   },
   {
    "key": "game:cards-clubfutbol-24008967",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-24008967",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-574bc597",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-574bc597",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/940e132e77b5.webp"
   },
   {
    "key": "game:cards-clubfutbol-076aad6a",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-076aad6a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8a76ef794445.webp"
   },
   {
    "key": "game:cards-clubfutbol-7380349c",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-7380349c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-87986a41",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-87986a41",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-fc94dd41",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-fc94dd41",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cards-clubfutbol-bcd17f7e",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-bcd17f7e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/41ae99bf3757.webp"
   },
   {
    "key": "game:cards-clubfutbol-b344feca",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-b344feca",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/89486bdefe45.webp"
   },
   {
    "key": "game:cards-clubfutbol-10a892d8",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/collectible-cards/#game-cards-clubfutbol-10a892d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cc222a464441.webp"
   }
  ]
 }

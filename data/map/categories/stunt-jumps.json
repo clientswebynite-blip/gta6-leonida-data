@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 130,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-7933ea8a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-cd8c19aa",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-cd8c19aa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-77dbea49",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-77dbea49",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-e3da2044",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-e3da2044",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-3f015b9b",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-3f015b9b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-9c59d7b8",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-9c59d7b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-09d79765",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-09d79765",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-5e3b1098",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-5e3b1098",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-5c9eb74f",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-5c9eb74f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-eada44d9",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-eada44d9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-9ac2ab3c",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-9ac2ab3c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-60d9962b",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-60d9962b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-211ed4c2",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-211ed4c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-21fdd66f",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-21fdd66f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-4350a044",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-4350a044",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-395469bd",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-395469bd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-c35c9b84",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-c35c9b84",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-e8887cff",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-e8887cff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-a3ac7a3d",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-a3ac7a3d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-00b091e0",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-00b091e0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-cb858cd9",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-cb858cd9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-e0714633",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-e0714633",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-4b3554e1",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-4b3554e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-5f91510f",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-5f91510f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-1d97e1cf",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-1d97e1cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-496163bf",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-496163bf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-9e3ca03d",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-9e3ca03d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-56f2cd87",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-56f2cd87",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-18884cd4",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-18884cd4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-22513c30",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-22513c30",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-abf9f9d0",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-abf9f9d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-6a05dd28",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-6a05dd28",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b04ee63770d2.webp"
   },
   {
    "key": "game:stunt-jumps-3f051668",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-3f051668",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-07cb53bb",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-07cb53bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-048de3c0",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-048de3c0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/011c16c77fdb.webp"
   },
   {
    "key": "game:stunt-jumps-fd4e6f0e",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-fd4e6f0e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-8a9ac0d3",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-8a9ac0d3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-21251ff6",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-21251ff6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-997af5ff",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-997af5ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-30b47d7f",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-30b47d7f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-6a95393a",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-6a95393a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-7c2ae5ef",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-7c2ae5ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-e5da1c7b",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-e5da1c7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-92737483",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-92737483",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-3a61c4f5",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-3a61c4f5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-60aa79be",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-60aa79be",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-946cfb26",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-946cfb26",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-53f73f1f",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-53f73f1f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-d7d4a517",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-d7d4a517",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-01b4dfb6",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-01b4dfb6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-84b72c20",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-84b72c20",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-751e106b",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-751e106b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-6c462fdf",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-6c462fdf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-aa5225fd",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-aa5225fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-b87c358b",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-b87c358b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/176f7892b460.webp"
   },
   {
    "key": "game:stunt-jumps-8a479ed2",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-8a479ed2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-53144153",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-53144153",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-bcf29338",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-bcf29338",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-27831b09",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-27831b09",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-448d41c2",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-448d41c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-d4aed5f2",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-d4aed5f2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-cb6c3352",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-cb6c3352",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-1dadf9e5",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-1dadf9e5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-d3262d7e",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-d3262d7e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-1f06bf5c",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-1f06bf5c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-51a8e89e",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-51a8e89e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-c5c724f9",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-c5c724f9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-f39a5af3",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-f39a5af3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-fe9946ea",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-fe9946ea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-8062f6df",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-8062f6df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-228d23e9",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-228d23e9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-994b98ef",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-994b98ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-02a4765c",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-02a4765c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-834b91e4",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-834b91e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-04124ebd",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-04124ebd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-e0d178f8",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-e0d178f8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-4a9adba9",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-4a9adba9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-c1f84a77",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-c1f84a77",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-a0a21d42",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-a0a21d42",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-96a60706",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-96a60706",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-3b59eb2b",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-3b59eb2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-b7e8b03a",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-b7e8b03a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-2b590f9e",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-2b590f9e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-457106bf",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-457106bf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-fd765474",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-fd765474",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-ff962d3a",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-ff962d3a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-b57562e6",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-b57562e6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-2cfe548b",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-2cfe548b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-02319087",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-02319087",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-f74f7815",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-f74f7815",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-8103a53d",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-8103a53d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-a8c3dac3",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-a8c3dac3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-7880bd04",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-7880bd04",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-1fddf928",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-1fddf928",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-0e44f1d8",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-0e44f1d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-98454c00",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-98454c00",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-ca66d598",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-ca66d598",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-da6ce40e",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-da6ce40e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-14cebd60",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-14cebd60",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-7f9e00db",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-7f9e00db",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-2a1fca47",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-2a1fca47",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-c1128986",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-c1128986",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-fa7059e1",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-fa7059e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-24d08a28",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-24d08a28",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-d6079222",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-d6079222",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-717f8b6b",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-717f8b6b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-6b3cc451",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-6b3cc451",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-f11bc406",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-f11bc406",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-21fa5cb3",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-21fa5cb3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-4f59ba7f",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-4f59ba7f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-d5fcf021",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-d5fcf021",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-6fc0ea45",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-6fc0ea45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-406efaaa",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-406efaaa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-59d9c517",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-59d9c517",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-048319cc",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-048319cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/600fd67fb15e.webp"
   },
   {
    "key": "game:stunt-jumps-467f3976",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-467f3976",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-fcf000ed",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-fcf000ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-2254ffaf",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-2254ffaf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-504eb0b1",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-504eb0b1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-def46527",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-def46527",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-4825b7c1",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-4825b7c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-e96c9c1d",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-e96c9c1d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-56f80f01",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-56f80f01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-be88fcc1",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-be88fcc1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-6ab60f6c",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-6ab60f6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/adf58a0d6979.webp"
   },
   {
    "key": "game:stunt-jumps-c36bbd79",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-c36bbd79",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-37b7fae1",
@@ -2671,7 +2801,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-37b7fae1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-1d7c8e0e",
@@ -2691,7 +2822,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-1d7c8e0e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-405f3f0c",
@@ -2711,7 +2843,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-405f3f0c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:stunt-jumps-40919f90",
@@ -2731,7 +2864,8 @@
    "pageUrl": "https://gta6help.com/map/stunt-jumps/#game-stunt-jumps-40919f90",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

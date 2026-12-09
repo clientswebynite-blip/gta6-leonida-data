@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 122,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0f77174e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-5585a294",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-5585a294",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-847722e8",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-847722e8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-5b07bba3",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-5b07bba3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-c32790a5",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-c32790a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-9933ffe4",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-9933ffe4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-395ffa6f",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-395ffa6f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-b1542bcf",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-b1542bcf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-ef99957d",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-ef99957d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-2582b4e3",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-2582b4e3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-ab2ba21e",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-ab2ba21e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-c7bf1664",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-c7bf1664",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-a91139ed",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-a91139ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-b6ab9c9a",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-b6ab9c9a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-3fc5ef98",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-3fc5ef98",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-356d11e9",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-356d11e9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-3850a94e",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-3850a94e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-6576577f",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-6576577f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f01e58c6",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f01e58c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-691ad7ba",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-691ad7ba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-08c40c37",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-08c40c37",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-789ded5a",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-789ded5a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-ff7321ab",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-ff7321ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-32056738",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-32056738",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-e302dcf2",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-e302dcf2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-4ce6f23f",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-4ce6f23f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-882e9a01",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-882e9a01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-50b2ace2",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-50b2ace2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-4ca5d954",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-4ca5d954",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-72ced449",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-72ced449",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0f169bcd",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0f169bcd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-aec8230e",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-aec8230e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-6766400c",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-6766400c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1c88dc3c",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1c88dc3c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-ca07ef3b",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-ca07ef3b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1d1bb609",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1d1bb609",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-b29c3d1c",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-b29c3d1c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-48fbcb71",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-48fbcb71",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-67e29cee",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-67e29cee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f992a097",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f992a097",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-c9bc04e9",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-c9bc04e9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-3d01c986",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-3d01c986",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-7d145719",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-7d145719",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-125c8960",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-125c8960",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-4c4a4a7a",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-4c4a4a7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-79522c60",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-79522c60",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-3363caa7",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-3363caa7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0cfe2726",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0cfe2726",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-ba7b0d04",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-ba7b0d04",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-711d3713",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-711d3713",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-5001a19d",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-5001a19d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-d1e004a5",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-d1e004a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-316c3066",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-316c3066",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-8f8027ef",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-8f8027ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-e1ffee1d",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-e1ffee1d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-d4fdb6ae",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-d4fdb6ae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-a1280d45",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-a1280d45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-2276b8d7",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-2276b8d7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f4b9d1b9",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f4b9d1b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-59bcb7a1",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-59bcb7a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-86697890",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-86697890",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f5cb86d1",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f5cb86d1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-14dbb77d",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-14dbb77d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-e2b8d802",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-e2b8d802",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-b81a424e",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-b81a424e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0bdbe1ab",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0bdbe1ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-db8c1531",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-db8c1531",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-6837a4ab",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-6837a4ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-3bf5613b",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-3bf5613b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-d334696a",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-d334696a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-7b077c8f",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-7b077c8f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1633af01",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1633af01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-56288428",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-56288428",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-98f98a78",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-98f98a78",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-bc2428d0",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-bc2428d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-04bd1b47",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-04bd1b47",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1eff8743",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1eff8743",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-8ad6dfbf",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-8ad6dfbf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-fec62a54",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-fec62a54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1d4f3f5f",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1d4f3f5f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f8c9ad77",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f8c9ad77",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-6b8b1e78",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-6b8b1e78",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-20e91cd5",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-20e91cd5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-06f9213c",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-06f9213c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0e88c823",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0e88c823",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-82668246",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-82668246",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-36d11b78",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-36d11b78",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-d595cf63",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-d595cf63",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-32a5a457",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-32a5a457",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-d300ade0",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-d300ade0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-ffac7325",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-ffac7325",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-21bf721b",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-21bf721b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-04645deb",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-04645deb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-22777a7e",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-22777a7e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-7b191784",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-7b191784",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-6a4f967a",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-6a4f967a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0ce63cee",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0ce63cee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f30fe016",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f30fe016",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-354870de",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-354870de",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1546b4ee",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1546b4ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-feb46870",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-feb46870",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0fb9660e",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0fb9660e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0448b974",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0448b974",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-4967d53a",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-4967d53a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-a7b0e41d",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-a7b0e41d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-8a22ed77",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-8a22ed77",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-1d37f41b",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-1d37f41b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0dc80ccb",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0dc80ccb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-999aed10",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-999aed10",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-733af6c7",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-733af6c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-de2918b4",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-de2918b4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-6b7da255",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-6b7da255",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-a0e01a8f",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-a0e01a8f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-542395b2",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-542395b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0e34bc36",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0e34bc36",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-5fabb6c1",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-5fabb6c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-e7896e56",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-e7896e56",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-f487c104",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-f487c104",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-0c38f7eb",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-0c38f7eb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-c9e97f0f",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-c9e97f0f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-3673edaa",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-3673edaa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:street-food-e2fdbf7e",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/street-food/#game-street-food-e2fdbf7e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

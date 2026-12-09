@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 202,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c0366eee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5102ebbb",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5102ebbb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-43d99ee2",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-43d99ee2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-878f7b0d",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-878f7b0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0300d45c",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0300d45c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-eeb6b861",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-eeb6b861",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9032be77",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9032be77",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-acbb835d",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-acbb835d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-10c03e9b",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-10c03e9b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-55a2a19f",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-55a2a19f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-50826253",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-50826253",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b26d8c43",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b26d8c43",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-7a204833",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-7a204833",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2f8f4cb4",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2f8f4cb4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-07aaed22",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-07aaed22",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9d72752e",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9d72752e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-79f10611",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-79f10611",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-f20fa013",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-f20fa013",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-aab9520b",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-aab9520b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d6a11c19",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d6a11c19",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a0d302e1",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a0d302e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2c361710",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2c361710",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-6589de19",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-6589de19",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9f3dc856",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9f3dc856",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-df4836ac",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-df4836ac",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-02e7a311",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-02e7a311",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-95f98213",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-95f98213",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-db567765",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-db567765",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-fd50802f",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-fd50802f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-24a08b7a",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-24a08b7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5798bff3",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5798bff3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c14c0e94",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c14c0e94",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-df4d652c",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-df4d652c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a0443c2d",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a0443c2d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-51803858",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-51803858",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b5a2f140",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b5a2f140",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-49b9d2f0",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-49b9d2f0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a6366b94",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a6366b94",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-808c3ecb",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-808c3ecb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-003e4486",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-003e4486",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a079e350",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a079e350",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a2c46c61",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a2c46c61",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-df1ff2ed",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-df1ff2ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ec526903",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ec526903",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2313e559",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2313e559",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-46c859c3",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-46c859c3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-86ebd1c7",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-86ebd1c7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8e0d4fa5",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8e0d4fa5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b9ea1b7b",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b9ea1b7b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-7824d52c",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-7824d52c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5e3307d7",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5e3307d7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8c50212a",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8c50212a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-f303ee64",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-f303ee64",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0b0aaa03",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0b0aaa03",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-66ac724b",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-66ac724b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9b3680d9",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9b3680d9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5ca4dbf9",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5ca4dbf9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-66c04f8d",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-66c04f8d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-24a985d0",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-24a985d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-94bd1040",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-94bd1040",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-7d1e381e",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-7d1e381e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2fe75d0d",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2fe75d0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-11392209",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-11392209",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-99465ba3",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-99465ba3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0014d636",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0014d636",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e78322c2",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e78322c2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-19d5c0cf",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-19d5c0cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-735d2d46",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-735d2d46",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-1eb37309",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-1eb37309",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ccf06f52",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ccf06f52",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5cb50190",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5cb50190",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-06f9eaf8",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-06f9eaf8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b776e883",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b776e883",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-22acb761",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-22acb761",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-41141fc3",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-41141fc3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-fb00220c",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-fb00220c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-4261a445",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-4261a445",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-f0403bd1",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-f0403bd1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9a75b09c",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9a75b09c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0bea7858",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0bea7858",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e8e9ac55",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e8e9ac55",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-4d05a0c8",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-4d05a0c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8788a53f",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8788a53f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ec9c975f",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ec9c975f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d783fa9d",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d783fa9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-586bbfe3",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-586bbfe3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-79bef4d0",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-79bef4d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0c7329fc",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0c7329fc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e207ad9f",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e207ad9f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-f7e22095",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-f7e22095",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a3c7c1cc",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a3c7c1cc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9aec6328",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9aec6328",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-57257ee9",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-57257ee9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-231f4edd",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-231f4edd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0900df94",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0900df94",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-be83f1fc",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-be83f1fc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-92268568",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-92268568",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-1f94355c",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-1f94355c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-94598b9e",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-94598b9e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ae99a711",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ae99a711",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-651d4f15",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-651d4f15",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0203a309",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0203a309",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e5acb86c",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e5acb86c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2d6aeac0",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2d6aeac0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a9f75118",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a9f75118",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8c0af539",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8c0af539",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9c93a626",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9c93a626",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-69c03f12",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-69c03f12",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-056d718f",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-056d718f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-35393721",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-35393721",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-306845c5",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-306845c5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8d058d73",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8d058d73",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-aac9a36f",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-aac9a36f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-7e36fe37",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-7e36fe37",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d98e5fdd",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d98e5fdd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c762a98e",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c762a98e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-71bf6027",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-71bf6027",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-57edfb2a",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-57edfb2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-771a271d",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-771a271d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-6dca7fb5",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-6dca7fb5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-95ae76a0",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-95ae76a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-73eb664c",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-73eb664c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e841d620",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e841d620",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c2e9adf8",
@@ -2611,7 +2738,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c2e9adf8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c96b5ae7",
@@ -2631,7 +2759,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c96b5ae7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c743a042",
@@ -2651,7 +2780,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c743a042",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-6f2519dc",
@@ -2671,7 +2801,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-6f2519dc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ba81f70d",
@@ -2691,7 +2822,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ba81f70d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-96ec81d2",
@@ -2711,7 +2843,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-96ec81d2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-f3d90295",
@@ -2731,7 +2864,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-f3d90295",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-442c47d2",
@@ -2751,7 +2885,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-442c47d2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-30b9d5e3",
@@ -2771,7 +2906,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-30b9d5e3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-54877c51",
@@ -2791,7 +2927,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-54877c51",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-df8947af",
@@ -2811,7 +2948,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-df8947af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a7707606",
@@ -2831,7 +2969,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a7707606",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ffa62ab6",
@@ -2851,7 +2990,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ffa62ab6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-036130e7",
@@ -2871,7 +3011,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-036130e7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-834e83a9",
@@ -2891,7 +3032,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-834e83a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-dfc34167",
@@ -2911,7 +3053,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-dfc34167",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-bcca6150",
@@ -2931,7 +3074,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-bcca6150",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-1a5e8e05",
@@ -2951,7 +3095,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-1a5e8e05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c9d333b4",
@@ -2971,7 +3116,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c9d333b4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c80943ac",
@@ -2991,7 +3137,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c80943ac",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d7bd2fb7",
@@ -3011,7 +3158,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d7bd2fb7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ebab3860",
@@ -3031,7 +3179,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ebab3860",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5767fa2a",
@@ -3051,7 +3200,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5767fa2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9fcde073",
@@ -3071,7 +3221,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9fcde073",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-7233655a",
@@ -3091,7 +3242,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-7233655a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-fd9dfcfe",
@@ -3111,7 +3263,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-fd9dfcfe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-57c5e893",
@@ -3131,7 +3284,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-57c5e893",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8a503b18",
@@ -3151,7 +3305,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8a503b18",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ee1512a6",
@@ -3171,7 +3326,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ee1512a6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-f818ccfd",
@@ -3191,7 +3347,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-f818ccfd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-60d14f29",
@@ -3211,7 +3368,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-60d14f29",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8211fa21",
@@ -3231,7 +3389,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8211fa21",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-175eb265",
@@ -3251,7 +3410,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-175eb265",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-c2e6032d",
@@ -3271,7 +3431,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-c2e6032d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-06e1df87",
@@ -3291,7 +3452,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-06e1df87",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d1e4ecc2",
@@ -3311,7 +3473,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d1e4ecc2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-1e7432b7",
@@ -3331,7 +3494,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-1e7432b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b9be3c13",
@@ -3351,7 +3515,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b9be3c13",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-eee7d69e",
@@ -3371,7 +3536,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-eee7d69e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2f51c519",
@@ -3391,7 +3557,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2f51c519",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8c46ed00",
@@ -3411,7 +3578,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8c46ed00",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-1de823f7",
@@ -3431,7 +3599,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-1de823f7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-26ba31ab",
@@ -3451,7 +3620,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-26ba31ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-bc91f626",
@@ -3471,7 +3641,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-bc91f626",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-a8ca745d",
@@ -3491,7 +3662,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-a8ca745d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0ed12cb9",
@@ -3511,7 +3683,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0ed12cb9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e0fb8a09",
@@ -3531,7 +3704,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e0fb8a09",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-7a73c5ec",
@@ -3551,7 +3725,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-7a73c5ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b05f267b",
@@ -3571,7 +3746,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b05f267b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d9a6b22d",
@@ -3591,7 +3767,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d9a6b22d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-fed34852",
@@ -3611,7 +3788,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-fed34852",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-74bdfc9c",
@@ -3631,7 +3809,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-74bdfc9c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-bb28b5a7",
@@ -3651,7 +3830,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-bb28b5a7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e6a77b7a",
@@ -3671,7 +3851,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e6a77b7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-9b5bc1e2",
@@ -3691,7 +3872,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-9b5bc1e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-edd91af0",
@@ -3711,7 +3893,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-edd91af0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0bfe915d",
@@ -3731,7 +3914,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0bfe915d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-65de105c",
@@ -3751,7 +3935,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-65de105c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-6f1478e4",
@@ -3771,7 +3956,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-6f1478e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-3b2c8e4c",
@@ -3791,7 +3977,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-3b2c8e4c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-ade6c23a",
@@ -3811,7 +3998,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-ade6c23a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-734da633",
@@ -3831,7 +4019,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-734da633",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-27c9f150",
@@ -3851,7 +4040,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-27c9f150",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-586e8dd9",
@@ -3871,7 +4061,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-586e8dd9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-82726e35",
@@ -3891,7 +4082,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-82726e35",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-fa8aa29f",
@@ -3911,7 +4103,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-fa8aa29f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-b027cfbe",
@@ -3931,7 +4124,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-b027cfbe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-238e6936",
@@ -3951,7 +4145,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-238e6936",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-3611a28e",
@@ -3971,7 +4166,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-3611a28e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-d2908649",
@@ -3991,7 +4187,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-d2908649",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-0864f20a",
@@ -4011,7 +4208,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-0864f20a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-dec8b72c",
@@ -4031,7 +4229,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-dec8b72c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-42a76a60",
@@ -4051,7 +4250,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-42a76a60",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-e9d2cf2b",
@@ -4071,7 +4271,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-e9d2cf2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8f853ccf",
@@ -4091,7 +4292,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8f853ccf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-2fafb8ac",
@@ -4111,7 +4313,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-2fafb8ac",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-5a61c4b8",
@@ -4131,7 +4334,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-5a61c4b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-971345db",
@@ -4151,7 +4355,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-971345db",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:under-the-bridge-8db8e106",
@@ -4171,7 +4376,8 @@
    "pageUrl": "https://gta6help.com/map/under-the-bridge/#game-under-the-bridge-8db8e106",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

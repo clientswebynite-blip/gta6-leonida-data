@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 92,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-679c2bfe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-9421804d",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-9421804d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-c4d5b705",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-c4d5b705",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-574e0c15",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-574e0c15",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-58ab76d0",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-58ab76d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-fa1b4751",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-fa1b4751",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-b74770dc",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-b74770dc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-a045c1b0",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-a045c1b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-e76bcab6",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-e76bcab6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-e15a0074",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-e15a0074",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-be3291a0",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-be3291a0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-ea4a6a76",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-ea4a6a76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-ca4320ea",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-ca4320ea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-dfc03b8a",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-dfc03b8a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-b7e11927",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-b7e11927",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-03385a21",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-03385a21",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-07b30db8",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-07b30db8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-d3b7ec3d",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-d3b7ec3d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-53927fe1",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-53927fe1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-50bcfae4",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-50bcfae4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-8eca4d91",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-8eca4d91",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-cad0d900",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-cad0d900",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-d85d7153",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-d85d7153",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-18220b2d",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-18220b2d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-342faab9",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-342faab9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-b97636d1",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-b97636d1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-587983e5",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-587983e5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-1f8873b0",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-1f8873b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-fada6caa",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-fada6caa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-d3f2070f",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-d3f2070f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-4faabbbe",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-4faabbbe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-5a7c67a6",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-5a7c67a6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-f5c992d8",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-f5c992d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-8cc7bd22",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-8cc7bd22",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-b4b5b188",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-b4b5b188",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-5803c7d0",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-5803c7d0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-cd9558d2",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-cd9558d2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-8e6d1c2b",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-8e6d1c2b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-4a57a1fd",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-4a57a1fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-67725646",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-67725646",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-a5201818",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-a5201818",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-c6539165",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-c6539165",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-bc936f72",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-bc936f72",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-a351add9",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-a351add9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-da6bf5ef",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-da6bf5ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-c1b4d2e1",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-c1b4d2e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-48c4fad7",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-48c4fad7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-b8a7f42f",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-b8a7f42f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-6172ee17",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-6172ee17",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-c1a8ce41",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-c1a8ce41",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-7dc0fb0e",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-7dc0fb0e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-5966ba93",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-5966ba93",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-dcfd5ff7",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-dcfd5ff7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-609b204e",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-609b204e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-34ce8143",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-34ce8143",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-0aa21ab1",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-0aa21ab1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-6bdca8c6",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-6bdca8c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-d7a2c08f",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-d7a2c08f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-f8c06f94",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-f8c06f94",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-db97d871",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-db97d871",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-50645609",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-50645609",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-51dfe7af",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-51dfe7af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-270df0df",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-270df0df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-b67bd363",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-b67bd363",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-6d458358",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-6d458358",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-5067cf92",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-5067cf92",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-f4886f9c",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-f4886f9c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-6ad4a33b",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-6ad4a33b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-59c9bfcf",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-59c9bfcf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-16d98636",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-16d98636",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-7c9ad966",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-7c9ad966",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-7ce438e4",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-7ce438e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-109602a4",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-109602a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-1b562ab0",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-1b562ab0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-63b280af",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-63b280af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-9c472b09",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-9c472b09",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-76f81335",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-76f81335",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-efc29135",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-efc29135",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-debe5db3",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-debe5db3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-cd76afa6",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-cd76afa6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-add616ee",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-add616ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-0ff87d19",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-0ff87d19",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-ab5d9d66",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-ab5d9d66",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-cd3cec70",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-cd3cec70",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-96292bc8",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-96292bc8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-f6607de5",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-f6607de5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-58e9b91e",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-58e9b91e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-37806d1b",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-37806d1b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-9ccbf68f",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-9ccbf68f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-356499db",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-356499db",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-afeba8da",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-afeba8da",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:reading-65d541e8",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/reading/#game-reading-65d541e8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

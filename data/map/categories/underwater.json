@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 33,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-5ecbafcb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/eb815dec6f1e.webp"
   },
   {
    "key": "game:underwater-c9bf5999",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-c9bf5999",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/5f474d5e25fc.webp"
   },
   {
    "key": "game:underwater-135a1295",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-135a1295",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-f94b0a70",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-f94b0a70",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/45a0f702c0a4.webp"
   },
   {
    "key": "game:underwater-e577e983",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-e577e983",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/86526541bca7.webp"
   },
   {
    "key": "game:underwater-e653fe54",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-e653fe54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-5ce2b447",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-5ce2b447",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1bbba981c7f0.webp"
   },
   {
    "key": "game:underwater-9f912d46",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-9f912d46",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-2def4787",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-2def4787",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/478ff3edfa7f.webp"
   },
   {
    "key": "game:underwater-f6a66ba2",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-f6a66ba2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/55a16e2258b7.webp"
   },
   {
    "key": "game:underwater-f0ed9dc4",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-f0ed9dc4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-fe354869",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-fe354869",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/778ad6217f15.webp"
   },
   {
    "key": "game:underwater-0121bdb4",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-0121bdb4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6161c4b9e24c.webp"
   },
   {
    "key": "game:underwater-d6e70adc",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-d6e70adc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-b832c2ef",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-b832c2ef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-7c8e1952",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-7c8e1952",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b413ae017448.webp"
   },
   {
    "key": "game:underwater-e5e5557c",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-e5e5557c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-78b066c8",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-78b066c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-a85b4b58",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-a85b4b58",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-8ac631ea",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-8ac631ea",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/307ba1793150.webp"
   },
   {
    "key": "game:underwater-f22ce262",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-f22ce262",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-1face86a",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-1face86a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a2122f3a69cc.webp"
   },
   {
    "key": "game:underwater-29af9ab4",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-29af9ab4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3c4a96c9bad0.webp"
   },
   {
    "key": "game:underwater-4585daa1",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-4585daa1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-dd2bcab6",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-dd2bcab6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d98e93ebd41d.webp"
   },
   {
    "key": "game:underwater-9e26dfeb",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-9e26dfeb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-d95c1ed5",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-d95c1ed5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2c7fff596daa.webp"
   },
   {
    "key": "game:underwater-d948f83e",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-d948f83e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-c1b7c718",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-c1b7c718",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-01a44be5",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-01a44be5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6f697e0e70cc.webp"
   },
   {
    "key": "game:underwater-d9077006",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-d9077006",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-bd5c003e",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-bd5c003e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:underwater-88ad17cf",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/underwater/#game-underwater-88ad17cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/686f38f78c7e.webp"
   }
  ]
 }

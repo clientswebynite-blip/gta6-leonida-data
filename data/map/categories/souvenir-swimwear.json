@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 24,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9f004e0ced1b.webp"
   },
   {
    "key": "souvenir-swimwear:Key Lento Kahuna",
@@ -171,7 +176,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f8cdf7248e12.webp"
   },
   {
    "key": "souvenir-swimwear:Billie's Key Lento Gift Shop",
@@ -191,7 +197,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0bb39c7caf02.webp"
   },
   {
    "key": "souvenir-swimwear:The Wonder Whale",
@@ -211,7 +218,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c31870e83e69.webp"
   },
   {
    "key": "souvenir-swimwear:Leroy's",
@@ -231,7 +239,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3ba37fd2e1d9.webp"
   },
   {
    "key": "souvenir-swimwear:Waves",
@@ -251,7 +260,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4140cea24b2e.webp"
   },
   {
    "key": "souvenir-swimwear:Larry's Lagoon",
@@ -271,7 +281,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/19276b672cd5.webp"
   },
   {
    "key": "souvenir-swimwear:Beach Please",
@@ -291,7 +302,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0ffd26d686bd.webp"
   },
   {
    "key": "souvenir-swimwear:Gifts A GoGo",
@@ -311,7 +323,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/83f1a5c963d8.webp"
   },
   {
    "key": "souvenir-swimwear:De'luge Swimwear",
@@ -331,7 +344,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1fc7bfa21a08.webp"
   },
   {
    "key": "souvenir-swimwear:Souvenir Shop",
@@ -351,7 +365,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/952b2bdf2ee5.webp"
   },
   {
    "key": "souvenir-swimwear:Dollar Domain",
@@ -371,7 +386,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d055546856d8.webp"
   },
   {
    "key": "souvenir-swimwear:Coastal Souvenirs",
@@ -391,7 +407,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/ed336df5dd26.webp"
   },
   {
    "key": "souvenir-swimwear:Telegraphe",
@@ -411,7 +428,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/83686f916b67.webp"
   },
   {
    "key": "souvenir-swimwear:Sea Swell Gifts",
@@ -431,7 +449,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/89c1f213f53b.webp"
   },
   {
    "key": "souvenir-swimwear:Little Cuba Souvenir Store",
@@ -451,7 +470,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/489c59b651e0.webp"
   },
   {
    "key": "souvenir-swimwear:Starboard Souvenirs",
@@ -471,7 +491,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cdddbd3b4b46.webp"
   },
   {
    "key": "souvenir-swimwear:Sunshine Sally's",
@@ -491,7 +512,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/82edb57dd9e3.webp"
   },
   {
    "key": "souvenir-swimwear:Vice Style",
@@ -511,7 +533,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e0de3d82aa88.webp"
   },
   {
    "key": "souvenir-swimwear:Dock Ring Souvenirs",
@@ -531,7 +554,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/71d9e36d4cbe.webp"
   },
   {
    "key": "souvenir-swimwear:Coquina Box",
@@ -551,7 +575,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/dca99d463d86.webp"
   },
   {
    "key": "souvenir-swimwear:Island Gifts",
@@ -571,7 +596,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/47f76a90d64f.webp"
   },
   {
    "key": "souvenir-swimwear:Knick Knack Paddle Shack",
@@ -591,7 +617,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f1165577ea38.webp"
   },
   {
    "key": "souvenir-swimwear:Washed Ashore Souvenirs",
@@ -611,7 +638,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b82963977c69.webp"
   }
  ]
 }

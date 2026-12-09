@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 25,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-8959f2d7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-13933c0b",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-13933c0b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-9f076c7a",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-9f076c7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-13bb9426",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-13bb9426",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a180d8c3e2b9.webp"
   },
   {
    "key": "game:base-jumps-dd15bcad",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-dd15bcad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-76633e78",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-76633e78",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-93501cc8",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-93501cc8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-05c56e45",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-05c56e45",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-3e89c050",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-3e89c050",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-9019fd2d",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-9019fd2d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-1158daf2",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-1158daf2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-c9b4a846",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-c9b4a846",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-601c2dcc",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-601c2dcc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-5742a769",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-5742a769",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-b670d975",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-b670d975",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-c4a77a6c",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-c4a77a6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/646ed90807b8.webp"
   },
   {
    "key": "game:base-jumps-244df787",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-244df787",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-57e6ae92",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-57e6ae92",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-cfc98343",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-cfc98343",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-a4fc0e1f",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-a4fc0e1f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/ca3d65c3ab6f.webp"
   },
   {
    "key": "game:base-jumps-a64bcfef",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-a64bcfef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:base-jumps-34ae896e",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-34ae896e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3362308a403e.webp"
   },
   {
    "key": "game:base-jumps-875980f1",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-875980f1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/25758bc96d61.webp"
   },
   {
    "key": "game:base-jumps-e86ce690",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-e86ce690",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/50143d952d1a.webp"
   },
   {
    "key": "game:base-jumps-3bb7f46a",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/base-jumps/#game-base-jumps-3bb7f46a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

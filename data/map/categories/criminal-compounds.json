@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 13,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-eaa93622",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/06e1751a4340.webp"
   },
   {
    "key": "game:criminal-compounds-fb5540c3",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-fb5540c3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a9c59b8fe41f.webp"
   },
   {
    "key": "game:criminal-compounds-55e580cf",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-55e580cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9713e66bde8a.webp"
   },
   {
    "key": "game:criminal-compounds-da3b562a",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-da3b562a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-7d0b3011",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-7d0b3011",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/aecc1f4dc57f.webp"
   },
   {
    "key": "game:criminal-compounds-fac3a17c",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-fac3a17c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-8bb4548d",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-8bb4548d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-7943b48b",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-7943b48b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-1ef30d7c",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-1ef30d7c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-07069291",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-07069291",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-bc81556e",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-bc81556e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:criminal-compounds-678e25ca",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-678e25ca",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b53afd81afac.webp"
   },
   {
    "key": "game:criminal-compounds-582d473b",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/criminal-compounds/#game-criminal-compounds-582d473b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

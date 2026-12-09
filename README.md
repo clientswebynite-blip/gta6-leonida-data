@@ -13,6 +13,7 @@ Maintained by GTA6Help (https://gta6help.com/map/data/). The same map data is do
 | 5,044 | of those from GTA VI Landmarks Data (buildings, airports, marinas, safehouses, sights) |
 | 98 | of those from GTA6Help (84 clothing and shoe stores, 7 car meets, 7 other places) |
 | 2,018 | buildings with the latitude and longitude of the real place they are based on |
+| 773 | places with a linked in-game screenshot of that exact spot (`photoUrl`) |
 | 84 | clothing and shoe stores, also as their own file |
 | 185 | weapons |
 
@@ -26,7 +27,7 @@ All paths are relative to `data/`.
 | --- | ---: | --- | --- |
 | [`map/places.csv`](data/map/places.csv) | 10,254 | Every place on the map, one row each | [/map/](https://gta6help.com/map/), [/map/data/](https://gta6help.com/map/data/) |
 | [`map/categories/<slug>.json`](data/map/categories/) | 99 files | One category per file, with a header that names its source and licence | [/map/data/](https://gta6help.com/map/data/) |
-| [`map/summary.json`](data/map/summary.json) | 1 | Total, count per category, per source and per `verification` level, with the `lastChecked` date of each category | [/map/data/](https://gta6help.com/map/data/) |
+| [`map/summary.json`](data/map/summary.json) | 1 | Total, count per category, per source and per `verification` level, the `photoCount` of the whole map and of each category, with the `lastChecked` date of each category | [/map/data/](https://gta6help.com/map/data/) |
 | [`stores.json`](data/stores.json), [`stores.csv`](data/stores.csv) | 84 | Clothing and shoe stores: name, kind, district, county, x, y | [/map/](https://gta6help.com/map/), [/clothing/](https://gta6help.com/clothing/) |
 | [`weapons.json`](data/weapons.json), [`weapons.csv`](data/weapons.csv) | 185 | Weapon names, classes, unique variants, confidence and the outlets that name each weapon | [/weapons/](https://gta6help.com/weapons/) |
 
@@ -50,6 +51,7 @@ There is no cheats file. The cheat list on [/cheats/gta-6-cheats/](https://gta6h
 | `pageUrl` | The row for this place on its category page on gta6help.com, or empty |
 | `source` | `gtavimap`, `gtadb` or `gta6help`. See the licence table |
 | `verification` | Where the position comes from and how it was checked: `game_files`, `external_dataset`, `screenshot_derived`, `description_derived` or `verified_in_game`. See below |
+| `photoUrl` | URL of an in-game screenshot of this exact place, hosted on gta6help.com, or empty. See below |
 | `lastChecked` | Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by GTA6Help. The date of the part, not of the single place |
 
 ### Where a position comes from: `verification`
@@ -62,9 +64,17 @@ There is no cheats file. The cheat list on [/cheats/gta-6-cheats/](https://gta6h
 | `description_derived` | 8 | Placed by GTA6Help from a written description only, so approximate |
 | `verified_in_game` | 0 | Reserved for what GTA6Help has checked in the game itself. No place has this value yet |
 
-No position is confirmed against the final game files by GTA6Help. `lastChecked` says when a part of the data was last compared with its source: GTAVIMap 2026-11-30, GTA VI Landmarks 2026-12-01, stores 2026-11-30, car meets 2026-12-01, other GTA6Help places 2026-12-07. These dates come from the history of the source files, not from a new check.
+No position is confirmed against the final game files by GTA6Help. For 773 places GTA6Help has linked an in-game screenshot of the exact spot (`photoUrl`), which is a visual check and not a verification level. `lastChecked` says when a part of the data was last compared with its source: GTAVIMap 2026-11-30, GTA VI Landmarks 2026-12-01, stores 2026-11-30, car meets 2026-12-01, other GTA6Help places 2026-12-07. These dates come from the history of the source files, not from a new check.
 
 Every JSON header has `updated` (newest check of the whole dataset), `lastChecked` (newest check of the rows in that file) and `verificationLevels`. `map/summary.json` and the live [categories.json](https://gta6help.com/map/data/categories.json) list `verification`, `verificationCounts` and `lastChecked` per category. To keep only positions from the game files, filter on `verification == "game_files"`. An [OpenAPI 3.1 description](https://gta6help.com/map/data/openapi.json) of the files on gta6help.com is live.
+
+### Screenshots of a place: `photoUrl`
+
+For 773 specific places GTA6Help has linked a checked in-game screenshot of that exact location. `photoUrl` points to it (`https://gta6help.com/images/map/places/<id>.webp`) so you can check the spot visually. It is empty for every other place. `photoCount` in `map/summary.json` is the number of places with a `photoUrl`, in total and per category.
+
+This is a visual check of the place. It is separate from `verification`, which only says where the **coordinates** come from, and it does not change that value. It is also separate from the example photos that gta6help.com shows for a kind of place.
+
+**The images behind `photoUrl` are in-game footage under the copyright of Rockstar Games. They are not covered by CC BY 4.0.** Only the data fields are. The images are not part of this repository.
 
 ### Fields of weapons and stores
 

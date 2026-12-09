@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 17,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/07e2ab879caa.webp"
   },
   {
    "key": "casual-street:Slinger, Decor District",
@@ -171,7 +176,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/83b9089cd9fc.webp"
   },
   {
    "key": "casual-street:Slinger, Downtown",
@@ -191,7 +197,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d53cfe3eeb23.webp"
   },
   {
    "key": "casual-street:Mid, Ocean Beach 1",
@@ -211,7 +218,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "casual-street:Slinger, Ocean Beach",
@@ -231,7 +239,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/9ab83481c6c7.webp"
   },
   {
    "key": "casual-street:This / That, Ocean Beach 1",
@@ -251,7 +260,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "casual-street:Mid, Ocean Beach 2",
@@ -271,7 +281,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "casual-street:This / That, Ocean Beach 2",
@@ -291,7 +302,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "casual-street:Slinger, Peacock Bay",
@@ -311,7 +323,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/235de2bf70a1.webp"
   },
   {
    "key": "casual-street:Slinger, Southside",
@@ -331,7 +344,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "casual-street:Stock 305, Stockyard",
@@ -351,7 +365,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d9d6b12bedb5.webp"
   },
   {
    "key": "casual-street:Slinger, Tequesta",
@@ -371,7 +386,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/2902d4b496c9.webp"
   },
   {
    "key": "casual-street:Drip Drops",
@@ -391,7 +407,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "casual-street:Urban Legendz",
@@ -411,7 +428,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/a3b516d94795.webp"
   },
   {
    "key": "casual-street:Suburban",
@@ -431,7 +449,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/6f088da16866.webp"
   },
   {
    "key": "casual-street:Mid, Waning Sands",
@@ -451,7 +470,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0dc913e4cdf9.webp"
   },
   {
    "key": "casual-street:This / That, Waning Sands",
@@ -471,7 +491,8 @@
    "pageUrl": null,
    "source": "gta6help",
    "verification": "screenshot_derived",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cc26d41a32e9.webp"
   }
  ]
 }

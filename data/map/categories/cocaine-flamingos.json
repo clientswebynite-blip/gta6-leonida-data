@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 123,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-1d44a168",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-8973e7e2",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-8973e7e2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-45d89271",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-45d89271",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-977373a9",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-977373a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-179ad209",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-179ad209",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-0b23d785",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-0b23d785",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-15a973fe",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-15a973fe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-cc42a238",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-cc42a238",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-850ac109",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-850ac109",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-69a40b06",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-69a40b06",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-f8c41ec1",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-f8c41ec1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-85d92a21",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-85d92a21",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-e3f67ed4",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-e3f67ed4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-011412df",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-011412df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-d1f69b23",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-d1f69b23",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-584ce9f4",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-584ce9f4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-c40e299e",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-c40e299e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-23d476e5",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-23d476e5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5ea17f62",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5ea17f62",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-6ffdb830",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-6ffdb830",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-cf8e416f",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-cf8e416f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-314803e1",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-314803e1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-1aefe329",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-1aefe329",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-d16cfb28",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-d16cfb28",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ce85265f",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ce85265f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ec16b82c",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ec16b82c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5c5a2b8c",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5c5a2b8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-71af2839",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-71af2839",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-c0be7912",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-c0be7912",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-44d267fa",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-44d267fa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-0bfb003b",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-0bfb003b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-2e00f285",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-2e00f285",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-822534e6",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-822534e6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ac90009a",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ac90009a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-b2e8c1b3",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-b2e8c1b3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-962114f1",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-962114f1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-d7a6dd57",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-d7a6dd57",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5f20ac8a",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5f20ac8a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-cccbe5ff",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-cccbe5ff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-4d85c4b0",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-4d85c4b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-08a47191",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-08a47191",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-6bebfed5",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-6bebfed5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-2a2b6ba5",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-2a2b6ba5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-0f2203a9",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-0f2203a9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-2a98b161",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-2a98b161",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-7ba2caef",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-7ba2caef",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ef7abcad",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ef7abcad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-c648a8f7",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-c648a8f7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-053634ec",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-053634ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-8ba17309",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-8ba17309",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-19ead918",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-19ead918",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5c1fcb2e",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5c1fcb2e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-8010f768",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-8010f768",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-39ae1d28",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-39ae1d28",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-fb42dfe5",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-fb42dfe5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ab4657f8",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ab4657f8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ec60a0dd",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ec60a0dd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5a67ac54",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5a67ac54",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-b5241173",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-b5241173",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-aeb4e9d6",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-aeb4e9d6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-619826e0",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-619826e0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-74c6dffe",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-74c6dffe",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-c465e88c",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-c465e88c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-2fcc5d9d",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-2fcc5d9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-e544ec92",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-e544ec92",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-f2959ade",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-f2959ade",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-f616433f",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-f616433f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-a8dcee6f",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-a8dcee6f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-80fe9908",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-80fe9908",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-02ce460f",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-02ce460f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-99662c2f",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-99662c2f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5e639902",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5e639902",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-33e8eea3",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-33e8eea3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-f4117647",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-f4117647",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-90d3e461",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-90d3e461",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-f731f24f",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-f731f24f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-b08b0599",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-b08b0599",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-33abe052",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-33abe052",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-2b265b03",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-2b265b03",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-02740597",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-02740597",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-b1e55a6e",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-b1e55a6e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-2038dcb9",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-2038dcb9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-c0022a8d",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-c0022a8d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-4ebf2346",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-4ebf2346",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ef4fb093",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ef4fb093",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-5f5f5ea5",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-5f5f5ea5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-9cb46f97",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-9cb46f97",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-1d1121a5",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-1d1121a5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-d4e316e8",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-d4e316e8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-84fc5e2c",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-84fc5e2c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-4e2c597e",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-4e2c597e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-bf686426",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-bf686426",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-444da489",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-444da489",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-c8c1b1e5",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-c8c1b1e5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-8a384087",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-8a384087",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-1f536aeb",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-1f536aeb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-a882a63c",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-a882a63c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-42b47d79",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-42b47d79",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-4c10e349",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-4c10e349",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-e1e528b9",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-e1e528b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-d460dd6b",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-d460dd6b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-cddadb5e",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-cddadb5e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-aedd8a35",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-aedd8a35",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-42ed5c05",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-42ed5c05",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-e9cf3eeb",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-e9cf3eeb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-ff55c31b",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-ff55c31b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-a196190f",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-a196190f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-49ad6fbf",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-49ad6fbf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-4eab7106",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-4eab7106",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-d4e67c92",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-d4e67c92",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-945bcba8",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-945bcba8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-18d44b30",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-18d44b30",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-008684ad",
@@ -2391,7 +2507,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-008684ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-53c6b15c",
@@ -2411,7 +2528,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-53c6b15c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-efa47c97",
@@ -2431,7 +2549,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-efa47c97",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-1bf931c4",
@@ -2451,7 +2570,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-1bf931c4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-e08d9f38",
@@ -2471,7 +2591,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-e08d9f38",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-655cbaff",
@@ -2491,7 +2612,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-655cbaff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-30e1b131",
@@ -2511,7 +2633,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-30e1b131",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-4811a163",
@@ -2531,7 +2654,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-4811a163",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-43360faf",
@@ -2551,7 +2675,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-43360faf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-70d850e8",
@@ -2571,7 +2696,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-70d850e8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:cocaine-flamingos-860aa893",
@@ -2591,7 +2717,8 @@
    "pageUrl": "https://gta6help.com/map/cocaine-flamingos/#game-cocaine-flamingos-860aa893",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

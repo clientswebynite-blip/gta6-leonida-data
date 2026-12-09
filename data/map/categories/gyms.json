@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 10,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-a751658f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3effb42c48fb.webp"
   },
   {
    "key": "game:gyms-120e034a",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-120e034a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/e13ab843631c.webp"
   },
   {
    "key": "game:gyms-7143e755",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-7143e755",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:gyms-64493084",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-64493084",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/29c6432d8622.webp"
   },
   {
    "key": "game:gyms-944667a1",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-944667a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:gyms-deacf916",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-deacf916",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/f0fc10258e7b.webp"
   },
   {
    "key": "game:gyms-adb7fa47",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-adb7fa47",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d5141d957a7e.webp"
   },
   {
    "key": "game:gyms-32de2b9d",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-32de2b9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:gyms-50d812df",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-50d812df",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/65bd4952508b.webp"
   },
   {
    "key": "game:gyms-4897df1f",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/gyms/#game-gyms-4897df1f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

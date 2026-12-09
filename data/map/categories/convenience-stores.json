@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 78,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-f1d18e38",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-842a157f",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-842a157f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-da84277a",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-da84277a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-73fcf399",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-73fcf399",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-aaae7d40",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-aaae7d40",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-96b65f56",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-96b65f56",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-f3de14af",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-f3de14af",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-cefd85c9",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-cefd85c9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-3c6cc0c0",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-3c6cc0c0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-ad73fccd",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-ad73fccd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-e2981f81",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-e2981f81",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-94a721c8",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-94a721c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-80c08e57",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-80c08e57",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-adc9e2c8",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-adc9e2c8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-42341db7",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-42341db7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-912c49e4",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-912c49e4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-eb367201",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-eb367201",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-9a2760ad",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-9a2760ad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-fc559bba",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-fc559bba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-6c889b86",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-6c889b86",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-37ef6c98",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-37ef6c98",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-373d6907",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-373d6907",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-2675ab96",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-2675ab96",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-dc5931a4",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-dc5931a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-07d07415",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-07d07415",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-6354e746",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-6354e746",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-a685ec57",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-a685ec57",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-d9dda641",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-d9dda641",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-218e2013",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-218e2013",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-77beafd8",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-77beafd8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-c2f68216",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-c2f68216",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-c042b8a6",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-c042b8a6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-6218594f",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-6218594f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-16d4616d",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-16d4616d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-e9b8b4ed",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-e9b8b4ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-040eb57f",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-040eb57f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-ead2a50d",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-ead2a50d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-22ec606d",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-22ec606d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-cde40d51",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-cde40d51",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-5956c047",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-5956c047",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-7e6496f6",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-7e6496f6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-69ded9ed",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-69ded9ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-55a1ff61",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-55a1ff61",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-ba550f4a",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-ba550f4a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-daaf81a8",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-daaf81a8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-b392be01",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-b392be01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-56012614",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-56012614",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-db8ed88f",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-db8ed88f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-1854cab9",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-1854cab9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-24334fc4",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-24334fc4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-c41edc27",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-c41edc27",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-0a3210a6",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-0a3210a6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-7e032ae9",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-7e032ae9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-40826b4d",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-40826b4d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-09b01250",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-09b01250",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-13a6be37",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-13a6be37",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-8574bcb1",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-8574bcb1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-0f4d4316",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-0f4d4316",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-32106b0e",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-32106b0e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-0cb61063",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-0cb61063",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-63a8bba4",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-63a8bba4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-02ffda2f",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-02ffda2f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-963ca3ee",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-963ca3ee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-0bdc8635",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-0bdc8635",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-5c77b784",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-5c77b784",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-1512ca48",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-1512ca48",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-b84e7f2c",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-b84e7f2c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-250a85cf",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-250a85cf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-e77bdaa7",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-e77bdaa7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-123658c6",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-123658c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-4ce0391d",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-4ce0391d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-b34ffbd7",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-b34ffbd7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-65d67f01",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-65d67f01",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-63af3870",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-63af3870",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-f9e91b0d",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-f9e91b0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-cd157dab",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-cd157dab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-7a33dbd3",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-7a33dbd3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:convenience-stores-267de0b9",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/convenience-stores/#game-convenience-stores-267de0b9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }

@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 21,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-44b6c731",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:pawn-shops-ab1936e5",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-ab1936e5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/dc8113ebbd32.webp"
   },
   {
    "key": "game:pawn-shops-a8d382dd",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-a8d382dd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/986b74f0b334.webp"
   },
   {
    "key": "game:pawn-shops-3f043bad",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-3f043bad",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/607ab6754df0.webp"
   },
   {
    "key": "game:pawn-shops-75ab5e7a",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-75ab5e7a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/dd7b641ca204.webp"
   },
   {
    "key": "game:pawn-shops-1b1b5e3a",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-1b1b5e3a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0fc8b3a70b52.webp"
   },
   {
    "key": "game:pawn-shops-783b57ab",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-783b57ab",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:pawn-shops-c17eea24",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-c17eea24",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/108ba6add7fb.webp"
   },
   {
    "key": "game:pawn-shops-ae577076",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-ae577076",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4fdbc0f17650.webp"
   },
   {
    "key": "game:pawn-shops-0f827167",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-0f827167",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/0bc632a5567f.webp"
   },
   {
    "key": "game:pawn-shops-75f34019",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-75f34019",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/992833f6bd83.webp"
   },
   {
    "key": "game:pawn-shops-c3662aff",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-c3662aff",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4cdecb614188.webp"
   },
   {
    "key": "game:pawn-shops-c7384cc4",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-c7384cc4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/c10f7d31f865.webp"
   },
   {
    "key": "game:pawn-shops-bf0262b8",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-bf0262b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/4c4d83464680.webp"
   },
   {
    "key": "game:pawn-shops-410a9658",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-410a9658",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/d5681f34b01f.webp"
   },
   {
    "key": "game:pawn-shops-27bbf7b2",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-27bbf7b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/320e6b3705de.webp"
   },
   {
    "key": "game:pawn-shops-0803d056",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-0803d056",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:pawn-shops-53ee40a1",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-53ee40a1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/eaf67ca79dd1.webp"
   },
   {
    "key": "game:pawn-shops-88de6a26",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-88de6a26",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/cd08d1138453.webp"
   },
   {
    "key": "game:pawn-shops-ecec1bc0",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-ecec1bc0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/b4d9800cc33e.webp"
   },
   {
    "key": "game:pawn-shops-27f204fd",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/pawn-shops/#game-pawn-shops-27f204fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8efe4789373e.webp"
   }
  ]
 }

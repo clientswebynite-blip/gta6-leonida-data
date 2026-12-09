@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 11,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-ab541414",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1da3ac91cef4.webp"
   },
   {
    "key": "game:tattoos-2ec2045f",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-2ec2045f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:tattoos-d4af43c0",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-d4af43c0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/8411b1bbc1f4.webp"
   },
   {
    "key": "game:tattoos-5dd31bc5",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-5dd31bc5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/3a95c0461be1.webp"
   },
   {
    "key": "game:tattoos-b088558b",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-b088558b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/763ed3e4af15.webp"
   },
   {
    "key": "game:tattoos-1b594942",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-1b594942",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:tattoos-34cc43bb",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-34cc43bb",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:tattoos-78f0b211",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-78f0b211",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/1f8fe8707123.webp"
   },
   {
    "key": "game:tattoos-df77aec6",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-df77aec6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/fbfc3c54b6f5.webp"
   },
   {
    "key": "game:tattoos-0226f2b7",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-0226f2b7",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:tattoos-be215daa",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/tattoos/#game-tattoos-be215daa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": "https://gta6help.com/images/map/places/7fdd673c2341.webp"
   }
  ]
 }

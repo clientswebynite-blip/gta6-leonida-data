@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "Checked by GTA6Help in the game itself. No place has this value yet."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 112,
@@ -125,6 +125,10 @@
   {
    "name": "lastChecked",
    "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {
@@ -151,7 +155,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-fb2f6eb0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-f7b58fae",
@@ -171,7 +176,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-f7b58fae",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-8562a9aa",
@@ -191,7 +197,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-8562a9aa",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-01e6c91e",
@@ -211,7 +218,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-01e6c91e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-e2c5cf8c",
@@ -231,7 +239,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-e2c5cf8c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-55778b7d",
@@ -251,7 +260,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-55778b7d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-e0949d96",
@@ -271,7 +281,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-e0949d96",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-2676e63e",
@@ -291,7 +302,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-2676e63e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-e1869f86",
@@ -311,7 +323,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-e1869f86",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-49bd545c",
@@ -331,7 +344,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-49bd545c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-d47716c1",
@@ -351,7 +365,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-d47716c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-3f26a288",
@@ -371,7 +386,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-3f26a288",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-08457ee1",
@@ -391,7 +407,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-08457ee1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-6218eee1",
@@ -411,7 +428,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-6218eee1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-ff5be0e6",
@@ -431,7 +449,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-ff5be0e6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-0926fea9",
@@ -451,7 +470,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-0926fea9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-9e0ed468",
@@ -471,7 +491,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-9e0ed468",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-b6d0e388",
@@ -491,7 +512,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-b6d0e388",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-b9e391b0",
@@ -511,7 +533,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-b9e391b0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-827c1ecd",
@@ -531,7 +554,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-827c1ecd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-7813aec1",
@@ -551,7 +575,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-7813aec1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-55aa726f",
@@ -571,7 +596,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-55aa726f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-edaea8f8",
@@ -591,7 +617,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-edaea8f8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-38dbb184",
@@ -611,7 +638,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-38dbb184",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-96c46669",
@@ -631,7 +659,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-96c46669",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-73e20c93",
@@ -651,7 +680,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-73e20c93",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-e1874c0d",
@@ -671,7 +701,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-e1874c0d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-c87f8c2a",
@@ -691,7 +722,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-c87f8c2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-f4ab03c6",
@@ -711,7 +743,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-f4ab03c6",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-8db4d861",
@@ -731,7 +764,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-8db4d861",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-4c2bc614",
@@ -751,7 +785,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-4c2bc614",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-7abbd615",
@@ -771,7 +806,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-7abbd615",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-0d99405a",
@@ -791,7 +827,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-0d99405a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-e1a3c259",
@@ -811,7 +848,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-e1a3c259",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-91df712a",
@@ -831,7 +869,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-91df712a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-2a614e89",
@@ -851,7 +890,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-2a614e89",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-913644ed",
@@ -871,7 +911,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-913644ed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-5aac28c0",
@@ -891,7 +932,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-5aac28c0",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-11605b9d",
@@ -911,7 +953,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-11605b9d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-9490e3f5",
@@ -931,7 +974,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-9490e3f5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-2f3dd267",
@@ -951,7 +995,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-2f3dd267",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-371209c1",
@@ -971,7 +1016,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-371209c1",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-17c91ccf",
@@ -991,7 +1037,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-17c91ccf",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-3b29dc0f",
@@ -1011,7 +1058,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-3b29dc0f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-c4ecc288",
@@ -1031,7 +1079,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-c4ecc288",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-5c4f650f",
@@ -1051,7 +1100,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-5c4f650f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-25b714b8",
@@ -1071,7 +1121,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-25b714b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-2ee7c257",
@@ -1091,7 +1142,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-2ee7c257",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-7da84f19",
@@ -1111,7 +1163,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-7da84f19",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-93364f35",
@@ -1131,7 +1184,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-93364f35",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-1db4cdbc",
@@ -1151,7 +1205,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-1db4cdbc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-37839c48",
@@ -1171,7 +1226,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-37839c48",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-1e3c24d8",
@@ -1191,7 +1247,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-1e3c24d8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-51e79578",
@@ -1211,7 +1268,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-51e79578",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-f5bc5e9c",
@@ -1231,7 +1289,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-f5bc5e9c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-57426896",
@@ -1251,7 +1310,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-57426896",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-6275ce9b",
@@ -1271,7 +1331,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-6275ce9b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-3f39209c",
@@ -1291,7 +1352,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-3f39209c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-de8c63b8",
@@ -1311,7 +1373,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-de8c63b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-619fd7b8",
@@ -1331,7 +1394,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-619fd7b8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-d9c6458f",
@@ -1351,7 +1415,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-d9c6458f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-f8b2b0b2",
@@ -1371,7 +1436,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-f8b2b0b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-0c27930b",
@@ -1391,7 +1457,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-0c27930b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-c18b0a8e",
@@ -1411,7 +1478,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-c18b0a8e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-586c348d",
@@ -1431,7 +1499,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-586c348d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-3f9b84e9",
@@ -1451,7 +1520,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-3f9b84e9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-2740d3fd",
@@ -1471,7 +1541,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-2740d3fd",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-72133e13",
@@ -1491,7 +1562,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-72133e13",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-02cba44f",
@@ -1511,7 +1583,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-02cba44f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-56c01be9",
@@ -1531,7 +1604,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-56c01be9",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-6f63a749",
@@ -1551,7 +1625,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-6f63a749",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-4435150a",
@@ -1571,7 +1646,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-4435150a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-b1265740",
@@ -1591,7 +1667,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-b1265740",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-b5bb5569",
@@ -1611,7 +1688,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-b5bb5569",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-f8ce1d6c",
@@ -1631,7 +1709,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-f8ce1d6c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-5e718f2a",
@@ -1651,7 +1730,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-5e718f2a",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-eb52a2a4",
@@ -1671,7 +1751,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-eb52a2a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-55f32b76",
@@ -1691,7 +1772,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-55f32b76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-ab72c303",
@@ -1711,7 +1793,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-ab72c303",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-98cbf63c",
@@ -1731,7 +1814,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-98cbf63c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-57acdf06",
@@ -1751,7 +1835,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-57acdf06",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-30652212",
@@ -1771,7 +1856,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-30652212",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-05a3e9a4",
@@ -1791,7 +1877,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-05a3e9a4",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-a2ea61ec",
@@ -1811,7 +1898,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-a2ea61ec",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-7c5abe0c",
@@ -1831,7 +1919,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-7c5abe0c",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-baaea608",
@@ -1851,7 +1940,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-baaea608",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-8e1b97ce",
@@ -1871,7 +1961,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-8e1b97ce",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-07ca721b",
@@ -1891,7 +1982,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-07ca721b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-0c973fed",
@@ -1911,7 +2003,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-0c973fed",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-bd4faeca",
@@ -1931,7 +2024,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-bd4faeca",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-ac34ed00",
@@ -1951,7 +2045,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-ac34ed00",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-93300e90",
@@ -1971,7 +2066,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-93300e90",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-c3d83ce3",
@@ -1991,7 +2087,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-c3d83ce3",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-a20ea26e",
@@ -2011,7 +2108,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-a20ea26e",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-ca9c46be",
@@ -2031,7 +2129,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-ca9c46be",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-54d38a0f",
@@ -2051,7 +2150,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-54d38a0f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-101f4b18",
@@ -2071,7 +2171,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-101f4b18",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-8409316d",
@@ -2091,7 +2192,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-8409316d",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-2a50234f",
@@ -2111,7 +2213,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-2a50234f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-3993588f",
@@ -2131,7 +2234,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-3993588f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-be4b1e76",
@@ -2151,7 +2255,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-be4b1e76",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-539f2cb8",
@@ -2171,7 +2276,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-539f2cb8",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-fcf09dee",
@@ -2191,7 +2297,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-fcf09dee",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-eca96fba",
@@ -2211,7 +2318,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-eca96fba",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-eb57321b",
@@ -2231,7 +2339,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-eb57321b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-ada8e9b5",
@@ -2251,7 +2360,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-ada8e9b5",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-e6c58776",
@@ -2271,7 +2381,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-e6c58776",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-3478bdcc",
@@ -2291,7 +2402,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-3478bdcc",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-770e760f",
@@ -2311,7 +2423,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-770e760f",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-6954a48b",
@@ -2331,7 +2444,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-6954a48b",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-c1ea6226",
@@ -2351,7 +2465,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-c1ea6226",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   },
   {
    "key": "game:ahol-street-art-0e4cf1b2",
@@ -2371,7 +2486,8 @@
    "pageUrl": "https://gta6help.com/map/ahol-street-art/#game-ahol-street-art-0e4cf1b2",
    "source": "gtavimap",
    "verification": "game_files",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "photoUrl": null
   }
  ]
 }
