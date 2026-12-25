@@ -4,9 +4,9 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "license_name": "CC BY 4.0",
  "attribution": "GTA 6 weapon list: GTA6Help (https://gta6help.com/weapons/data/), CC BY 4.0",
- "cite_as": "GTA6Help (2026). GTA 6 weapons: the GTA6Help weapon list, version 2026-12-06. https://gta6help.com/weapons/data/. Licensed under CC BY 4.0.",
- "version": "2026-12-06",
- "updated": "2026-12-06",
+ "cite_as": "GTA6Help (2026). GTA 6 weapons: the GTA6Help weapon list, version 2026-12-21. https://gta6help.com/weapons/data/. Licensed under CC BY 4.0.",
+ "version": "2026-12-21",
+ "updated": "2026-12-21",
  "documentation": "https://gta6help.com/weapons/data/",
  "count": 185,
  "fields": [
@@ -67,7 +67,7 @@
   },
   {
    "name": "damage, accuracy, range, clip, shop price, realLife",
-   "reason": "In-game stats and short facts from GTA Town. Their data licence does not allow use in other datasets."
+   "reason": "In-game stats and short facts from GTA Town. Our copy of 30 November 2026 is CC BY 4.0, but GTA Town's data licence since 2 December 2026 does not allow use in other datasets, so they stay on the weapon pages."
   },
   {
    "name": "images",
@@ -79,7 +79,7 @@
   },
   {
    "name": "sources: GTA Town, NiaDB, Game8",
-   "reason": "GTA Town: GTA Town's data licence (since 2 December 2026) does not allow use in other datasets. NiaDB (meowdb.com): NiaDB's permission covers use on gta6help.com only, not redistribution. Game8: Not used in any GTA6Help export."
+   "reason": "GTA Town: GTA Town's data licence (version 1.1, since 2 December 2026) does not allow feeding its data into other datasets. Our copy of their stats dates from 30 November 2026 and is CC BY 4.0, but we keep all GTA Town data out of exports. NiaDB (meowdb.com): NiaDB's permission covers use on gta6help.com only, not redistribution. Game8: Not used in any GTA6Help export."
   },
   {
    "name": "weapons listed only with restricted sources",
@@ -1133,6 +1133,11 @@
    "confidence": "reported",
    "sources": [
     {
+     "publisher": "GamesHorizon",
+     "title": "GTA 6 Dumpster Lawyer Encounter",
+     "url": "https://gameshorizon.com/guides/gta-6-dumpster-lawyer-encounter/"
+    },
+    {
      "publisher": "IGN",
      "title": "All Unique Pistol Variants and Locations - GTA 6 Guide",
      "url": "https://www.ign.com/wikis/gta-6/Unique_Pistol_Variants"
@@ -1141,6 +1146,16 @@
      "publisher": "IGN",
      "title": "Unique Weapon Variants - GTA 6 Guide",
      "url": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+    },
+    {
+     "publisher": "Magic Game World",
+     "title": "GTA 6 Dumpster Lawyer Guide: How to Get the Dumpster K17 MCD",
+     "url": "https://www.magicgameworld.com/gta-6-dumpster-lawyer-dumpster-k17-mcd/"
+    },
+    {
+     "publisher": "Patch Crazy",
+     "title": "Dumpster Lawyer Strange Encounter Guide, GTA 6",
+     "url": "https://patchcrazy.co.uk/dumpster-lawyer-strange-encounter-guide-gta-6/"
     },
     {
      "publisher": "PowerPyx",

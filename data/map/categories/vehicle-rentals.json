@@ -1,0 +1,267 @@
+{
+ "title": "GTA 6 map: Vehicle rentals",
+ "description": "Places on the GTA6Help interactive map of Leonida (Grand Theft Auto VI). Positions are game coordinates in metres.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_name": "CC BY 4.0",
+ "license_scope": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) covers GTA6Help's own data in this file:  the fields GTA6Help adds to every row (key, category, categoryName, group, near, mapUrl, pageUrl), plus notes written by GTA6Help. Rows with source \"openmap\" are not relicensed by GTA6Help and keep the terms of Open GTA 6 Map by fbritoferreira: CC BY 4.0.",
+ "attribution": "Map data: GTA6Help (https://gta6help.com/map/data/), CC BY 4.0. Open GTA 6 Map by fbritoferreira, https://github.com/fbritoferreira/gta6 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Selected, renamed, grouped and converted to whole game metres by GTA6Help. Areas compared with another map guide..",
+ "cite_as": "GTA6Help (2026). GTA 6 map data: places in Leonida, version 2026-12-14. https://gta6help.com/map/data/. Licensed under CC BY 4.0; upstream rows keep their own terms.",
+ "repository": "https://github.com/clientswebynite-blip/gta6-leonida-data",
+ "documentation": "https://gta6help.com/map/data/",
+ "map": "https://gta6help.com/map/",
+ "updated": "2026-12-14",
+ "lastChecked": "2026-12-13",
+ "verificationLevels": [
+  {
+   "id": "game_files",
+   "description": "The position comes from the game files, through GTAVIMap (source gtavimap). Coordinates are in whole game metres."
+  },
+  {
+   "id": "external_dataset",
+   "description": "From gtadb.org or Open GTA 6 Map. We have not checked these positions in the game. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
+  },
+  {
+   "id": "screenshot_derived",
+   "description": "Placed by GTA6Help by matching a published in-game map screenshot to our map tiles. Accurate to about a city block, not to the metre. A roaming animal is placed in the centre of its search area."
+  },
+  {
+   "id": "description_derived",
+   "description": "Placed by GTA6Help from a written description only, so somewhere in the neighbourhood."
+  },
+  {
+   "id": "verified_in_game",
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 782 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
+  }
+ ],
+ "count": 6,
+ "coordinates": {
+  "system": "Game world metres, the same system as map.gtadb.org",
+  "x": "east, positive to the east",
+  "y": "north, positive to the north",
+  "origin": "(0, 0) is the centre of the 32768 by 32768 metre world grid",
+  "note": "Not latitude and longitude. realLat and realLng belong to the real-world place a building is based on."
+ },
+ "sources": [
+  {
+   "id": "openmap",
+   "name": "Open GTA 6 Map by fbritoferreira",
+   "url": "https://github.com/fbritoferreira/gta6",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Open GTA 6 Map by fbritoferreira, https://github.com/fbritoferreira/gta6 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Selected, renamed, grouped and converted to whole game metres by GTA6Help. Areas compared with another map guide.",
+   "covers": "Selected community reports for bottles, clothing, boxes, packages, rentals, parking and helipads.",
+   "lastChecked": "2026-12-13"
+  }
+ ],
+ "fields": [
+  {
+   "name": "key",
+   "description": "Stable id of the place. The same key opens it on the map: /map/?place=<key>."
+  },
+  {
+   "name": "name",
+   "description": "Name as the source gives it. Many collectibles share a generic name, such as Safe."
+  },
+  {
+   "name": "category",
+   "description": "Category slug, as in /map/data/<category>.json."
+  },
+  {
+   "name": "categoryName",
+   "description": "Category name as shown on the map."
+  },
+  {
+   "name": "group",
+   "description": "Group of categories in the map sidebar."
+  },
+  {
+   "name": "x",
+   "description": "Game metres east of the world origin. Integer."
+  },
+  {
+   "name": "y",
+   "description": "Game metres north of the world origin. Integer."
+  },
+  {
+   "name": "area",
+   "description": "District or area as the source names it (gtadb.org, community maps or our store guide). Null when the source has none."
+  },
+  {
+   "name": "near",
+   "description": "District of the closest gtadb.org building within 400 m, worked out by us. A pointer, not an official boundary. Null when nothing is that close."
+  },
+  {
+   "name": "note",
+   "description": "Short note from the source, such as the code of a safe. Null when there is none."
+  },
+  {
+   "name": "realPlace",
+   "description": "The real-world place a building is based on, from gtadb.org. Null for everything else."
+  },
+  {
+   "name": "realLat",
+   "description": "Latitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "realLng",
+   "description": "Longitude of that real-world place (WGS 84). Not a position in the game."
+  },
+  {
+   "name": "mapUrl",
+   "description": "Opens the interactive map with this place selected."
+  },
+  {
+   "name": "pageUrl",
+   "description": "The row for this place on its category page, or null when the category has no page."
+  },
+  {
+   "name": "source",
+   "description": "Where the place comes from: gtavimap, gtadb, openmap or gta6help. See sources."
+  },
+  {
+   "name": "verification",
+   "description": "Where the position comes from and how it was checked: game_files, external_dataset, screenshot_derived, description_derived or verified_in_game. See verificationLevels."
+  },
+  {
+   "name": "lastChecked",
+   "description": "Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by us. It is the date of the part, not of the place. No position is confirmed against the final game files by us."
+  },
+  {
+   "name": "photoUrl",
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 782 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
+  }
+ ],
+ "category": {
+  "slug": "vehicle-rentals",
+  "name": "Vehicle rentals",
+  "group": "Cars and travel"
+ },
+ "items": [
+  {
+   "key": "openmap:vehicle-rental-004",
+   "name": "LomBike near Dynamix Fitness",
+   "category": "vehicle-rentals",
+   "categoryName": "Vehicle rentals",
+   "group": "Cars and travel",
+   "x": -372,
+   "y": 1508,
+   "area": "Bayside",
+   "near": "Bayside, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=openmap%3Avehicle-rental-004",
+   "pageUrl": "https://gta6help.com/map/vehicle-rentals/#openmap-vehicle-rental-004",
+   "source": "openmap",
+   "verification": "external_dataset",
+   "lastChecked": "2026-12-13",
+   "photoUrl": null
+  },
+  {
+   "key": "openmap:vehicle-rental-006",
+   "name": "LomBike near The Shore Club",
+   "category": "vehicle-rentals",
+   "categoryName": "Vehicle rentals",
+   "group": "Cars and travel",
+   "x": -363,
+   "y": 1120,
+   "area": "Bayside",
+   "near": "Bayside, Vice City",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=openmap%3Avehicle-rental-006",
+   "pageUrl": "https://gta6help.com/map/vehicle-rentals/#openmap-vehicle-rental-006",
+   "source": "openmap",
+   "verification": "external_dataset",
+   "lastChecked": "2026-12-13",
+   "photoUrl": null
+  },
+  {
+   "key": "openmap:vehicle-rental-005",
+   "name": "LomBike in Ocean Beach",
+   "category": "vehicle-rentals",
+   "categoryName": "Vehicle rentals",
+   "group": "Cars and travel",
+   "x": 2050,
+   "y": 669,
+   "area": "Ocean Beach",
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=openmap%3Avehicle-rental-005",
+   "pageUrl": "https://gta6help.com/map/vehicle-rentals/#openmap-vehicle-rental-005",
+   "source": "openmap",
+   "verification": "external_dataset",
+   "lastChecked": "2026-12-13",
+   "photoUrl": null
+  },
+  {
+   "key": "openmap:vehicle-rental-007",
+   "name": "LomBike near Honfleur",
+   "category": "vehicle-rentals",
+   "categoryName": "Vehicle rentals",
+   "group": "Cars and travel",
+   "x": 1578,
+   "y": -26,
+   "area": "Vice Beach",
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=openmap%3Avehicle-rental-007",
+   "pageUrl": "https://gta6help.com/map/vehicle-rentals/#openmap-vehicle-rental-007",
+   "source": "openmap",
+   "verification": "external_dataset",
+   "lastChecked": "2026-12-13",
+   "photoUrl": null
+  },
+  {
+   "key": "openmap:vehicle-rental-008",
+   "name": "LomBike near Large Lure",
+   "category": "vehicle-rentals",
+   "categoryName": "Vehicle rentals",
+   "group": "Cars and travel",
+   "x": 1659,
+   "y": -368,
+   "area": "Vice Beach",
+   "near": "Ocean Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=openmap%3Avehicle-rental-008",
+   "pageUrl": "https://gta6help.com/map/vehicle-rentals/#openmap-vehicle-rental-008",
+   "source": "openmap",
+   "verification": "external_dataset",
+   "lastChecked": "2026-12-13",
+   "photoUrl": null
+  },
+  {
+   "key": "openmap:vehicle-rental-003",
+   "name": "Y Hotel Rentals",
+   "category": "vehicle-rentals",
+   "categoryName": "Vehicle rentals",
+   "group": "Cars and travel",
+   "x": 1959,
+   "y": 1558,
+   "area": "Washington Beach",
+   "near": "Washington Beach, Vice Beach",
+   "note": null,
+   "realPlace": null,
+   "realLat": null,
+   "realLng": null,
+   "mapUrl": "https://gta6help.com/map/?place=openmap%3Avehicle-rental-003",
+   "pageUrl": "https://gta6help.com/map/vehicle-rentals/#openmap-vehicle-rental-003",
+   "source": "openmap",
+   "verification": "external_dataset",
+   "lastChecked": "2026-12-13",
+   "photoUrl": null
+  }
+ ]
+}

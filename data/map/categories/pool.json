@@ -5,11 +5,11 @@
  "license_name": "CC BY 4.0",
  "license_scope": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) covers GTA6Help's own data in this file:  the fields GTA6Help adds to every row (key, category, categoryName, group, near, mapUrl, pageUrl), plus notes written by GTA6Help. Rows with source \"gtavimap\" are not relicensed by GTA6Help and keep the terms of GTAVIMap by jeanropke: GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\".",
  "attribution": "Map data: GTA6Help (https://gta6help.com/map/data/), CC BY 4.0. Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/).",
- "cite_as": "GTA6Help (2026). GTA 6 map data: places in Leonida, version 2026-12-07. https://gta6help.com/map/data/. Licensed under CC BY 4.0; upstream rows keep their own terms.",
+ "cite_as": "GTA6Help (2026). GTA 6 map data: places in Leonida, version 2026-12-14. https://gta6help.com/map/data/. Licensed under CC BY 4.0; upstream rows keep their own terms.",
  "repository": "https://github.com/clientswebynite-blip/gta6-leonida-data",
  "documentation": "https://gta6help.com/map/data/",
  "map": "https://gta6help.com/map/",
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "lastChecked": "2026-11-30",
  "verificationLevels": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "id": "external_dataset",
-   "description": "Taken over from the gtadb.org landmarks dataset (source gtadb), not checked by us. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
+   "description": "From gtadb.org or Open GTA 6 Map. We have not checked these positions in the game. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
   },
   {
    "id": "screenshot_derived",
@@ -30,7 +30,7 @@
   },
   {
    "id": "verified_in_game",
-   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 782 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "count": 36,
@@ -50,7 +50,7 @@
    "licenceUrl": null,
    "attribution": "Location data: GTAVIMap by jeanropke (https://jeanropke.github.io/GTAVIMap/)",
    "covers": "Collectibles, collectible cards, stunts and races, activities, crime, food and drink, shops and services, cars and travel. Names, categories and positions only.",
-   "lastChecked": "2026-11-30"
+   "lastChecked": "2026-12-14"
   }
  ],
  "fields": [
@@ -84,7 +84,7 @@
   },
   {
    "name": "area",
-   "description": "District or area as the source names it (gtadb.org, our store guide). Null when the source has none."
+   "description": "District or area as the source names it (gtadb.org, community maps or our store guide). Null when the source has none."
   },
   {
    "name": "near",
@@ -116,7 +116,7 @@
   },
   {
    "name": "source",
-   "description": "Where the place comes from: gtavimap, gtadb or gta6help. See sources."
+   "description": "Where the place comes from: gtavimap, gtadb, openmap or gta6help. See sources."
   },
   {
    "name": "verification",
@@ -128,7 +128,7 @@
   },
   {
    "name": "photoUrl",
-   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 773 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
+   "description": "URL of an in-game screenshot of this exact place, hosted on gta6help.com, so you can check the spot visually. Null (an empty column in the CSV) when we have none; 782 places have one. It is not a verification level and does not change verification. The screenshot itself is game footage owned by Rockstar Games and is not covered by CC BY 4.0."
   }
  ],
  "category": {

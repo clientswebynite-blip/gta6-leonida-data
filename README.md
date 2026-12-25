@@ -8,16 +8,17 @@ Maintained by GTA6Help (https://gta6help.com/map/data/). The same map data is do
 
 | Count | What |
 | ---: | --- |
-| 10,254 | places on the map, in 99 categories |
-| 5,112 | of those from GTAVIMap (collectibles, activities, crime, shops, travel and more) |
+| 10,777 | places on the map, in 109 categories |
+| 5,237 | of those from GTAVIMap (collectibles, activities, crime, shops, travel and more) |
 | 5,044 | of those from GTA VI Landmarks Data (buildings, airports, marinas, safehouses, sights) |
-| 98 | of those from GTA6Help (84 clothing and shoe stores, 7 car meets, 7 other places) |
+| 393 | of those from Open GTA 6 Map (loot boxes, hidden packages, helipads, garages, rentals and more) |
+| 103 | of those from GTA6Help (84 clothing and shoe stores, 7 car meets, 12 other places) |
 | 2,018 | buildings with the latitude and longitude of the real place they are based on |
-| 773 | places with a linked in-game screenshot of that exact spot (`photoUrl`) |
+| 782 | places with a linked in-game screenshot of that exact spot (`photoUrl`) |
 | 84 | clothing and shoe stores, also as their own file |
 | 185 | weapons |
 
-Map data last updated 2026-12-07 (the `updated` field in every JSON header). Weapons 2026-12-06.
+Map data last updated 2026-12-14 (the `updated` field in every JSON header). Weapons 2026-12-21.
 
 ## Files
 
@@ -25,8 +26,8 @@ All paths are relative to `data/`.
 
 | File | Rows | What | On gta6help.com |
 | --- | ---: | --- | --- |
-| [`map/places.csv`](data/map/places.csv) | 10,254 | Every place on the map, one row each | [/map/](https://gta6help.com/map/), [/map/data/](https://gta6help.com/map/data/) |
-| [`map/categories/<slug>.json`](data/map/categories/) | 99 files | One category per file, with a header that names its source and licence | [/map/data/](https://gta6help.com/map/data/) |
+| [`map/places.csv`](data/map/places.csv) | 10,777 | Every place on the map, one row each | [/map/](https://gta6help.com/map/), [/map/data/](https://gta6help.com/map/data/) |
+| [`map/categories/<slug>.json`](data/map/categories/) | 109 files | One category per file, with a header that names its source and licence | [/map/data/](https://gta6help.com/map/data/) |
 | [`map/summary.json`](data/map/summary.json) | 1 | Total, count per category, per source and per `verification` level, the `photoCount` of the whole map and of each category, with the `lastChecked` date of each category | [/map/data/](https://gta6help.com/map/data/) |
 | [`stores.json`](data/stores.json), [`stores.csv`](data/stores.csv) | 84 | Clothing and shoe stores: name, kind, district, county, x, y | [/map/](https://gta6help.com/map/), [/clothing/](https://gta6help.com/clothing/) |
 | [`weapons.json`](data/weapons.json), [`weapons.csv`](data/weapons.csv) | 185 | Weapon names, classes, unique variants, confidence and the outlets that name each weapon | [/weapons/](https://gta6help.com/weapons/) |
@@ -49,7 +50,7 @@ There is no cheats file. The cheat list on [/cheats/gta-6-cheats/](https://gta6h
 | `realPlace`, `realLat`, `realLng` | The real-world place a building is based on, and its WGS 84 position. Landmarks only |
 | `mapUrl` | Opens the interactive map with this place selected |
 | `pageUrl` | The row for this place on its category page on gta6help.com, or empty |
-| `source` | `gtavimap`, `gtadb` or `gta6help`. See the licence table |
+| `source` | `gtavimap`, `gtadb`, `openmap` or `gta6help`. See the licence table |
 | `verification` | Where the position comes from and how it was checked: `game_files`, `external_dataset`, `screenshot_derived`, `description_derived` or `verified_in_game`. See below |
 | `photoUrl` | URL of an in-game screenshot of this exact place, hosted on gta6help.com, or empty. See below |
 | `lastChecked` | Date (YYYY-MM-DD) this part of the data was last compared with its source or changed by GTA6Help. The date of the part, not of the single place |
@@ -58,19 +59,19 @@ There is no cheats file. The cheat list on [/cheats/gta-6-cheats/](https://gta6h
 
 | Value | Places | Meaning |
 | --- | ---: | --- |
-| `game_files` | 5,112 | From the game files, through GTAVIMap (`source` = `gtavimap`) |
-| `external_dataset` | 5,044 | Taken over from the GTA VI Landmarks dataset (`source` = `gtadb`), not checked by GTA6Help. The gtadb.org mappers tag some buildings "unconfirmed" or "may not exist" |
-| `screenshot_derived` | 90 | Placed by GTA6Help by matching a published in-game map screenshot to the map. About a city block. A roaming animal is placed in the centre of its search area |
-| `description_derived` | 8 | Placed by GTA6Help from a written description only, so approximate |
+| `game_files` | 5,147 | From the game files, through GTAVIMap (`source` = `gtavimap`) |
+| `external_dataset` | 5,527 | Taken over from a community dataset and not checked by GTA6Help: 5,044 from GTA VI Landmarks (`gtadb`), 393 from Open GTA 6 Map (`openmap`) and 90 from GTAVIMap (`gtavimap`: kitty litter labs, Kirk effigies, Kenton relics and some easter eggs). The gtadb.org mappers tag some buildings "unconfirmed" or "may not exist" |
+| `screenshot_derived` | 91 | Placed by GTA6Help by matching a published in-game map screenshot to the map. About a city block. A roaming animal is placed in the centre of its search area |
+| `description_derived` | 12 | Placed by GTA6Help from a written description only, so approximate |
 | `verified_in_game` | 0 | Reserved for what GTA6Help has checked in the game itself. No place has this value yet |
 
-No position is confirmed against the final game files by GTA6Help. For 773 places GTA6Help has linked an in-game screenshot of the exact spot (`photoUrl`), which is a visual check and not a verification level. `lastChecked` says when a part of the data was last compared with its source: GTAVIMap 2026-11-30, GTA VI Landmarks 2026-12-01, stores 2026-11-30, car meets 2026-12-01, other GTA6Help places 2026-12-07. These dates come from the history of the source files, not from a new check.
+No position is confirmed against the final game files by GTA6Help. For 782 places GTA6Help has linked an in-game screenshot of the exact spot (`photoUrl`), which is a visual check and not a verification level. `lastChecked` says when a part of the data was last compared with its source: GTAVIMap 2026-12-14, Open GTA 6 Map 2026-12-13, GTA VI Landmarks 2026-12-01, stores 2026-11-30, car meets 2026-12-01, other GTA6Help places 2026-12-07. These dates come from the history of the source files, not from a new check.
 
 Every JSON header has `updated` (newest check of the whole dataset), `lastChecked` (newest check of the rows in that file) and `verificationLevels`. `map/summary.json` and the live [categories.json](https://gta6help.com/map/data/categories.json) list `verification`, `verificationCounts` and `lastChecked` per category. To keep only positions from the game files, filter on `verification == "game_files"`. An [OpenAPI 3.1 description](https://gta6help.com/map/data/openapi.json) of the files on gta6help.com is live.
 
 ### Screenshots of a place: `photoUrl`
 
-For 773 specific places GTA6Help has linked a checked in-game screenshot of that exact location. `photoUrl` points to it (`https://gta6help.com/images/map/places/<id>.webp`) so you can check the spot visually. It is empty for every other place. `photoCount` in `map/summary.json` is the number of places with a `photoUrl`, in total and per category.
+For 782 specific places GTA6Help has linked a checked in-game screenshot of that exact location. `photoUrl` points to it (`https://gta6help.com/images/map/places/<id>.webp`) so you can check the spot visually. It is empty for every other place. `photoCount` in `map/summary.json` is the number of places with a `photoUrl`, in total and per category.
 
 This is a visual check of the place. It is separate from `verification`, which only says where the **coordinates** come from, and it does not change that value. It is also separate from the example photos that gta6help.com shows for a kind of place.
 
@@ -88,7 +89,7 @@ Weapons carry no prices, stats, manufacturers, inventory slots, kinds or edition
 `x` and `y` are **game metres**, not latitude and longitude.
 
 - `x` grows to the east, `y` grows to the north.
-- `(0, 0)` is the centre of the 32,768 by 32,768 metre world grid. The same system is used by [map.gtadb.org](https://map.gtadb.org) and GTAVIMap, so the three sources line up without conversion.
+- `(0, 0)` is the centre of the 32,768 by 32,768 metre world grid. The same system is used by [map.gtadb.org](https://map.gtadb.org) and GTAVIMap. Positions from Open GTA 6 Map are converted to it by GTA6Help, so all sources line up.
 - Distance between two places in metres: `hypot(x2 - x1, y2 - y1)`.
 - Values are whole metres. Store positions are accurate to about a city block; car meets are placed by hand from written descriptions and are approximate. The `verification` field says this per place.
 
@@ -148,9 +149,10 @@ Each place row says where it comes from in its `source` field. Credit that sourc
 
 | Source | What | Rows | Licence or terms |
 | --- | --- | ---: | --- |
-| [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) by jeanropke (`gtavimap`) | Names, categories, positions and short notes (safe codes) of collectibles, activities, crime, food and drink, shops and services, cars and travel | 5,112 | "You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners." |
+| [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) by jeanropke (`gtavimap`) | Names, categories, positions and short notes (safe codes) of collectibles, activities, crime, food and drink, shops and services, cars and travel | 5,237 | "You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners." |
 | [GTA VI Landmarks Data](https://map.gtadb.org), map.gtadb.org (`gtadb`) | Buildings, districts, the real places they are based on, airports, marinas, public services, safehouses, sights | 5,044 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| [GTA6Help](https://gta6help.com/map/data/) (`gta6help`) | Clothing and shoe store positions, car meet positions, seven other places (unique weapons, rare animals, a car, an easter egg), the `near` field, categories and keys, and the weapon and store files | 98 places, 84 stores, 185 weapons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE](LICENSE) |
+| [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) by fbritoferreira (`openmap`) | Community reports for bottles, clothing pickups, loot boxes, hidden packages, vehicle rentals, parking garages and helipads | 393 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [GTA6Help](https://gta6help.com/map/data/) (`gta6help`) | Clothing and shoe store positions, car meet positions, twelve other places (unique weapons, rare animals, vehicles, easter eggs), the `near` field, categories and keys, and the weapon and store files | 103 places, 84 stores, 185 weapons | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE](LICENSE) |
 
 Grand Theft Auto, Leonida, and every name and place in the game belong to Rockstar Games and Take-Two Interactive. This is an unofficial fan project, not endorsed by them. Full credits: [ATTRIBUTION.md](ATTRIBUTION.md).
 
@@ -158,7 +160,7 @@ Grand Theft Auto, Leonida, and every name and place in the game belong to Rockst
 
 If you use this data, please link to **https://gta6help.com/map/data/** and credit the source of the rows you use. GitHub shows a "Cite this repository" button from [CITATION.cff](CITATION.cff). For example:
 
-> Map data: GTA6Help (https://gta6help.com/map/data/), with GTAVIMap by jeanropke and GTA VI Landmarks Data (CC BY 4.0, https://map.gtadb.org).
+> Map data: GTA6Help (https://gta6help.com/map/data/), with GTAVIMap by jeanropke, GTA VI Landmarks Data (CC BY 4.0, https://map.gtadb.org) and Open GTA 6 Map by fbritoferreira (CC BY 4.0, https://github.com/fbritoferreira/gta6).
 
 For a Discord bot or a small tool, a single line is enough:
 

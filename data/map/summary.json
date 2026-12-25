@@ -2,16 +2,22 @@
  "title": "GTA 6 map data: summary",
  "documentation": "https://gta6help.com/map/data/",
  "map": "https://gta6help.com/map/",
- "updated": "2026-12-07",
- "lastChecked": "2026-12-07",
- "total": 10254,
- "categoryCount": 99,
- "photoCount": 773,
+ "updated": "2026-12-14",
+ "lastChecked": "2026-12-14",
+ "total": 10777,
+ "categoryCount": 109,
+ "photoCount": 782,
  "perSource": [
+  {
+   "id": "openmap",
+   "name": "Open GTA 6 Map by fbritoferreira",
+   "count": 393,
+   "licence": "CC BY 4.0"
+  },
   {
    "id": "gtavimap",
    "name": "GTAVIMap by jeanropke",
-   "count": 5112,
+   "count": 5237,
    "licence": "GTAVIMap terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\""
   },
   {
@@ -23,7 +29,7 @@
   {
    "id": "gta6help",
    "name": "GTA6Help clothing store guide",
-   "count": 98,
+   "count": 103,
    "licence": "CC BY 4.0"
   }
  ],
@@ -34,7 +40,7 @@
   },
   {
    "id": "external_dataset",
-   "description": "Taken over from the gtadb.org landmarks dataset (source gtadb), not checked by us. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
+   "description": "From gtadb.org or Open GTA 6 Map. We have not checked these positions in the game. The gtadb.org mappers tag some buildings \"unconfirmed\" or \"may not exist\"."
   },
   {
    "id": "screenshot_derived",
@@ -46,25 +52,25 @@
   },
   {
    "id": "verified_in_game",
-   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 773 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
+   "description": "The coordinates were walked by GTA6Help in the game itself. No place has this value yet. The level only describes where the coordinates come from. Separately, GTA6Help has linked a checked in-game screenshot of the exact spot to 782 specific places, through photoUrl. That is a visual check of the place, not a verification level of the coordinates."
   }
  ],
  "perVerification": [
   {
    "id": "game_files",
-   "count": 5112
+   "count": 5147
   },
   {
    "id": "external_dataset",
-   "count": 5044
+   "count": 5527
   },
   {
    "id": "screenshot_derived",
-   "count": 90
+   "count": 91
   },
   {
    "id": "description_derived",
-   "count": 8
+   "count": 12
   },
   {
    "id": "verified_in_game",
@@ -161,10 +167,10 @@
    "name": "Meteorites",
    "group": "Collectibles",
    "source": "gtavimap",
-   "count": 304,
+   "count": 305,
    "verification": "game_files",
    "verificationCounts": {
-    "game_files": 304
+    "game_files": 305
    },
    "lastChecked": "2026-11-30",
    "photoCount": 1,
@@ -175,10 +181,10 @@
    "name": "Cocaine flamingos",
    "group": "Collectibles",
    "source": "gtavimap",
-   "count": 123,
+   "count": 125,
    "verification": "game_files",
    "verificationCounts": {
-    "game_files": 123
+    "game_files": 125
    },
    "lastChecked": "2026-11-30",
    "photoCount": 0,
@@ -189,10 +195,10 @@
    "name": "SCOOP containers",
    "group": "Collectibles",
    "source": "gtavimap",
-   "count": 304,
+   "count": 309,
    "verification": "game_files",
    "verificationCounts": {
-    "game_files": 304
+    "game_files": 309
    },
    "lastChecked": "2026-11-30",
    "photoCount": 0,
@@ -251,7 +257,7 @@
     "game_files": 33
    },
    "lastChecked": "2026-11-30",
-   "photoCount": 17,
+   "photoCount": 26,
    "file": "map/categories/underwater.json"
   },
   {
@@ -315,12 +321,12 @@
    "name": "Luxury watches",
    "group": "Collectibles",
    "source": "gtavimap",
-   "count": 12,
+   "count": 39,
    "verification": "game_files",
    "verificationCounts": {
-    "game_files": 12
+    "game_files": 39
    },
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-13",
    "photoCount": 0,
    "file": "map/categories/luxury-watches.json"
   },
@@ -354,7 +360,7 @@
   },
   {
    "slug": "kenton-treasures",
-   "name": "Kenton's treasures",
+   "name": "Kenton dive sites",
    "group": "Collectibles",
    "source": "gtavimap",
    "count": 7,
@@ -861,13 +867,14 @@
    "name": "Easter eggs and mysteries",
    "group": "Activities",
    "source": "gtavimap",
-   "count": 31,
+   "count": 62,
    "verification": "mixed",
    "verificationCounts": {
-    "description_derived": 1,
+    "description_derived": 5,
+    "external_dataset": 27,
     "game_files": 30
    },
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-14",
    "photoCount": 0,
    "file": "map/categories/easter-eggs.json"
   },
@@ -1240,10 +1247,10 @@
    "name": "Standout vehicles",
    "group": "Cars and travel",
    "source": "gtavimap",
-   "count": 68,
+   "count": 69,
    "verification": "mixed",
    "verificationCounts": {
-    "screenshot_derived": 1,
+    "screenshot_derived": 2,
     "game_files": 67
    },
    "lastChecked": "2026-12-07",
@@ -1307,6 +1314,48 @@
    "file": "map/categories/bus-stops.json"
   },
   {
+   "slug": "kitty-litter-labs",
+   "name": "Kitty Litter labs",
+   "group": "Collectibles",
+   "source": "gtavimap",
+   "count": 19,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 19
+   },
+   "lastChecked": "2026-12-14",
+   "photoCount": 0,
+   "file": "map/categories/kitty-litter-labs.json"
+  },
+  {
+   "slug": "kirk-effigies",
+   "name": "Kirk's effigies",
+   "group": "Collectibles",
+   "source": "gtavimap",
+   "count": 5,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 5
+   },
+   "lastChecked": "2026-12-14",
+   "photoCount": 0,
+   "file": "map/categories/kirk-effigies.json"
+  },
+  {
+   "slug": "kenton-relics",
+   "name": "Kenton's relics",
+   "group": "Collectibles",
+   "source": "gtavimap",
+   "count": 39,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 39
+   },
+   "lastChecked": "2026-12-14",
+   "photoCount": 0,
+   "file": "map/categories/kenton-relics.json"
+  },
+  {
    "slug": "car-meets",
    "name": "Car meets",
    "group": "Activities",
@@ -1319,6 +1368,104 @@
    "lastChecked": "2026-12-01",
    "photoCount": 0,
    "file": "map/categories/car-meets.json"
+  },
+  {
+   "slug": "messages-in-bottles",
+   "name": "Messages in bottles",
+   "group": "Collectibles",
+   "source": "openmap",
+   "count": 6,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 6
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/messages-in-bottles.json"
+  },
+  {
+   "slug": "clothing-pickups",
+   "name": "Clothing pickups",
+   "group": "Collectibles",
+   "source": "openmap",
+   "count": 9,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 9
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/clothing-pickups.json"
+  },
+  {
+   "slug": "yellow-loot-boxes",
+   "name": "Yellow loot boxes",
+   "group": "Collectibles",
+   "source": "openmap",
+   "count": 240,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 240
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/yellow-loot-boxes.json"
+  },
+  {
+   "slug": "hidden-packages",
+   "name": "Hidden packages",
+   "group": "Collectibles",
+   "source": "openmap",
+   "count": 61,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 61
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/hidden-packages.json"
+  },
+  {
+   "slug": "vehicle-rentals",
+   "name": "Vehicle rentals",
+   "group": "Cars and travel",
+   "source": "openmap",
+   "count": 6,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 6
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/vehicle-rentals.json"
+  },
+  {
+   "slug": "parking-garages",
+   "name": "Parking garages",
+   "group": "Cars and travel",
+   "source": "openmap",
+   "count": 16,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 16
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/parking-garages.json"
+  },
+  {
+   "slug": "helipads",
+   "name": "Helipads",
+   "group": "Cars and travel",
+   "source": "openmap",
+   "count": 55,
+   "verification": "external_dataset",
+   "verificationCounts": {
+    "external_dataset": 55
+   },
+   "lastChecked": "2026-12-13",
+   "photoCount": 0,
+   "file": "map/categories/helipads.json"
   },
   {
    "slug": "unique-weapons",
